@@ -1,3 +1,29 @@
+#title {
+    text-align: center
+}
+
 .description {
+    text-align: center;
+    font-size: 20px;
+}
+
+body {
     font-family: sans-serif;
+    color: white;
+    background: #080638 url('../images/background-main.png') no-repeat;
+    background-size: cover
+}
+
+#about {
+    border: 3px dotted;
+    border-bottom: 0
+}
+
+#gallery {
+    border: 3px dotted;
+    border-bottom: 0
+}
+
+#interaction {
+    border: 3px dotted
 }
