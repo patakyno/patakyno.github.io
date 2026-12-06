@@ -1,71 +1,316 @@
-<!DOCTYPE html>
-<html lang="ru">
+<!doctype html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="bbublllikk">
-    <meta name="description" content="Патакино">
-    <meta name="keyword" content="патакино,patakyno,roblox">
-    <title>Вселенная Патакино</title>
-    <link rel="stylesheet" href="css/main_style.css">
+    <meta name="description" content="The Patakyno Universe — discover its characters, countries, stories, and media.">
+    <meta name="keywords" content="патакино, patakyno, roblox">
+    <meta name="theme-color" content="#08090d">
+    <title>The Patakyno Universe</title>
+    <link rel="icon" href="images/media/flags/Patakyno_flag.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/main.js"></script>
 </head>
-
 <body>
-    <header id="title">
-        <h1>Вселенная Патакино</h1>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="site-header">
+        <nav class="navbar glass" aria-label="Primary navigation" data-i18n-attr="aria-label:navLabel">
+            <a class="brand" href="#top" aria-label="The Patakyno Universe — home" data-i18n-attr="aria-label:brandLabel">
+                <img class="brand-mark" src="images/media/flags/Patakyno_flag.svg" alt="" width="40" height="40">
+                <span class="brand-name" data-i18n="headerTitle">Patakyno Universe</span>
+            </a>
+            <div class="nav-links" id="primary-nav">
+                <a class="nav-link" href="#top" data-i18n="navHome">Home</a>
+                <a class="nav-link" href="#characters" data-i18n="navCharacters">Characters</a>
+                <a class="nav-link" href="#countries" data-i18n="navCountries">Countries</a>
+                <details class="wiki-menu">
+                    <summary class="wiki-trigger">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span data-i18n="wiki">Wiki</span> <span aria-hidden="true">↗</span>
+                    </summary>
+                    <div class="wiki-panel glass">
+                        <span class="eyebrow" data-i18n="knowledgeBase">KNOWLEDGE BASE</span>
+                        <a class="wiki-home" href="https://patakyno.miraheze.org/" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="openWiki">Open the wiki</span> <span aria-hidden="true">↗</span>
+                        </a>
+                        <p data-i18n="wikiSearchDescription">Search the Patakyno wiki</p>
+                        <form class="wiki-search" action="https://patakyno.miraheze.org/w/index.php" method="get" target="_blank" rel="noopener noreferrer">
+                            <label class="visually-hidden" for="wiki-search" data-i18n="wikiSearchLabel">Search the wiki</label>
+                            <input id="wiki-search" name="search" type="search" placeholder="Search..." data-i18n-attr="placeholder:wikiSearchPlaceholder" required>
+                            <button type="submit" aria-label="Search the wiki" data-i18n-attr="aria-label:wikiSearchLabel">↗</button>
+                        </form>
+                    </div>
+                </details>
+                <a class="nav-link" href="#chronicle" data-i18n="navChronicle">Chronicle</a>
+                <a class="nav-link" href="#media" data-i18n="navMedia">Media</a>
+                <a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a>
+            </div>
+            <button class="language-toggle" type="button" aria-label="Switch language to Russian" data-i18n-attr="aria-label:languageLabel">
+                <span class="language-flag flag-en" aria-hidden="true"></span>
+                <span class="visually-hidden" data-i18n="languageToggle">Switch to Russian</span>
+            </button>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="visually-hidden" data-i18n="openMenu">Open menu</span>
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+        </nav>
     </header>
 
-    <main>
-        <ul id="nav">
-            <li>Главная</li>
-            <li>Галерея</li>
-            <li>Тест</li>
-        </ul>
-        <section id="about" class="block">
-            <p class="description">Патака</p>
-            <a href="https://t.me/patakyno" target="_blank">Перейти в базу</a><br>
-            <a href="about.html">О нас</a><br>
+    <main id="main">
+        <section class="hero section-shell" id="top" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <span class="eyebrow"><span class="status-dot" aria-hidden="true"></span> <span data-i18n="republic">REPUBLIC OF PATAKYNO</span></span>
+                <h1 id="hero-title"><span class="hero-title-lead" data-i18n="heroTitlePrefix">The</span> <span class="hero-title-accent" data-i18n="heroTitleName">Patakyno</span><br class="hero-title-break"><span class="hero-title-suffix" data-i18n="heroTitleSuffix">Universe</span></h1>
+                <p class="hero-description" data-i18n="heroTagline">A curious world of rabbits, republics, and stories.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="https://patakyno.miraheze.org/" target="_blank" rel="noopener noreferrer">
+                        <span data-i18n="enterWiki">Explore the wiki</span> <span aria-hidden="true">↗</span>
+                    </a>
+                    <a class="button button-quiet" href="#characters"><span data-i18n="explore">Explore</span> <span aria-hidden="true">↓</span></a>
+                </div>
+                <span class="hero-index mono" data-i18n="heroIndex">ARCHIVE · 001</span>
+            </div>
+            <div class="hero-art" aria-label="Pataka" data-i18n-attr="aria-label:pataka">
+                <div class="art-glow" aria-hidden="true"></div>
+                <img src="images/media/characters/Pataka.png" alt="Pataka" width="471" height="632" data-i18n-attr="alt:pataka">
+                <span class="art-caption mono" data-i18n="artCaption">FIG. 01 — PATAKA</span>
+            </div>
+            <a class="scroll-cue mono" href="#characters"><span aria-hidden="true">↓</span> <span data-i18n="scrollMore">SCROLL TO EXPLORE</span></a>
         </section>
-        <section id="gallery"" class=" block">
-            <img src="https://lh3.googleusercontent.com/gps-cs-s/AC9h4npw_kakAvdgdaB1PLS1F65lOnLA4eh8Ma5-KYsRZoiE6nE5tGRZ8BVB7yweiK2sqeGJonCmwhuDOkepKVNo6lR-UEV68QV4i3mWjzfA3A7QHT4P2KyYdMGIsO8e7MetexRr8LRx80b45IOz=s1360-w1360-h1020-rw"
-                width="400px" title="Патакинская туберкулёзная больница">
-            <img src="images/pataka.png" width="50px" title="Патака">
+
+        <section class="content-section section-shell characters-section" id="characters" aria-labelledby="characters-title">
+            <div class="section-heading section-heading-inline">
+                <div>
+                    <span class="eyebrow mono" data-i18n="charactersEyebrow">01 / CHARACTER ARCHIVE</span>
+                    <h2 id="characters-title" data-i18n="charactersTitle">Meet the characters</h2>
+                </div>
+                <span class="mono media-count" data-i18n="characterCount">16 DOSSIERS</span>
+            </div>
+            <p class="character-intro" data-i18n="charactersIntro">Choose a character to open their dossier. Each profile carries its own accent.</p>
+            <div class="character-layout">
+                <div class="character-grid" id="character-grid" role="list" aria-label="Character selection" data-i18n-attr="aria-label:characterSelection"></div>
+                <article class="character-dossier glass" id="character-dossier" aria-live="polite">
+                    <div class="dossier-portrait" id="dossier-portrait"></div>
+                    <div class="dossier-copy">
+                        <div class="dossier-topline">
+                            <span class="dossier-label"><span class="status-dot" aria-hidden="true"></span><span class="eyebrow mono" data-i18n="dossierLabel">CHARACTER DOSSIER</span></span>
+                            <span class="dossier-id mono" id="dossier-id">PK—001</span>
+                        </div>
+                        <h3 id="dossier-name"></h3>
+                        <p class="dossier-role" id="dossier-role"></p>
+                        <p class="dossier-country"><span id="dossier-flag" class="country-flag"></span><span id="dossier-country"></span></p>
+                        <dl class="dossier-facts">
+                            <div>
+                                <dt class="mono" data-i18n="birthDateLabel">DATE OF BIRTH</dt>
+                                <dd id="dossier-birth-date"></dd>
+                            </div>
+                            <div>
+                                <dt class="mono" data-i18n="birthPlaceLabel">BIRTHPLACE</dt>
+                                <dd id="dossier-birth-place"></dd>
+                            </div>
+                        </dl>
+                        <div class="dossier-face-slot" id="dossier-face-slot" hidden></div>
+                        <p class="dossier-description" id="dossier-description"></p>
+                    </div>
+                </article>
+            </div>
         </section>
-        <section id="interaction"" class=" block">
-            <table border="2">
-                <thead>
-                    <tr>
-                        <th>Название</th>
-                        <th>Фото</th>
-                        <th>Описание</th>
-                    </tr>
-                </thead>
-                <tbody align="center">
-                    <td>с</td>
-                    <td>в</td>
-                    <td>о</td>
-                </tbody>
-            </table><br>
-            <form action="" method="post">
-                <label for="patakyno_independence">Признаёте ли вы Патакино?</label><br>
-                <input type="text" placeholder="Да" id="patakyno_independence"><br><br>
-                <input type="color"><br><br>
-                (<input type="radio">)
-                (<input type="radio">)<br><br>
-                <input type="reset" value="жми! жми!"><br><br>
-                <textarea placeholder="Ввести текст"></textarea><br><br>
-                <button type="reset">Вступить в</button>
-                <select multiple size="3">
-                    <option disabled selected></option>
-                    <option>Патакино</option>
-                    <option>Патакию</option>
-                </select><br><br>
-            </form>
-            <progress max="100">Загрузка...</progress><br><br>
-            <input type="range" min="0" max="100" value="50"><br><br>
+
+        <section class="content-section section-shell" id="countries" aria-labelledby="countries-title">
+            <div class="section-heading">
+                <span class="eyebrow mono" data-i18n="countriesEyebrow">02 / COUNTRIES</span>
+                <h2 id="countries-title" data-i18n="countriesTitle">Countries</h2>
+            </div>
+            <p class="character-intro" data-i18n="countriesIntro">Choose a country or political entity to open its dossier.</p>
+            <div class="country-layout">
+                <div class="character-grid" id="country-grid" role="list" aria-label="Country selection" data-i18n-attr="aria-label:countrySelection"></div>
+                <article class="character-dossier country-dossier glass" id="country-dossier" aria-live="polite">
+                    <div class="country-symbols" id="country-symbols" aria-label="Country symbols" data-i18n-attr="aria-label:countrySymbols"></div>
+                    <div class="dossier-copy country-copy">
+                        <div class="dossier-topline">
+                            <span class="dossier-label"><span class="status-dot" aria-hidden="true"></span><span class="eyebrow mono" data-i18n="countryDossier">COUNTRY DOSSIER</span></span>
+                            <span class="dossier-id mono" id="country-id">POLITY—001</span>
+                        </div>
+                        <h3 id="country-name"></h3>
+                        <p class="dossier-role" id="country-leader"></p>
+                        <p class="dossier-description" id="country-description"></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section section-shell" id="chronicle" aria-labelledby="chronicle-title">
+            <div class="section-heading">
+                <span class="eyebrow mono" data-i18n="chronicleEyebrow">03 / TIMELINE</span>
+                <h2 id="chronicle-title" data-i18n="chronicleTitle">Timeline</h2>
+            </div>
+            <p class="chronicle-intro" data-i18n="chronicleIntro">From the first Roblox avatars to the formation of the Patakyno Universe.</p>
+            <ol class="chronicle-timeline" id="chronicle-timeline" aria-label="Events in chronological order" data-i18n-attr="aria-label:chronicleList"></ol>
+        </section>
+
+        <section class="content-section section-shell" id="media" aria-labelledby="media-title">
+            <div class="section-heading section-heading-inline">
+                <div>
+                    <span class="eyebrow mono" data-i18n="mediaEyebrow">04 / VISUAL ARCHIVE</span>
+                    <h2 id="media-title" data-i18n="mediaTitle">Media</h2>
+                </div>
+                <span class="mono media-count" id="media-count" data-i18n="mediaCount">15 ITEMS</span>
+            </div>
+            <div class="media-browser">
+                <div class="media-toolbar">
+                    <div class="media-filters" id="media-filters" aria-label="Media categories" data-i18n-attr="aria-label:mediaCategoriesLabel"></div>
+                    <div class="media-sort-wrap" role="group" aria-label="Media sorting" data-i18n-attr="aria-label:mediaSortLabel">
+                        <div class="media-sort-buttons">
+                            <button class="media-sort-button glass" type="button" data-sort="alphabetical" aria-label="Sort alphabetically" title="Sort alphabetically" data-i18n-attr="aria-label:mediaSortAlphabetical;title:mediaSortAlphabetical" aria-pressed="true">
+                                <span class="sort-icon sort-icon-alpha" aria-hidden="true">A–Z</span>
+                            </button>
+                            <button class="media-sort-button glass" type="button" data-sort="date" aria-label="Sort by event date, newest first" title="Sort by event date, newest first" data-i18n-attr="aria-label:mediaSortDate;title:mediaSortDate" aria-pressed="false">
+                                <svg class="sort-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13H4V6a1 1 0 0 1 1-1Zm11 8-2 2-2-2m2-2v4"/></svg>
+                            </button>
+                        </div>
+                        <small class="media-sort-note" id="media-sort-note" hidden></small>
+                    </div>
+                </div>
+                <div class="media-grid" id="media-grid" aria-live="polite"></div>
+                <p class="media-status" id="media-status" role="status" data-i18n="mediaLoading">Loading the archive…</p>
+            </div>
+        </section>
+
+        <section class="content-section section-shell" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading">
+                <span class="eyebrow mono" data-i18n="projectsEyebrow">05 / PROJECTS</span>
+                <h2 id="projects-title" data-i18n="projectsTitle">Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card project-card--times glass">
+                    <div class="project-image">
+                            <img src="images/media/characters/FatMom2.png" alt="" width="627" height="709" loading="lazy" decoding="async">
+                    </div>
+                    <div class="project-copy">
+                        <span class="eyebrow mono" data-i18n="projectLabel">UNIVERSE PROJECT</span>
+                        <h3>The Patakyno Times</h3>
+                        <p data-i18n="timesDescription">Automatically generated AI news from the Patakyno Universe.</p>
+                        <a class="project-link" href="https://t.me/patakynotimes" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="followTelegram">Follow on Telegram</span> <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card project-card--game glass">
+                    <div class="project-image">
+                        <img src="images/media/characters/PatakaArchive.png" alt="" width="471" height="632" loading="lazy" decoding="async">
+                    </div>
+                    <div class="project-copy">
+                        <span class="eyebrow mono" data-i18n="projectLabel">UNIVERSE PROJECT</span>
+                        <h3>The Patakyno Game</h3>
+                        <p data-i18n="gameDescription">A game project in the Patakyno Universe.</p>
+                        <a class="project-link" href="https://github.com/jerseydrush/the_patakyno_game/" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="openRepository">Open repository</span> <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card project-card--jerald-ac glass">
+                    <div class="project-image">
+                        <img src="images/media/characters/Jerald3.png" alt="" width="720" height="720" loading="lazy" decoding="async">
+                    </div>
+                    <div class="project-copy">
+                        <span class="eyebrow mono" data-i18n="projectLabel">UNIVERSE PROJECT</span>
+                        <h3>JeraldAC</h3>
+                        <p data-i18n="jeraldAcDescription">Jerald's auto clicker project.</p>
+                        <a class="project-link" href="https://github.com/jerseydrush/JeraldAC" target="_blank" rel="noopener noreferrer">
+                            <span data-i18n="openRepository">Open repository</span> <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="wiki-portal section-shell" aria-labelledby="wiki-title">
+            <div class="portal-card glass">
+                <div class="portal-copy">
+                    <span class="eyebrow mono" data-i18n="portalEyebrow">THE EXTERNAL KNOWLEDGE BASE</span>
+                    <h2 id="wiki-title"><span data-i18n="portalHeadline">Everything about Patakyno.</span><br><span data-i18n="portalHeadlineSecond">All in one place.</span></h2>
+                    <p data-i18n="portalDescription">Explore the universe in the Patakyno wiki.</p>
+                    <a class="button button-primary" href="https://patakyno.miraheze.org/" target="_blank" rel="noopener noreferrer">
+                        <span data-i18n="openMiraheze">Visit Miraheze</span> <span aria-hidden="true">↗</span>
+                    </a>
+                </div>
+                <div class="portal-stamp mono" aria-hidden="true"><span class="wiki-symbol"></span><span><span data-i18n="wiki">WIKI</span><br><span data-i18n="archiveWord">ARCHIVE</span></span><span>↗</span></div>
+            </div>
+        </section>
+
+        <section class="contact-section section-shell" id="contacts" aria-labelledby="contacts-title">
+            <div class="contact-card glass">
+                <div>
+                    <span class="eyebrow mono" data-i18n="contactEyebrow">06 / CONTACT</span>
+                    <h2 id="contacts-title" data-i18n="contactTitle">Stay in touch.</h2>
+                    <p class="contact-site"><a href="https://patakyno.github.io" target="_blank" rel="noopener noreferrer">patakyno.github.io</a></p>
+                </div>
+                <div class="social-links" aria-label="Social media" data-i18n-attr="aria-label:socialLinksLabel">
+                    <a class="social-link" href="https://twitter.com/patakyno" target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 17.8h1.7L7.2 4.1H5.4l12.4 15.7Z"/></svg></a>
+                    <a class="social-link" href="https://github.com/patakyno" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.61 1.21 3.25.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.07-1.15 3.07-1.15.61 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.24-5.11 5.52.4.35.75 1.03.75 2.08v3.09c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .9Z"/></svg></a>
+                    <a class="social-link" href="https://youtube.com/@patakyno" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/></svg></a>
+                    <a class="social-link" href="https://www.tiktok.com/@patakyno" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 6.2a5.8 5.8 0 0 1-3.5-1.1 5.8 5.8 0 0 1-2-2.8h-3.6v14.1a2.8 2.8 0 1 1-2.8-2.8c.5 0 .9.1 1.3.3v-3.7a6.6 6.6 0 1 0 5.1 6.4V9.4a9.3 9.3 0 0 0 5.5 1.8V7.6c0-.5 0-1-.1-1.4Z"/></svg></a>
+                    <a class="social-link" href="https://t.me/patakyno" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m23.5 2.8-3.6 18c-.3 1.3-1 1.6-2.1 1l-5.8-4.3-2.8 2.7c-.3.3-.6.6-1.2.6l.4-5.9L19.2 5c.5-.4-.1-.7-.7-.3L5.2 13.2l-5.8-1.8c-1.3-.4-1.3-1.3.3-1.9L22.1.3c1.1-.4 2 .3 1.4 2.5Z"/></svg></a>
+                    <a class="social-link" href="https://t.me/patakynotimes" target="_blank" rel="noopener noreferrer" aria-label="The Patakyno Times on Telegram" title="The Patakyno Times on Telegram" data-i18n-attr="aria-label:timesTelegram;title:timesTelegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m23.5 2.8-3.6 18c-.3 1.3-1 1.6-2.1 1l-5.8-4.3-2.8 2.7c-.3.3-.6.6-1.2.6l.4-5.9L19.2 5c.5-.4-.1-.7-.7-.3L5.2 13.2l-5.8-1.8c-1.3-.4-1.3-1.3.3-1.9L22.1.3c1.1-.4 2 .3 1.4 2.5Z"/></svg></a>
+                </div>
+            </div>
         </section>
     </main>
 
-    <footer id="footer">Республика Патакино © 2025</footer>
-    <script src="js/main.js"></script>
+    <footer class="site-footer section-shell">
+        <a class="footer-brand" href="#top"><span data-i18n="headerTitle">Patakyno Universe</span><span class="brand-period">.</span></a>
+        <a class="footer-site" href="https://patakyno.github.io" target="_blank" rel="noopener noreferrer">patakyno.github.io</a>
+        <span data-i18n="footerCopyright">Republic of Patakyno © 2025–2027</span>
+        <a class="footer-top mono" href="#top"><span data-i18n="backToTop">BACK TO TOP</span> ↑</a>
+    </footer>
+
+    <dialog class="terminal glass" id="terminal" aria-labelledby="terminal-title">
+        <div class="terminal-head">
+            <span class="mono" id="terminal-title" data-i18n="terminalTitle">PK / SYSTEM TERMINAL</span>
+            <button class="terminal-close" type="button" aria-label="Close terminal" data-i18n-attr="aria-label:closeTerminal">×</button>
+        </div>
+        <div class="terminal-body">
+            <p><span data-i18n="terminalIntro">Patakyno archive system. Type</span> <span class="mono">help</span> <span data-i18n="terminalIntroEnd">for available commands.</span></p>
+            <div class="terminal-output" aria-live="polite"></div>
+            <form class="terminal-form">
+                <label for="terminal-input" class="mono">GUEST&gt;</label>
+                <input id="terminal-input" autocomplete="off" spellcheck="false" aria-label="Terminal command" data-i18n-attr="aria-label:terminalCommand">
+            </form>
+        </div>
+    </dialog>
+    <dialog class="pedro-terminal glass" id="pedro-terminal" aria-labelledby="pedro-terminal-title" tabindex="-1">
+        <div class="pedro-terminal-head">
+            <span class="mono" id="pedro-terminal-title" data-i18n="pedroTerminalTitle">LOS PEDRILOS / SEALED ARCHIVE</span>
+            <button class="terminal-close" id="pedro-terminal-close" type="button" aria-label="Close terminal" data-i18n-attr="aria-label:closeTerminal">×</button>
+        </div>
+        <div class="pedro-terminal-body">
+            <p data-i18n="pedroTerminalIntro">LOCAL SIMULATION · Press any key or tap to continue.</p>
+            <pre class="pedro-terminal-output" id="pedro-terminal-output" aria-live="polite"></pre>
+            <p class="pedro-terminal-prompt mono" id="pedro-terminal-prompt">GUEST&gt; <span class="pedro-terminal-cursor" aria-hidden="true">_</span></p>
+            <p class="pedro-terminal-status" id="pedro-terminal-status" aria-live="polite"></p>
+        </div>
+    </dialog>
+    <div class="breach-reveal" id="breach-reveal" hidden aria-hidden="true">
+        <svg class="breach-cracks" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M512 0 490 108 530 174 470 238 523 301 461 362 501 427 432 493 469 552 400 612 435 680 385 800M490 108 396 127 350 84M530 174 626 154 688 102M470 238 361 242 291 207M523 301 640 289 714 319M461 362 347 390 284 452M501 427 609 453 682 421M432 493 318 503 243 562M469 552 584 583 652 553M400 612 292 650 231 705M435 680 527 726 579 800"/>
+        </svg>
+        <img src="images/media/characters/FatMom4Unhappy.png" alt="Unhappy Fat Mom" data-i18n-attr="alt:unhappyFatMomAlt">
+        <div class="breach-controls">
+            <p id="breach-audio-status" aria-live="polite"></p>
+            <button id="breach-replay-audio" type="button" hidden data-i18n="breachSoundBlocked">Tap the screen to play the sound.</button>
+            <button id="breach-dismiss" type="button" data-i18n="closeReveal">Close reveal</button>
+        </div>
+    </div>
+    <div class="breach-video-screen" id="breach-video-screen" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Patakaface video" data-i18n-attr="aria-label:patakafaceVideoLabel" tabindex="-1">
+        <video id="breach-video" src="media/sources/atypotak.mp4" playsinline preload="auto"></video>
+        <p class="breach-video-subtitle" data-i18n="breachVideoSubtitle">МОЯ РАБОТА - ОТДЫХ, А ТЫ - ПОТАК</p>
+        <p class="breach-video-status" id="breach-video-status" aria-live="polite"></p>
+        <button class="breach-video-action" id="breach-video-action" type="button" hidden data-i18n="videoPlayLabel">Tap to play video</button>
+        <button class="breach-video-close" id="breach-video-close" type="button" aria-label="Close video" data-i18n-attr="aria-label:closeVideo" hidden>×</button>
+    </div>
+    <audio id="roofbreaking-audio" src="media/sources/roofbreaking.mp3" preload="auto"></audio>
+    <script type="module" src="js/easter-eggs.js"></script>
 </body>
 </html>

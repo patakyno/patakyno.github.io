@@ -1,0 +1,619 @@
+[
+  {
+    "id": "cellophane",
+    "category": "characters",
+    "src": "images/media/characters/Cellophane.png",
+    "title": {
+      "en": "Cellophane",
+      "ru": "Целлофан"
+    },
+    "alt": {
+      "en": "Cellophane character image",
+      "ru": "Изображение персонажа Целлофан"
+    }
+  },
+  {
+    "id": "characters-edward",
+    "category": "characters",
+    "src": "images/media/characters/Edward.png",
+    "title": {
+      "en": "Edward",
+      "ru": "Edward"
+    },
+    "alt": {
+      "en": "Edward",
+      "ru": "Edward"
+    }
+  },
+  {
+    "id": "fat-mom",
+    "category": "characters",
+    "src": "images/media/characters/FatMom.png",
+    "title": {
+      "en": "Pedro's Fat Mom (circle-like) variant 5",
+      "ru": "Жирная мамаша Педро (круглый вариант), вариант 5"
+    },
+    "alt": {
+      "en": "Pedro's Fat Mom, circle-like variant 5",
+      "ru": "Жирная мамаша Педро, круглый вариант 5"
+    }
+  },
+  {
+    "id": "patakyno-times-art",
+    "category": "characters",
+    "src": "images/media/characters/FatMom2.png",
+    "title": {
+      "en": "Pedro's Fat Mom (circle-like) variant 5 alt",
+      "ru": "Жирная мамаша Педро (круглый вариант), вариант 5 alt"
+    },
+    "alt": {
+      "en": "Alternate Pedro's Fat Mom circle-like variant 5 sprite",
+      "ru": "Альтернативный спрайт Жирной мамаши Педро, круглый вариант 5"
+    }
+  },
+  {
+    "id": "fat-mom-unhappy",
+    "category": "characters",
+    "src": "images/media/characters/FatMom4Unhappy.png",
+    "title": {
+      "en": "Unhappy Fat Mom",
+      "ru": "Несчастная Мамаша"
+    },
+    "alt": {
+      "en": "Unhappy Fat Mom character sprite",
+      "ru": "Спрайт Несчастной Мамаши"
+    }
+  },
+  {
+    "id": "characters-hex",
+    "category": "characters",
+    "src": "images/media/characters/Hex.png",
+    "title": {
+      "en": "Hex",
+      "ru": "Hex"
+    },
+    "alt": {
+      "en": "Hex",
+      "ru": "Hex"
+    }
+  },
+  {
+    "id": "jepeg",
+    "category": "characters",
+    "src": "images/media/characters/JEPEG.png",
+    "title": {
+      "en": "JEPEG",
+      "ru": "JEPEG"
+    },
+    "alt": {
+      "en": "JEPEG character portrait",
+      "ru": "Портрет персонажа JEPEG"
+    }
+  },
+  {
+    "id": "gerald",
+    "category": "characters",
+    "src": "images/media/characters/Jerald.png",
+    "title": {
+      "en": "Jerald",
+      "ru": "Джеральд"
+    },
+    "alt": {
+      "en": "Jerald character portrait",
+      "ru": "Портрет персонажа Джеральд"
+    }
+  },
+  {
+    "id": "jerald-scarf-secondary",
+    "category": "characters",
+    "src": "images/media/characters/Jerald2.png",
+    "title": {
+      "en": "Jerald · alternate scarf",
+      "ru": "Джеральд · второй шарф"
+    },
+    "alt": {
+      "en": "Alternate scarf version of Jerald",
+      "ru": "Второй вариант шарфа Джеральда"
+    }
+  },
+  {
+    "id": "jeraldac-logo",
+    "category": "characters",
+    "src": "images/media/characters/Jerald3.png",
+    "title": {
+      "en": "Jerald · another sprite",
+      "ru": "Джеральд · ещё один спрайт"
+    },
+    "alt": {
+      "en": "Another Jerald sprite",
+      "ru": "Ещё один спрайт Джеральда"
+    }
+  },
+  {
+    "id": "kesha",
+    "category": "characters",
+    "src": "images/media/characters/Kesha.png",
+    "title": {
+      "en": "Kesha",
+      "ru": "Кеша"
+    },
+    "alt": {
+      "en": "Kesha character portrait",
+      "ru": "Портрет персонажа Кеша"
+    }
+  },
+  {
+    "id": "lataka",
+    "category": "characters",
+    "src": "images/media/characters/Lataka.png",
+    "eventDate": "2025-12-11",
+    "title": {
+      "en": "Lataka",
+      "ru": "Латака"
+    },
+    "alt": {
+      "en": "Lataka character portrait",
+      "ru": "Портрет персонажа Латака"
+    }
+  },
+  {
+    "id": "pataka",
+    "category": "characters",
+    "src": "images/media/characters/Pataka.png",
+    "title": {
+      "en": "Pataka",
+      "ru": "Патака"
+    },
+    "alt": {
+      "en": "Pataka character portrait",
+      "ru": "Портрет персонажа Патака"
+    }
+  },
+  {
+    "id": "pataka-archive",
+    "category": "characters",
+    "src": "images/media/characters/PatakaArchive.png",
+    "title": {
+      "en": "Pataka · earlier portrait",
+      "ru": "Патака · прежний образ"
+    },
+    "alt": {
+      "en": "Earlier portrait of Pataka",
+      "ru": "Прежний портрет Патаки"
+    }
+  },
+  {
+    "id": "patakaface",
+    "category": "characters",
+    "src": "images/media/characters/PatakaFace.png",
+    "title": {
+      "en": "PATAKAFACE",
+      "ru": "PATAKAFACE"
+    },
+    "alt": {
+      "en": "PATAKAFACE character sprite",
+      "ru": "Спрайт персонажа PATAKAFACE"
+    }
+  },
+  {
+    "id": "patakas-face",
+    "category": "characters",
+    "src": "images/media/characters/PatakasFace.png",
+    "eventDate": "2022-05-27",
+    "title": {
+      "en": "Pataka's Face",
+      "ru": "Лицо Патаки"
+    },
+    "alt": {
+      "en": "Pataka's face image",
+      "ru": "Изображение лица Патаки"
+    }
+  },
+  {
+    "id": "patakusin",
+    "category": "characters",
+    "src": "images/media/characters/PatakusinShuba.png",
+    "title": {
+      "en": "Patakusin Shuba",
+      "ru": "Патакусин Шуба"
+    },
+    "alt": {
+      "en": "Patakusin Shuba character portrait",
+      "ru": "Портрет персонажа Патакусин Шуба"
+    }
+  },
+  {
+    "id": "pedro",
+    "category": "characters",
+    "src": "images/media/characters/Pedro.png",
+    "title": {
+      "en": "Pedro",
+      "ru": "Педро"
+    },
+    "alt": {
+      "en": "Pedro character portrait",
+      "ru": "Портрет персонажа Педро"
+    }
+  },
+  {
+    "id": "pedro-grandfather",
+    "category": "characters",
+    "src": "images/media/characters/PedrosGrandFather.png",
+    "title": {
+      "en": "Pedro's Grandfather",
+      "ru": "Дед Педро"
+    },
+    "alt": {
+      "en": "Pedro's Grandfather character sprite",
+      "ru": "Спрайт Деда Педро"
+    }
+  },
+  {
+    "id": "petus",
+    "category": "characters",
+    "src": "images/media/characters/Petus.png",
+    "title": {
+      "en": "Petus",
+      "ru": "Петус"
+    },
+    "alt": {
+      "en": "Petus character portrait",
+      "ru": "Портрет персонажа Петус"
+    }
+  },
+  {
+    "id": "petus-scarf-secondary",
+    "category": "characters",
+    "src": "images/media/characters/Petus2.png",
+    "title": {
+      "en": "Petus · alternate scarf",
+      "ru": "Петус · второй шарф"
+    },
+    "alt": {
+      "en": "Alternate scarf version of Petus",
+      "ru": "Второй вариант шарфа Петуса"
+    }
+  },
+  {
+    "id": "tony-louie",
+    "category": "characters",
+    "src": "images/media/characters/TonyLouie.png",
+    "title": {
+      "en": "Tony Louie",
+      "ru": "Тони Луи"
+    },
+    "alt": {
+      "en": "Tony Louie character portrait",
+      "ru": "Портрет персонажа Тони Луи"
+    }
+  },
+  {
+    "id": "patakyno-coat-of-arms",
+    "category": "flags",
+    "src": "images/media/flags/Coat_of_arms_of_Patakyno.png",
+    "title": {
+      "en": "Coat of arms of Patakyno",
+      "ru": "Герб Патакино"
+    },
+    "alt": {
+      "en": "Coat of arms of Patakyno",
+      "ru": "Герб Патакино"
+    }
+  },
+  {
+    "id": "mexico-coat-of-arms",
+    "category": "flags",
+    "src": "images/media/flags/Coat_of_arms_of_Pedros_Mexico.svg",
+    "title": {
+      "en": "Coat of arms of Mexico",
+      "ru": "Герб Мексики"
+    },
+    "alt": {
+      "en": "Coat of arms of Mexico",
+      "ru": "Герб Мексики"
+    }
+  },
+  {
+    "id": "israel-flag",
+    "category": "flags",
+    "src": "images/media/flags/Flag_of_Israel.svg",
+    "title": {
+      "en": "Flag of Israel",
+      "ru": "Флаг Израиля"
+    },
+    "alt": {
+      "en": "Flag of Israel",
+      "ru": "Флаг Израиля"
+    }
+  },
+  {
+    "id": "mexico-flag",
+    "category": "flags",
+    "src": "images/media/flags/Flag_of_Mexico.svg",
+    "title": {
+      "en": "Flag of Mexico",
+      "ru": "Флаг Мексики"
+    },
+    "alt": {
+      "en": "Flag of Mexico",
+      "ru": "Флаг Мексики"
+    }
+  },
+  {
+    "id": "iran-flag",
+    "category": "flags",
+    "src": "images/media/flags/Hex_Iran_flag.svg",
+    "title": {
+      "en": "Flag of Iran",
+      "ru": "Флаг Ирана"
+    },
+    "alt": {
+      "en": "Flag of Iran",
+      "ru": "Флаг Ирана"
+    }
+  },
+  {
+    "id": "latakian-syria-flag",
+    "category": "flags",
+    "src": "images/media/flags/Latakian_Syria_flag.svg",
+    "title": {
+      "en": "Flag of Latakian Syria",
+      "ru": "Флаг Латакийской Сирии"
+    },
+    "alt": {
+      "en": "Flag of Latakian Syria",
+      "ru": "Флаг Латакийской Сирии"
+    }
+  },
+  {
+    "id": "patakyno-flag",
+    "category": "flags",
+    "src": "images/media/flags/Patakyno_flag.svg",
+    "title": {
+      "en": "Flag of the Republic of Patakyno",
+      "ru": "Флаг Республики Патакино"
+    },
+    "alt": {
+      "en": "Flag of the Republic of Patakyno",
+      "ru": "Флаг Республики Патакино"
+    }
+  },
+  {
+    "id": "mexico-presidential-standard",
+    "category": "flags",
+    "src": "images/media/flags/Pedros_Mexican_Presidential_Standard.svg",
+    "title": {
+      "en": "Pedro's Mexican presidential standard",
+      "ru": "Президентский штандарт Педро в Мексике"
+    },
+    "alt": {
+      "en": "Pedro's Mexican presidential standard",
+      "ru": "Президентский штандарт Педро в Мексике"
+    }
+  },
+  {
+    "id": "patakyno-symbol",
+    "category": "flags",
+    "src": "images/media/flags/Simbolo_de-Patakyno_sol_Patak.svg",
+    "title": {
+      "en": "Patakyno sun symbol",
+      "ru": "Солнечный символ Патакино"
+    },
+    "alt": {
+      "en": "Sun symbol of Patakyno",
+      "ru": "Солнечный символ Патакино"
+    }
+  },
+  {
+    "id": "latakian-syria-presidential-standard",
+    "category": "flags",
+    "src": "images/media/flags/Standard_of_the_President_of_Latakian_Syria.svg",
+    "title": {
+      "en": "Presidential standard of Latakian Syria",
+      "ru": "Президентский штандарт Латакийской Сирии"
+    },
+    "alt": {
+      "en": "Standard of the President of Latakian Syria",
+      "ru": "Штандарт президента Латакийской Сирии"
+    }
+  },
+  {
+    "id": "patakyno-presidential-standard",
+    "category": "flags",
+    "src": "images/media/flags/Standard_of_the_President_of_Patakyno.svg",
+    "title": {
+      "en": "Presidential standard of Patakyno",
+      "ru": "Президентский штандарт Патакино"
+    },
+    "alt": {
+      "en": "Standard of the President of Patakyno",
+      "ru": "Штандарт президента Патакино"
+    }
+  },
+  {
+    "id": "afghanistan-presidential-standard",
+    "category": "flags",
+    "src": "images/media/flags/Standard_of_the_President_of_Tony_Louie_Afghanistan.svg",
+    "title": {
+      "en": "Presidential standard of Afghanistan",
+      "ru": "Президентский штандарт Афганистана"
+    },
+    "alt": {
+      "en": "Standard of the President of Tony Louie's Afghanistan",
+      "ru": "Штандарт президента Афганистана Тони Луи"
+    }
+  },
+  {
+    "id": "afghanistan-flag",
+    "category": "flags",
+    "src": "images/media/flags/Tony_Louies_afghanistan_flag.svg",
+    "title": {
+      "en": "Flag of Afghanistan",
+      "ru": "Флаг Афганистана"
+    },
+    "alt": {
+      "en": "Flag of Afghanistan",
+      "ru": "Флаг Афганистана"
+    }
+  },
+  {
+    "id": "patakyno-independence",
+    "category": "memes",
+    "src": "images/media/memes/Independence.png",
+    "eventDate": "2025-07-04",
+    "title": {
+      "en": "Patakyno independence",
+      "ru": "Независимость Патакино"
+    },
+    "alt": {
+      "en": "Patakyno independence",
+      "ru": "Независимость Патакино"
+    }
+  },
+  {
+    "id": "jerald-2019",
+    "category": "other",
+    "src": "images/media/other/Jerald2019.jpg",
+    "title": {
+      "en": "Jerald · 2019",
+      "ru": "Джеральд · 2019"
+    },
+    "alt": {
+      "en": "Early Jerald from 2019",
+      "ru": "Ранний Джеральд, 2019 год"
+    }
+  },
+  {
+    "id": "jerald-2020",
+    "category": "other",
+    "src": "images/media/other/Jerald2020.jpg",
+    "title": {
+      "en": "Jerald · 2020",
+      "ru": "Джеральд · 2020"
+    },
+    "alt": {
+      "en": "Early Jerald from 2020",
+      "ru": "Ранний Джеральд, 2020 год"
+    }
+  },
+  {
+    "id": "jerald-2021",
+    "category": "other",
+    "src": "images/media/other/Jerald2021.jpg",
+    "title": {
+      "en": "Jerald · 2021",
+      "ru": "Джеральд · 2021"
+    },
+    "alt": {
+      "en": "Early Jerald from 2021",
+      "ru": "Ранний Джеральд, 2021 год"
+    }
+  },
+  {
+    "id": "jerald-2022",
+    "category": "other",
+    "src": "images/media/other/Jerald2022.jpg",
+    "title": {
+      "en": "Jerald · 2022",
+      "ru": "Джеральд · 2022"
+    },
+    "alt": {
+      "en": "Early Jerald from 2022",
+      "ru": "Ранний Джеральд, 2022 год"
+    }
+  },
+  {
+    "id": "jerald-june-2022",
+    "category": "other",
+    "src": "images/media/other/JeraldJune2022.jpg",
+    "eventDate": "2022-06-05",
+    "title": {
+      "en": "Jerald · June 5, 2022",
+      "ru": "Джеральд · 5 июня 2022"
+    },
+    "alt": {
+      "en": "Recognizable Patakyno rabbit from June 5, 2022",
+      "ru": "Узнаваемый кролик Патакино, 5 июня 2022 года"
+    }
+  },
+  {
+    "id": "jerald-pedro-petus",
+    "category": "other",
+    "src": "images/media/other/JeraldPedroPetus.png",
+    "eventDate": "2024-10-20",
+    "title": {
+      "en": "Jerald, Pedro, and Petus",
+      "ru": "Джеральд, Педро и Петус"
+    },
+    "alt": {
+      "en": "Jerald, Pedro, and Petus in the archive story",
+      "ru": "Джеральд, Педро и Петус в истории архива"
+    }
+  },
+  {
+    "id": "jerald-spring-2022",
+    "category": "other",
+    "src": "images/media/other/JeraldSpring2022.jpg",
+    "title": {
+      "en": "Jerald · spring 2022",
+      "ru": "Джеральд · весна 2022"
+    },
+    "alt": {
+      "en": "Early embryo form of Jerald from spring 2022",
+      "ru": "Зародыш Jerald, весна 2022 года"
+    }
+  },
+  {
+    "id": "old-kesha",
+    "category": "other",
+    "src": "images/media/other/OldKesha.jpg",
+    "title": {
+      "en": "Old Kesha · formation stage",
+      "ru": "Старый Кеша · стадия формирования"
+    },
+    "alt": {
+      "en": "Early formation stage of Kesha",
+      "ru": "Ранняя стадия формирования Кеши"
+    }
+  },
+  {
+    "id": "other-pataka-drawing",
+    "category": "other",
+    "src": "images/media/other/PatakaDrawing.png",
+    "title": {
+      "en": "Pataka Drawing",
+      "ru": "Рисунок Патаки"
+    },
+    "alt": {
+      "en": "Drawing of Pataka",
+      "ru": "Рисунок Патаки"
+    }
+  },
+  {
+    "id": "pedro-in-alr-2024",
+    "category": "other",
+    "src": "images/media/other/PedroinALR2024.png",
+    "title": {
+      "en": "Pedro in A Long Road",
+      "ru": "Педро в A Long Road"
+    },
+    "alt": {
+      "en": "Pedro in the Roblox game A Long Road, 2024",
+      "ru": "Педро в игре Roblox A Long Road, 2024 год"
+    }
+  },
+  {
+    "id": "pedro-without-nose",
+    "category": "other",
+    "src": "images/media/other/Withoutnose.jpg",
+    "eventDate": "2024-10-23",
+    "title": {
+      "en": "Pedro without his nose",
+      "ru": "Педро без носа"
+    },
+    "alt": {
+      "en": "Pedro after his nose is removed",
+      "ru": "Педро после удаления носа"
+    }
+  }
+]
