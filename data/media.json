@@ -364,16 +364,16 @@
     }
   },
   {
-    "id": "characters-kesha-center",
+    "id": "characters-kesha-in-2026",
     "category": "characters",
-    "src": "media/characters/KeshaCenter.png",
+    "src": "media/characters/KeshaIn2026.png",
     "title": {
-      "en": "Kesha Center",
-      "ru": "Kesha Center"
+      "en": "Kesha in 2026",
+      "ru": "Кеша в 2026 году"
     },
     "alt": {
-      "en": "Kesha Center",
-      "ru": "Kesha Center"
+      "en": "Kesha character sprite from 2026",
+      "ru": "Спрайт Кеши 2026 года"
     }
   },
   {

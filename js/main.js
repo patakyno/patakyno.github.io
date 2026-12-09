@@ -1119,7 +1119,7 @@ const chronicleEntries = [
     },
     {
         date: { en: "October–November 2024", ru: "Октябрь–ноябрь 2024" },
-        title: { en: "Pedro, Petus and Jerald reach their final forms", ru: "Педро, Петус и Джеральд окончательно формируются" },
+        title: { en: "Pedro, Jerald and Petus reach their final forms", ru: "Педро, Джеральд и Петус окончательно формируются" },
         description: {
             en: "Pedro, Petus and Jerald reach their final forms in autumn 2024, around the time Roblox added accessory size adjustment. Jerald reaches his final form first with a black scarf, then with a pink scarf.",
             ru: "Осенью 2024 года Педро, Петус и Джеральд окончательно формируются — примерно тогда же, когда в Roblox добавили настройку размеров аксессуаров. Джеральд сначала достигает финальной формы с чёрным шарфом, а затем — с розовым."
@@ -1173,10 +1173,6 @@ const chronicleEntries = [
         ]
     },
     {
-        type: "era",
-        title: { en: "Patakyno and the formation of the universe", ru: "Патакино и становление вселенной" }
-    },
-    {
         date: { en: "January 8, 2025", ru: "8 января 2025" },
         title: { en: "Pedro's Fat Mom appears", ru: "Появляется Жирная мамаша Педро" },
         description: {
@@ -1222,6 +1218,10 @@ const chronicleEntries = [
         ]
     },
     {
+        type: "era",
+        title: { en: "Patakyno and the formation of the universe", ru: "Патакино и становление вселенной" }
+    },
+    {
         date: { en: "January 19, 2025", ru: "19 января 2025" },
         title: { en: "The name Patakyno appears", ru: "Появляется название Патакино" },
         description: {
@@ -1254,11 +1254,20 @@ const chronicleEntries = [
             en: "Tony Louie becomes part of the universe.",
             ru: "Тони Луи становится частью вселенной."
         },
-        images: [{
-            src: "media/characters/TonyLouie.png",
-            label: { en: "Tony Louie", ru: "Тони Луи", es: "Tony Louie", uk: "Тоні Луї", he: "טוני לואי" },
-            alt: { en: "Tony Louie character sprite", ru: "Спрайт персонажа Тони Луи", es: "Sprite del personaje Tony Louie", uk: "Спрайт персонажа Тоні Луї", he: "ספרייט של הדמות טוני לואי" }
-        }]
+        images: [
+            {
+                src: "media/characters/TonyLouie.png",
+                label: { en: "Louie", ru: "Луи", es: "Louie", uk: "Луї", he: "לואי" },
+                alt: { en: "Louie character sprite", ru: "Спрайт персонажа Луи", es: "Sprite del personaje Louie", uk: "Спрайт персонажа Луї", he: "ספרייט של הדמות לואי" },
+                fit: "contain"
+            },
+            {
+                src: "media/characters/Tony2.png",
+                label: { en: "Tony Louie 2", ru: "Тони Луи 2", es: "Tony Louie 2", uk: "Тоні Луї 2", he: "טוני לואי 2" },
+                alt: { en: "Tony Louie 2 character sprite", ru: "Спрайт персонажа Тони Луи 2", es: "Sprite del personaje Tony Louie 2", uk: "Спрайт персонажа Тоні Луї 2", he: "ספרייט של הדמות טוני לואי 2" },
+                fit: "contain"
+            }
+        ]
     },
     {
         date: { en: "June 26, 2025", ru: "26 июня 2025" },
@@ -1284,7 +1293,8 @@ const chronicleEntries = [
             {
                 src: "media/memes/Independence.png",
                 label: { en: "Patakyno independence", ru: "Независимость Патакино" },
-                alt: { en: "Patakyno independence", ru: "Независимость Патакино" }
+                alt: { en: "Patakyno independence", ru: "Независимость Патакино" },
+                fit: "contain"
             }
         ]
     },
