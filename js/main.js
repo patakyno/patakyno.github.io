@@ -1,3 +1,5 @@
+import { contentTranslations } from "./content-locales.js";
+
 const translations = {
     en: {
         title: "The Patakyno Universe",
@@ -49,7 +51,8 @@ const translations = {
         countrySymbolLabel: "SYMBOL",
         countryStandardLabel: "PRESIDENTIAL STANDARD",
         countrySymbolUnavailable: "Image unavailable",
-        countryDetailsPending: "Further details will be added to the archive.",
+        countryCapitalLabel: "Capital",
+        countryLeaderSinceLabel: "in office since",
         charactersEyebrow: "01 / CHARACTER ARCHIVE",
         charactersTitle: "Meet the characters",
         characterCount: "16 DOSSIERS",
@@ -81,16 +84,14 @@ const translations = {
         mediaSortLabel: "Media sorting",
         mediaSortAlphabetical: "Sort alphabetically",
         mediaSortFlagsGrouped: "Group flags by country",
-        mediaSortDate: "Sort by event date, newest first",
-        mediaSortNoDates: "No confirmed event dates for this category; items keep their archive order.",
-        mediaSortUndated: "Items without a confirmed event date keep their archive order.",
-        mediaSortFlagsNoDates: "No confirmed event dates; flags are grouped by country.",
-        mediaSortFlagsUndated: "Confirmed dates sort newest first; undated flags follow country groups.",
+        mediaSortMeaning: "Group media by topic",
         mediaLoading: "Loading the archive…",
         mediaLoadError: "The media archive could not be loaded. Please try again later.",
         mediaCategoryEmpty: "There are no items in this category yet.",
         mediaSourceLabel: "Open the original media source",
         mediaUnavailable: "Original image is currently unavailable.",
+        mediaPreviewLabel: "Image preview",
+        mediaPreviewClose: "Close image preview",
         portalEyebrow: "THE EXTERNAL KNOWLEDGE BASE",
         portalHeadline: "Everything about Patakyno.",
         portalHeadlineSecond: "All in one place.",
@@ -127,12 +128,19 @@ const translations = {
         videoSoundLabel: "Enable video sound",
         videoPlaybackError: "This video could not be played.",
         closeReveal: "Close reveal",
+        closeWinterEffect: "Close winter effect",
+        spritePickerLabel: "Character sprite options",
+        patakafaceSprite: "PATAKAFACE",
+        pedroFatMomSprite: "Pedro's Fat Mom 5",
+        pinkScarfSprite: "Pink scarf",
+        blackScarfSprite: "Black scarf",
+        whiteScarfSprite: "White scarf",
         aboutPageEyebrow: "ABOUT THE UNIVERSE",
         backHome: "Back to home"
     },
     ru: {
         title: "Вселенная Патакино",
-        headerTitle: "Патакино",
+        headerTitle: "Вселенная Патакино",
         description: "Вселенная Патакино — персонажи, страны, история и медиа.",
         skip: "К содержимому",
         navLabel: "Основная навигация",
@@ -180,7 +188,8 @@ const translations = {
         countrySymbolLabel: "СИМВОЛ",
         countryStandardLabel: "ПРЕЗИДЕНТСКИЙ ШТАНДАРТ",
         countrySymbolUnavailable: "Изображение недоступно",
-        countryDetailsPending: "Дополнительные сведения появятся в архиве.",
+        countryCapitalLabel: "Столица",
+        countryLeaderSinceLabel: "у власти с",
         charactersEyebrow: "01 / АРХИВ ПЕРСОНАЖЕЙ",
         charactersTitle: "Персонажи",
         characterCount: "16 ДОСЬЕ",
@@ -212,16 +221,14 @@ const translations = {
         mediaSortLabel: "Сортировка медиа",
         mediaSortAlphabetical: "Сортировать по алфавиту",
         mediaSortFlagsGrouped: "Группировать по странам",
-        mediaSortDate: "Сортировать по дате события, сначала новые",
-        mediaSortNoDates: "Для этой категории нет подтверждённых дат событий; сохранён порядок архива.",
-        mediaSortUndated: "Материалы без подтверждённой даты события остаются в порядке архива.",
-        mediaSortFlagsNoDates: "Подтверждённых дат событий нет; флаги сгруппированы по странам.",
-        mediaSortFlagsUndated: "Сначала идут события с новыми датами; флаги без дат сгруппированы по странам.",
+        mediaSortMeaning: "Группировать по темам",
         mediaLoading: "Загрузка архива…",
         mediaLoadError: "Не удалось загрузить медиаархив. Попробуйте позже.",
         mediaCategoryEmpty: "В этой категории пока нет материалов.",
         mediaSourceLabel: "Открыть исходный файл",
         mediaUnavailable: "Исходное изображение сейчас недоступно.",
+        mediaPreviewLabel: "Просмотр изображения",
+        mediaPreviewClose: "Закрыть просмотр изображения",
         portalEyebrow: "ВНЕШНЯЯ БАЗА ЗНАНИЙ",
         portalHeadline: "Всё о Патакино.",
         portalHeadlineSecond: "В одном месте.",
@@ -258,49 +265,511 @@ const translations = {
         videoSoundLabel: "Включить звук видео",
         videoPlaybackError: "Не удалось воспроизвести это видео.",
         closeReveal: "Закрыть заставку",
+        closeWinterEffect: "Закрыть зимний эффект",
+        spritePickerLabel: "Варианты спрайта персонажа",
+        patakafaceSprite: "ПАТАКАФЕЙС",
+        pedroFatMomSprite: "Жирная мамаша Педро 5",
+        pinkScarfSprite: "Розовый шарф",
+        blackScarfSprite: "Чёрный шарф",
+        whiteScarfSprite: "Белый шарф",
         aboutPageEyebrow: "О ВСЕЛЕННОЙ",
         backHome: "На главную"
+    },
+    es: {
+        title: "El universo de Patakyno",
+        headerTitle: "Universo Patakyno",
+        description: "El universo de Patakyno: descubre sus personajes, países, historias y medios.",
+        skip: "Saltar al contenido",
+        navLabel: "Navegación principal",
+        brandLabel: "El universo de Patakyno — inicio",
+        openMenu: "Abrir menú",
+        closeMenu: "Cerrar menú",
+        languageLabel: "Elegir idioma",
+        languageToggle: "Elegir idioma",
+        unknown: "Desconocido",
+        navHome: "Inicio",
+        navCountries: "Países",
+        navCharacters: "Personajes",
+        wiki: "Wiki",
+        archiveWord: "ARCHIVO",
+        knowledgeBase: "BASE DE CONOCIMIENTO",
+        openWiki: "Abrir la wiki",
+        wikiSearchDescription: "Busca en la wiki de Patakyno",
+        wikiSearchLabel: "Buscar en la wiki",
+        wikiSearchPlaceholder: "Buscar...",
+        navChronicle: "Cronología",
+        navMedia: "Medios",
+        navProjects: "Proyectos",
+        republic: "República de Patakyno",
+        unitedPatakia: "Patakia Unida",
+        patakyno: "Patakyno",
+        politiesLabel: "Entidades políticas",
+        heroTitlePrefix: "El",
+        heroTitleName: "Patakyno",
+        heroTitleSuffix: "Universo",
+        heroTagline: "Un mundo peculiar de conejos, repúblicas e historias.",
+        enterWiki: "Explorar la wiki",
+        explore: "Explorar",
+        heroIndex: "ARCHIVO · 001",
+        artCaption: "FIG. 01 — PATAKA",
+        scrollMore: "DESPLÁZATE PARA EXPLORAR",
+        countriesEyebrow: "02 / PAÍSES",
+        countriesTitle: "Países",
+        countriesLabel: "Países y entidades políticas",
+        countriesIntro: "Elige un país o una entidad política para abrir su expediente.",
+        countrySelection: "Selección de país",
+        countrySymbols: "Símbolos oficiales",
+        countryDossier: "EXPEDIENTE DEL PAÍS",
+        countryFlagLabel: "BANDERA",
+        countryCoatOfArmsLabel: "ESCUDO",
+        countrySymbolLabel: "SÍMBOLO",
+        countryStandardLabel: "ESTANDARTE PRESIDENCIAL",
+        countrySymbolUnavailable: "Imagen no disponible",
+        countryCapitalLabel: "Capital",
+        countryLeaderSinceLabel: "en el cargo desde",
+        charactersEyebrow: "01 / ARCHIVO DE PERSONAJES",
+        charactersTitle: "Conoce a los personajes",
+        characterCount: "16 EXPEDIENTES",
+        charactersIntro: "Elige un personaje para abrir su expediente. Cada perfil tiene su propio color.",
+        characterSelection: "Selección de personaje",
+        dossierLabel: "EXPEDIENTE DEL PERSONAJE",
+        missingPortrait: "RETRATO PENDIENTE",
+        unknownRole: "Cargo desconocido",
+        birthDateLabel: "FECHA DE NACIMIENTO",
+        birthPlaceLabel: "LUGAR DE NACIMIENTO",
+        birthDateUnknown: "Sin registrar",
+        birthPlaceUnknown: "Sin registrar",
+        chronicleEyebrow: "03 / CRONOLOGÍA",
+        chronicleTitle: "Cronología",
+        chronicleIntro: "De los primeros avatares de Roblox a la formación del universo de Patakyno.",
+        chronicleList: "Eventos en orden cronológico",
+        chronicleEraLabel: "ÉPOCA",
+        mediaEyebrow: "04 / ARCHIVO VISUAL",
+        mediaTitle: "Medios",
+        mediaCount: "15 ELEMENTOS",
+        mediaCategoriesLabel: "Categorías de medios",
+        mediaAllCategory: "Todo",
+        mediaCategoryCharacters: "Personajes",
+        mediaCategoryMemes: "Memes",
+        mediaCategoryScreenshots: "Capturas",
+        mediaCategoryPlaces: "Lugares",
+        mediaCategoryFlags: "Banderas",
+        mediaCategoryOther: "Otros",
+        mediaSortLabel: "Orden del archivo",
+        mediaSortAlphabetical: "Ordenar alfabéticamente",
+        mediaSortFlagsGrouped: "Agrupar banderas por país",
+        mediaSortMeaning: "Agrupar medios por tema",
+        mediaLoading: "Cargando el archivo…",
+        mediaLoadError: "No se pudo cargar el archivo multimedia. Inténtalo más tarde.",
+        mediaCategoryEmpty: "Todavía no hay elementos en esta categoría.",
+        mediaSourceLabel: "Abrir el archivo multimedia original",
+        mediaUnavailable: "La imagen original no está disponible.",
+        mediaPreviewLabel: "Vista previa de imagen",
+        mediaPreviewClose: "Cerrar vista previa",
+        portalEyebrow: "BASE DE CONOCIMIENTO EXTERNA",
+        portalHeadline: "Todo sobre Patakyno.",
+        portalHeadlineSecond: "En un solo lugar.",
+        portalDescription: "Explora el universo en la wiki de Patakyno.",
+        openMiraheze: "Visitar Miraheze",
+        projectsEyebrow: "05 / PROYECTOS",
+        projectsTitle: "Proyectos",
+        projectLabel: "PROYECTO DEL UNIVERSO",
+        timesDescription: "Noticias de IA generadas automáticamente sobre el universo de Patakyno.",
+        gameDescription: "Un proyecto de juego del universo de Patakyno.",
+        jeraldAcDescription: "Proyecto de autoclicker de Jerald.",
+        followTelegram: "Seguir en Telegram",
+        openRepository: "Abrir repositorio",
+        contactEyebrow: "06 / CONTACTO",
+        contactTitle: "Sigamos en contacto.",
+        socialLinksLabel: "Enlaces a redes sociales",
+        timesTelegram: "The Patakyno Times en Telegram",
+        footerCopyright: "República de Patakyno © 2025–2027",
+        backToTop: "VOLVER ARRIBA",
+        terminalTitle: "PK / TERMINAL DEL SISTEMA",
+        closeTerminal: "Cerrar terminal",
+        terminalIntro: "Sistema de archivo de Patakyno. Escribe",
+        terminalIntroEnd: "para ver los comandos disponibles.",
+        terminalCommand: "Comando del terminal",
+        keshaFlagEasterEgg: "Pulsa la bandera de Israel seis veces para abrir el terminal secreto del archivo",
+        pedroTerminalTitle: "ARCHIVO DE ISRAEL / LOS PEDRILOS",
+        pedroTerminalIntro: "SIMULACIÓN LOCAL · Pulsa cualquier tecla o toca la pantalla para continuar.",
+        unhappyFatMomAlt: "Fat Mom triste",
+        breachVideoSubtitle: "MI TRABAJO ES DESCANSAR, Y TÚ ERES POTAK.",
+        breachSoundBlocked: "Toca la pantalla para reproducir el sonido.",
+        patakafaceVideoLabel: "Vídeo de Patakaface",
+        closeVideo: "Cerrar vídeo",
+        videoPlayLabel: "Toca para reproducir el vídeo",
+        videoSoundLabel: "Activar el sonido del vídeo",
+        videoPlaybackError: "No se pudo reproducir este vídeo.",
+        closeReveal: "Cerrar revelación",
+        closeWinterEffect: "Cerrar efecto de invierno",
+        spritePickerLabel: "Opciones de aspecto del personaje",
+        patakafaceSprite: "PATAKAFACE",
+        pedroFatMomSprite: "Fat Mom de Pedro 5",
+        pinkScarfSprite: "Bufanda rosa",
+        blackScarfSprite: "Bufanda negra",
+        whiteScarfSprite: "Bufanda blanca",
+        aboutPageEyebrow: "SOBRE EL UNIVERSO",
+        backHome: "Volver al inicio"
+    },
+    uk: {
+        title: "Всесвіт Патакіно",
+        headerTitle: "Всесвіт Патакіно",
+        description: "Всесвіт Патакіно — персонажі, країни, історії та медіа.",
+        skip: "Перейти до вмісту",
+        navLabel: "Основна навігація",
+        brandLabel: "Всесвіт Патакіно — головна",
+        openMenu: "Відкрити меню",
+        closeMenu: "Закрити меню",
+        languageLabel: "Вибрати мову",
+        languageToggle: "Вибрати мову",
+        unknown: "Невідомо",
+        navHome: "Головна",
+        navCountries: "Країни",
+        navCharacters: "Персонажі",
+        wiki: "Вікі",
+        archiveWord: "АРХІВ",
+        knowledgeBase: "БАЗА ЗНАНЬ",
+        openWiki: "Відкрити вікі",
+        wikiSearchDescription: "Пошук у вікі Патакіно",
+        wikiSearchLabel: "Пошук у вікі",
+        wikiSearchPlaceholder: "Пошук...",
+        navChronicle: "Хронологія",
+        navMedia: "Медіа",
+        navProjects: "Проєкти",
+        republic: "Республіка Патакіно",
+        unitedPatakia: "Об'єднана Патакія",
+        patakyno: "Патакіно",
+        politiesLabel: "Політичні утворення",
+        heroTitlePrefix: "Всесвіт",
+        heroTitleName: "Патакіно",
+        heroTitleSuffix: "",
+        heroTagline: "Дивовижний світ кроликів, республік та історій.",
+        enterWiki: "Дослідити вікі",
+        explore: "Дослідити",
+        heroIndex: "АРХІВ · 001",
+        artCaption: "РИС. 01 — ПАТАКА",
+        scrollMore: "ПРОКРУТІТЬ, ЩОБ ДОСЛІДИТИ",
+        countriesEyebrow: "02 / КРАЇНИ",
+        countriesTitle: "Країни",
+        countriesLabel: "Країни та політичні утворення",
+        countriesIntro: "Виберіть країну або політичне утворення, щоб відкрити досьє.",
+        countrySelection: "Вибір країни",
+        countrySymbols: "Офіційна символіка",
+        countryDossier: "ДОСЬЄ КРАЇНИ",
+        countryFlagLabel: "ПРАПОР",
+        countryCoatOfArmsLabel: "ГЕРБ",
+        countrySymbolLabel: "СИМВОЛ",
+        countryStandardLabel: "ПРЕЗИДЕНТСЬКИЙ ШТАНДАРТ",
+        countrySymbolUnavailable: "Зображення недоступне",
+        countryCapitalLabel: "Столиця",
+        countryLeaderSinceLabel: "при владі з",
+        charactersEyebrow: "01 / АРХІВ ПЕРСОНАЖІВ",
+        charactersTitle: "Знайомтеся з персонажами",
+        characterCount: "16 ДОСЬЄ",
+        charactersIntro: "Виберіть персонажа, щоб відкрити його досьє. Кожен профіль має власний колір.",
+        characterSelection: "Вибір персонажа",
+        dossierLabel: "ДОСЬЄ ПЕРСОНАЖА",
+        missingPortrait: "ПОРТРЕТ ГОТУЄТЬСЯ",
+        unknownRole: "Посада невідома",
+        birthDateLabel: "ДАТА НАРОДЖЕННЯ",
+        birthPlaceLabel: "МІСЦЕ НАРОДЖЕННЯ",
+        birthDateUnknown: "Не вказана",
+        birthPlaceUnknown: "Не вказане",
+        chronicleEyebrow: "03 / ХРОНОЛОГІЯ",
+        chronicleTitle: "Хронологія",
+        chronicleIntro: "Від перших аватарів Roblox до становлення всесвіту Патакіно.",
+        chronicleList: "Події в хронологічному порядку",
+        chronicleEraLabel: "ЕПОХА",
+        mediaEyebrow: "04 / ВІЗУАЛЬНИЙ АРХІВ",
+        mediaTitle: "Медіа",
+        mediaCount: "15 ЕЛЕМЕНТІВ",
+        mediaCategoriesLabel: "Категорії медіа",
+        mediaAllCategory: "Усі",
+        mediaCategoryCharacters: "Персонажі",
+        mediaCategoryMemes: "Меми",
+        mediaCategoryScreenshots: "Знімки екрана",
+        mediaCategoryPlaces: "Місця",
+        mediaCategoryFlags: "Прапори",
+        mediaCategoryOther: "Інше",
+        mediaSortLabel: "Сортування медіа",
+        mediaSortAlphabetical: "Сортувати за абеткою",
+        mediaSortFlagsGrouped: "Групувати прапори за країнами",
+        mediaSortMeaning: "Групувати медіа за темами",
+        mediaLoading: "Завантаження архіву…",
+        mediaLoadError: "Не вдалося завантажити медіаархів. Спробуйте пізніше.",
+        mediaCategoryEmpty: "У цій категорії поки немає матеріалів.",
+        mediaSourceLabel: "Відкрити оригінальний медіафайл",
+        mediaUnavailable: "Оригінальне зображення зараз недоступне.",
+        mediaPreviewLabel: "Попередній перегляд зображення",
+        mediaPreviewClose: "Закрити попередній перегляд",
+        portalEyebrow: "ЗОВНІШНЯ БАЗА ЗНАНЬ",
+        portalHeadline: "Усе про Патакіно.",
+        portalHeadlineSecond: "В одному місці.",
+        portalDescription: "Досліджуйте всесвіт у вікі Патакіно.",
+        openMiraheze: "Відвідати Miraheze",
+        projectsEyebrow: "05 / ПРОЄКТИ",
+        projectsTitle: "Проєкти",
+        projectLabel: "ПРОЄКТ ВСЕСВІТУ",
+        timesDescription: "Автоматично створені ШІ-новини про всесвіт Патакіно.",
+        gameDescription: "Ігровий проєкт у всесвіті Патакіно.",
+        jeraldAcDescription: "Проєкт автоклікера Джеральда.",
+        followTelegram: "Стежити в Telegram",
+        openRepository: "Відкрити репозиторій",
+        contactEyebrow: "06 / КОНТАКТИ",
+        contactTitle: "Будьмо на зв'язку.",
+        socialLinksLabel: "Посилання на соціальні мережі",
+        timesTelegram: "The Patakyno Times у Telegram",
+        footerCopyright: "Республіка Патакіно © 2025–2027",
+        backToTop: "НАГОРУ",
+        terminalTitle: "PK / СИСТЕМНИЙ ТЕРМІНАЛ",
+        closeTerminal: "Закрити термінал",
+        terminalIntro: "Архівна система Патакіно. Введіть",
+        terminalIntroEnd: "щоб переглянути доступні команди.",
+        terminalCommand: "Команда термінала",
+        keshaFlagEasterEgg: "Натисніть прапор Ізраїлю шість разів, щоб відкрити таємний термінал архіву",
+        pedroTerminalTitle: "АРХІВ ІЗРАЇЛЮ / LOS PEDRILOS",
+        pedroTerminalIntro: "ЛОКАЛЬНА СИМУЛЯЦІЯ · Натисніть будь-яку клавішу або торкніться екрана, щоб продовжити.",
+        unhappyFatMomAlt: "Сумна Fat Mom",
+        breachVideoSubtitle: "МОЯ РОБОТА — ВІДПОЧИВАТИ, А ТИ — POTAK.",
+        breachSoundBlocked: "Торкніться екрана, щоб відтворити звук.",
+        patakafaceVideoLabel: "Відео Patakaface",
+        closeVideo: "Закрити відео",
+        videoPlayLabel: "Торкніться, щоб відтворити відео",
+        videoSoundLabel: "Увімкнути звук відео",
+        videoPlaybackError: "Не вдалося відтворити це відео.",
+        closeReveal: "Закрити заставку",
+        closeWinterEffect: "Закрити зимовий ефект",
+        spritePickerLabel: "Варіанти спрайта персонажа",
+        patakafaceSprite: "PATAKAFACE",
+        pedroFatMomSprite: "Fat Mom Педро 5",
+        pinkScarfSprite: "Рожевий шарф",
+        blackScarfSprite: "Чорний шарф",
+        whiteScarfSprite: "Білий шарф",
+        aboutPageEyebrow: "ПРО ВСЕСВІТ",
+        backHome: "На головну"
+    },
+    he: {
+        title: "היקום של פטאקינו",
+        headerTitle: "היקום של פטאקינו",
+        description: "היקום של פטאקינו — דמויות, מדינות, סיפורים ומדיה.",
+        skip: "דלג לתוכן",
+        navLabel: "ניווט ראשי",
+        brandLabel: "היקום של פטאקינו — דף הבית",
+        openMenu: "פתיחת התפריט",
+        closeMenu: "סגירת התפריט",
+        languageLabel: "בחירת שפה",
+        languageToggle: "בחירת שפה",
+        unknown: "לא ידוע",
+        navHome: "ראשי",
+        navCountries: "מדינות",
+        navCharacters: "דמויות",
+        wiki: "ויקי",
+        archiveWord: "ארכיון",
+        knowledgeBase: "מאגר ידע",
+        openWiki: "פתיחת הוויקי",
+        wikiSearchDescription: "חיפוש בוויקי של פטאקינו",
+        wikiSearchLabel: "חיפוש בוויקי",
+        wikiSearchPlaceholder: "חיפוש...",
+        navChronicle: "ציר זמן",
+        navMedia: "מדיה",
+        navProjects: "פרויקטים",
+        republic: "הרפובליקה של פטאקינו",
+        unitedPatakia: "פאטקיה המאוחדת",
+        patakyno: "פטאקינו",
+        politiesLabel: "ישויות מדיניות",
+        heroTitlePrefix: "היקום של",
+        heroTitleName: "פטאקינו",
+        heroTitleSuffix: "",
+        heroTagline: "עולם מסקרן של ארנבים, רפובליקות וסיפורים.",
+        enterWiki: "לחקור את הוויקי",
+        explore: "לחקור",
+        heroIndex: "ארכיון · 001",
+        artCaption: "איור 01 — פטאקה",
+        scrollMore: "גללו כדי לגלות",
+        countriesEyebrow: "02 / מדינות",
+        countriesTitle: "מדינות",
+        countriesLabel: "מדינות וישויות מדיניות",
+        countriesIntro: "בחרו מדינה או ישות מדינית כדי לפתוח את התיק שלה.",
+        countrySelection: "בחירת מדינה",
+        countrySymbols: "סמלים רשמיים",
+        countryDossier: "תיק מדינה",
+        countryFlagLabel: "דגל",
+        countryCoatOfArmsLabel: "סמל",
+        countrySymbolLabel: "סמל",
+        countryStandardLabel: "נס נשיאותי",
+        countrySymbolUnavailable: "התמונה אינה זמינה",
+        countryCapitalLabel: "עיר בירה",
+        countryLeaderSinceLabel: "מכהן מאז",
+        charactersEyebrow: "01 / ארכיון הדמויות",
+        charactersTitle: "הכירו את הדמויות",
+        characterCount: "16 תיקים",
+        charactersIntro: "בחרו דמות כדי לפתוח את התיק שלה. לכל פרופיל צבע הדגשה משלו.",
+        characterSelection: "בחירת דמות",
+        dossierLabel: "תיק דמות",
+        missingPortrait: "הדיוקן יתווסף בהמשך",
+        unknownRole: "תפקיד לא ידוע",
+        birthDateLabel: "תאריך לידה",
+        birthPlaceLabel: "מקום לידה",
+        birthDateUnknown: "לא תועד",
+        birthPlaceUnknown: "לא תועד",
+        chronicleEyebrow: "03 / ציר הזמן",
+        chronicleTitle: "ציר הזמן",
+        chronicleIntro: "מהאווטרים הראשונים ב-Roblox ועד להיווצרות היקום של פטאקינו.",
+        chronicleList: "אירועים בסדר כרונולוגי",
+        chronicleEraLabel: "תקופה",
+        mediaEyebrow: "04 / ארכיון חזותי",
+        mediaTitle: "מדיה",
+        mediaCount: "15 פריטים",
+        mediaCategoriesLabel: "קטגוריות מדיה",
+        mediaAllCategory: "הכול",
+        mediaCategoryCharacters: "דמויות",
+        mediaCategoryMemes: "ממים",
+        mediaCategoryScreenshots: "צילומי מסך",
+        mediaCategoryPlaces: "מקומות",
+        mediaCategoryFlags: "דגלים",
+        mediaCategoryOther: "אחר",
+        mediaSortLabel: "מיון מדיה",
+        mediaSortAlphabetical: "מיון לפי האלפבית",
+        mediaSortFlagsGrouped: "קיבוץ דגלים לפי מדינה",
+        mediaSortMeaning: "קיבוץ מדיה לפי נושא",
+        mediaLoading: "הארכיון נטען…",
+        mediaLoadError: "טעינת ארכיון המדיה נכשלה. נסו שוב מאוחר יותר.",
+        mediaCategoryEmpty: "אין עדיין פריטים בקטגוריה הזאת.",
+        mediaSourceLabel: "פתיחת קובץ המדיה המקורי",
+        mediaUnavailable: "התמונה המקורית אינה זמינה כרגע.",
+        mediaPreviewLabel: "תצוגה מקדימה של התמונה",
+        mediaPreviewClose: "סגירת התצוגה המקדימה",
+        portalEyebrow: "מאגר ידע חיצוני",
+        portalHeadline: "כל מה שצריך לדעת על פטאקינו.",
+        portalHeadlineSecond: "במקום אחד.",
+        portalDescription: "גלו את היקום בוויקי של פטאקינו.",
+        openMiraheze: "ביקור ב-Miraheze",
+        projectsEyebrow: "05 / פרויקטים",
+        projectsTitle: "פרויקטים",
+        projectLabel: "פרויקט מהיקום",
+        timesDescription: "חדשות AI שנוצרות אוטומטית על היקום של פטאקינו.",
+        gameDescription: "פרויקט משחק ביקום של פטאקינו.",
+        jeraldAcDescription: "פרויקט autoclicker של ג'רלד.",
+        followTelegram: "מעקב ב-Telegram",
+        openRepository: "פתיחת המאגר",
+        contactEyebrow: "06 / יצירת קשר",
+        contactTitle: "נשארים בקשר.",
+        socialLinksLabel: "קישורים לרשתות חברתיות",
+        timesTelegram: "The Patakyno Times ב-Telegram",
+        footerCopyright: "הרפובליקה של פטאקינו © 2025–2027",
+        backToTop: "חזרה למעלה",
+        terminalTitle: "PK / מסוף המערכת",
+        closeTerminal: "סגירת המסוף",
+        terminalIntro: "מערכת הארכיון של פטאקינו. הקלידו",
+        terminalIntroEnd: "כדי לראות את הפקודות הזמינות.",
+        terminalCommand: "פקודת מסוף",
+        keshaFlagEasterEgg: "לחצו על דגל ישראל שש פעמים כדי לפתוח את מסוף הארכיון הסודי",
+        pedroTerminalTitle: "ארכיון ישראל / LOS PEDRILOS",
+        pedroTerminalIntro: "הדמיה מקומית · לחצו על מקש כלשהו או געו במסך כדי להמשיך.",
+        unhappyFatMomAlt: "Fat Mom עצובה",
+        breachVideoSubtitle: "העבודה שלי היא לנוח, ואתה POTAK.",
+        breachSoundBlocked: "געו במסך כדי להשמיע את הצליל.",
+        patakafaceVideoLabel: "סרטון Patakaface",
+        closeVideo: "סגירת הסרטון",
+        videoPlayLabel: "געו כדי להפעיל את הסרטון",
+        videoSoundLabel: "הפעלת צליל הסרטון",
+        videoPlaybackError: "לא ניתן להפעיל את הסרטון הזה.",
+        closeReveal: "סגירת החשיפה",
+        closeWinterEffect: "סגירת אפקט החורף",
+        spritePickerLabel: "אפשרויות מראה הדמות",
+        patakafaceSprite: "PATAKAFACE",
+        pedroFatMomSprite: "Fat Mom של Pedro 5",
+        pinkScarfSprite: "צעיף ורוד",
+        blackScarfSprite: "צעיף שחור",
+        whiteScarfSprite: "צעיף לבן",
+        aboutPageEyebrow: "על היקום",
+        backHome: "חזרה לדף הבית"
     }
 };
+
+function localize(value, language = currentLanguage) {
+    if (value === null || value === undefined) return "";
+    if (Array.isArray(value)) return value.map((item) => localize(item, language));
+    if (typeof value === "string") {
+        const translated = contentTranslations[language]?.[value];
+        if (translated) return translated;
+        if (language !== "en" && /^[A-Z][a-z]+ \d{1,2}, \d{4}$/.test(value)) {
+            const date = new Date(`${value} UTC`);
+            if (!Number.isNaN(date.getTime())) {
+                return new Intl.DateTimeFormat(
+                    { es: "es-ES", ru: "ru-RU", uk: "uk-UA", he: "he-IL" }[language],
+                    { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" }
+                ).format(date);
+            }
+        }
+        return value;
+    }
+    if (typeof value !== "object") return String(value);
+
+    const source = value[language] ?? value.en ?? value.ru;
+    if (source !== undefined) {
+        if (typeof source === "string") {
+            return contentTranslations[language]?.[value.en] || localize(source, language);
+        }
+        return localize(source, language);
+    }
+    return Object.fromEntries(
+        Object.entries(value).map(([key, item]) => [key, localize(item, language)])
+    );
+}
 
 const countries = {
     patakyno: {
         en: "Republic of Patakyno",
         ru: "Республика Патакино",
-        image: "images/media/flags/Patakyno_flag.svg",
-        coatOfArmsImage: "images/media/flags/Coat_of_arms_of_Patakyno.png",
-        symbolImage: "images/media/flags/Simbolo_de-Patakyno_sol_Patak.svg",
-        presidentialStandardImage: "images/media/flags/Standard_of_the_President_of_Patakyno.svg",
+        image: "media/flags/Patakyno_flag.svg",
+        coatOfArmsImage: "media/flags/Coat_of_arms_of_Patakyno.png",
+        symbolImage: "media/flags/Simbolo_de-Patakyno_sol_Patak.svg",
+        presidentialStandardImage: "media/flags/Standard_of_the_President_of_Patakyno.svg",
         mark: "PK",
+        capital: { en: "Patakyno", ru: "Патакино" },
+        leaderSince: "2025-07-04",
         leader: { en: { role: "President", name: "Pataka" }, ru: { role: "Президент", name: "Патака" } },
         description: {
-            en: "A republic in the Patakyno Universe. Part of United Patakia.",
-            ru: "Республика во вселенной Патакино. Входит в Объединение Патакия."
+            en: "An independent republic in the Patakyno Universe. It declared independence on July 4, 2025, and is part of United Patakia.",
+            ru: "Независимая республика во вселенной Патакино. Провозгласила независимость 4 июля 2025 года и входит в Объединение Патакия."
         },
         alt: { en: "Flag of the Republic of Patakyno", ru: "Флаг Республики Патакино" }
     },
     mexico: {
         en: "Mexico", ru: "Мексика",
-        image: "images/media/flags/Flag_of_Mexico.svg",
-        coatOfArmsImage: "images/media/flags/Coat_of_arms_of_Pedros_Mexico.svg",
-        presidentialStandardImage: "images/media/flags/Pedros_Mexican_Presidential_Standard.svg",
-        leader: { en: { role: "Leader", name: "Pedro" }, ru: { role: "Лидер", name: "Педро" } },
+        image: "media/flags/Flag_of_Mexico.svg",
+        coatOfArmsImage: "media/flags/Coat_of_arms_of_Pedros_Mexico.svg",
+        presidentialStandardImage: "media/flags/Pedros_Mexican_Presidential_Standard.svg",
+        capital: { en: "Mexico City", ru: "Мехико" },
+        leaderSince: "2022-12-13",
+        leader: { en: { role: "President", name: "Pedro" }, ru: { role: "Президент", name: "Педро" } },
         description: {
-            en: "A country in the Patakyno Universe. Part of United Patakia.",
-            ru: "Страна во вселенной Патакино. Входит в Объединение Патакия."
+            en: "A country in the Patakyno Universe and part of United Patakia. President Pedro came to power after a coup on December 13, 2022, and leads the Los Pedrilos cartel.",
+            ru: "Страна во вселенной Патакино, входит в Объединение Патакия. Президент Педро пришёл к власти после переворота 13 декабря 2022 года и возглавляет картель Los Pedrilos."
         }
     },
     patakia: {
         en: "United Patakia", ru: "Объединение Патакия", mark: { en: "UP", ru: "ОП" },
+        image: "media/flags/Flag_of_the_United_Patakia_White_Scarf.svg",
+        symbolImage: "media/flags/UP_emblem.svg",
+        capital: null,
+        leaderSince: "2025-01-19",
         leader: { en: { role: "Head", name: "Petus" }, ru: { role: "Глава", name: "Петус" } },
         description: {
-            en: "A joint political bloc in the Patakyno Universe.",
-            ru: "Совместный политический блок во вселенной Патакино."
+            en: "A political bloc in the Patakyno Universe, formed on January 19, 2025, under Petus. Kameshkovo Republic is its ally, not a member.",
+            ru: "Политический блок во вселенной Патакино, образованный 19 января 2025 года под руководством Петуса. Камешковская республика — его союзник, но не участник."
         }
     },
     venezuela: {
-        en: "Venezuela", ru: "Венесуэла", flag: "🇻🇪",
-        leader: { en: { role: "Leader", name: "Jerald" }, ru: { role: "Лидер", name: "Джеральд" } },
+        en: "Venezuela", ru: "Венесуэла",
+        image: "media/flags/Flag_of_Venezuela.svg",
+        coatOfArmsImage: "media/flags/Coat_of_arms_of_Venezuela.svg",
+        presidentialStandardImage: "media/flags/Presidential_Standard_of_Venezuela.svg",
+        capital: { en: "Caracas", ru: "Каракас" },
+        leaderSince: "2023-10-31",
+        leader: { en: { role: "President", name: "Jerald" }, ru: { role: "Президент", name: "Джеральд" } },
         description: {
             en: "A country in the Patakyno Universe. Part of United Patakia.",
             ru: "Страна во вселенной Патакино. Входит в Объединение Патакия."
@@ -308,8 +777,12 @@ const countries = {
     },
     israel: {
         en: "Israel", ru: "Израиль",
-        image: "images/media/flags/Flag_of_Israel.svg",
-        leader: { en: { role: "Leader", name: "Kesha" }, ru: { role: "Лидер", name: "Кеша" } },
+        image: "media/flags/Flag_of_Israel.svg",
+        coatOfArmsImage: "media/flags/Emblem_of_Israel.svg",
+        presidentialStandardImage: "media/flags/Presidential_standard_of_Israel.svg",
+        capital: { en: "Jerusalem", ru: "Иерусалим" },
+        leaderSince: "2023-04-20",
+        leader: { en: { role: "President", name: "Kesha" }, ru: { role: "Президент", name: "Кеша" } },
         description: {
             en: "A country in the Patakyno Universe. Part of United Patakia.",
             ru: "Страна во вселенной Патакино. Входит в Объединение Патакия."
@@ -319,6 +792,7 @@ const countries = {
         en: "Kameshkovo Republic",
         ru: "Камешковская республика",
         mark: "KR",
+        capital: { en: "Kameshkovo", ru: "Камешково" },
         leader: {
             en: { role: "President", name: "Unknown" },
             ru: { role: "Президент", name: "Неизвестен" }
@@ -329,53 +803,71 @@ const countries = {
         }
     },
     uruguay: {
-        en: "Uruguay", ru: "Уругвай", flag: "🇺🇾",
-        leader: { en: { role: "Leader", name: "Edward" }, ru: { role: "Лидер", name: "Эдвард" } },
+        en: "Uruguay", ru: "Уругвай",
+        image: "media/flags/Flag_of_Uruguay.svg",
+        coatOfArmsImage: "media/flags/Coat_of_arms_of_Uruguay.svg",
+        presidentialStandardImage: "media/flags/Presidential_Standard_of_Uruguay.svg",
+        capital: { en: "Montevideo", ru: "Монтевидео" },
+        leaderSince: "2025-05-01",
+        leader: { en: { role: "President", name: "Edward" }, ru: { role: "Президент", name: "Эдвард" } },
         description: {
-            en: "A country in the Patakyno Universe. Part of United Patakia.",
-            ru: "Страна во вселенной Патакино. Входит в Объединение Патакия."
+            en: "A country in the Patakyno Universe and part of United Patakia. Edward took office after winning the election on May 1, 2025.",
+            ru: "Страна во вселенной Патакино, входит в Объединение Патакия. Эдвард пришёл к власти после победы на выборах 1 мая 2025 года."
         }
     },
     syria: {
         en: "Latakian Syria",
         ru: "Латакийская Сирия",
-        image: "images/media/flags/Latakian_Syria_flag.svg",
-        presidentialStandardImage: "images/media/flags/Standard_of_the_President_of_Latakian_Syria.svg",
-        flag: "🇸🇾",
-        leader: { en: { role: "Leader", name: "Lataka" }, ru: { role: "Лидер", name: "Латака" } },
+        image: "media/flags/Latakian_Syria_flag.svg",
+        presidentialStandardImage: "media/flags/Standard_of_the_President_of_Latakian_Syria.svg",
+        coatOfArmsImage: "media/flags/Emblem_of_Latakian_Syria.svg",
+        capital: { en: "Latakia", ru: "Латакия" },
+        leaderSince: "2024-10-20",
+        leader: { en: { role: "President", name: "Lataka" }, ru: { role: "Президент", name: "Латака" } },
         description: {
-            en: "A country in the Patakyno Universe. Part of United Patakia.",
-            ru: "Страна во вселенной Патакино. Входит в Объединение Патакия."
+            en: "A country in the Patakyno Universe and part of United Patakia. Lataka came to power after a coup on October 20, 2024.",
+            ru: "Страна во вселенной Патакино, входит в Объединение Патакия. Латака пришла к власти после переворота 20 октября 2024 года."
         },
         alt: { en: "Flag of Latakian Syria", ru: "Флаг Латакийской Сирии" }
     },
     iran: {
         en: "Iran", ru: "Иран",
-        image: "images/media/flags/Hex_Iran_flag.svg",
-        flag: "🇮🇷",
+        image: "media/flags/Hex_Iran_flag.svg",
+        coatOfArmsImage: "media/flags/Lion_and_Sun_Emblem_of_Persia.svg",
+        presidentialStandardImage: "media/flags/Standard_of_President_of_Iran.svg",
+        capital: { en: "Tehran", ru: "Тегеран" },
+        leaderSince: "2026-03-31",
         alt: { en: "Flag of Iran", ru: "Флаг Ирана" },
-        leader: { en: { role: "Leader", name: "Hex" }, ru: { role: "Лидер", name: "Хекс" } },
+        leader: { en: { role: "President", name: "Hex" }, ru: { role: "Президент", name: "Хекс" } },
         description: {
-            en: "A country in the Patakyno Universe. Part of United Patakia.",
-            ru: "Страна во вселенной Патакино. Входит в Объединение Патакия."
+            en: "A country in the Patakyno Universe and part of United Patakia. After the Iranian Revolution on March 31, 2026, it became a secular state.",
+            ru: "Страна во вселенной Патакино, входит в Объединение Патакия. После Иранской революции 31 марта 2026 года стала светским государством."
         }
     },
     afghanistan: {
         en: "Afghanistan",
         ru: "Афганистан",
-        image: "images/media/flags/Tony_Louies_afghanistan_flag.svg",
-        presidentialStandardImage: "images/media/flags/Standard_of_the_President_of_Tony_Louie_Afghanistan.svg",
-        flag: "🇦🇫",
-        leader: { en: { role: "Leader", name: "Tony Louie" }, ru: { role: "Лидер", name: "Тони Луи" } },
+        image: "media/flags/Tony_Louies_afghanistan_flag.svg",
+        coatOfArmsImage: "media/flags/Emblem_of_Tony_Louies_Afghanistan.svg",
+        presidentialStandardImage: "media/flags/Standard_of_the_President_of_Tony_Louie_Afghanistan.svg",
+        capital: { en: "Kabul", ru: "Кабул" },
+        leaderSince: "2022-08-22",
+        leader: { en: { role: "President", name: "Tony Louie" }, ru: { role: "Президент", name: "Тони Луи" } },
         description: {
-            en: "A country in the Patakyno Universe. Part of United Patakia.",
-            ru: "Страна во вселенной Патакино. Входит в Объединение Патакия."
+            en: "A country in the Patakyno Universe and part of United Patakia. Tony Louie came to power after a coup on August 22, 2022.",
+            ru: "Страна во вселенной Патакино, входит в Объединение Патакия. Тони Луи пришёл к власти после переворота 22 августа 2022 года."
         },
         alt: { en: "Afghan flag", ru: "Флаг Афганистана" }
     },
     spain: { en: "Spain", ru: "Испания", flag: "🇪🇸" },
     russia: { en: "Russia", ru: "Россия", flag: "🇷🇺" },
-    france: { en: "France", ru: "Франция", flag: "🇫🇷" },
+    france: {
+        en: "France",
+        ru: "Франция",
+        image: "media/flags/Flag_of_France.svg",
+        flag: "🇫🇷",
+        alt: { en: "Flag of France", ru: "Флаг Франции" }
+    },
     unknown: { en: "Unknown", ru: "Неизвестно", mark: "?" }
 };
 
@@ -401,10 +893,10 @@ const chronicleEntries = [
             ru: "Vercedius создавал кроликов в Roblox. Они случайно получились как скины; первым по сути стал прототип Jerald."
         },
         images: [
-            { src: "images/media/other/Jerald2019.jpg", label: "2019", alt: { en: "Early Jerald from 2019", ru: "Ранний Джеральд, 2019 год" } },
-            { src: "images/media/other/Jerald2020.jpg", label: "2020", alt: { en: "Early Jerald from 2020", ru: "Ранний Джеральд, 2020 год" } },
-            { src: "images/media/other/Jerald2021.jpg", label: "2021", alt: { en: "Early Jerald from 2021", ru: "Ранний Джеральд, 2021 год" } },
-            { src: "images/media/other/Jerald2022.jpg", label: "2022", alt: { en: "Early Jerald from 2022", ru: "Ранний Джеральд, 2022 год" } }
+            { src: "media/other/Jerald2019.jpg", label: "2019", alt: { en: "Early Jerald from 2019", ru: "Ранний Джеральд, 2019 год" } },
+            { src: "media/other/Jerald2020.jpg", label: "2020", alt: { en: "Early Jerald from 2020", ru: "Ранний Джеральд, 2020 год" } },
+            { src: "media/other/Jerald2021.jpg", label: { en: "Early 2021", ru: "Начало 2021 года" }, alt: { en: "Early Jerald prototype from 2021", ru: "Ранний прототип Джеральда, 2021 год" } },
+            { src: "media/other/Jerald2021_2.jpg", label: { en: "Mid-2021", ru: "Середина 2021 года" }, alt: { en: "Jerald prototype from mid-2021", ru: "Прототип Джеральда середины 2021 года" } },
         ]
     },
     {
@@ -416,7 +908,7 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "images/media/characters/PatakasFace.png",
+                src: "media/characters/PatakasFace.png",
                 label: { en: "Pataka's face", ru: "Лицо Патаки" },
                 alt: { en: "The Roblox face later associated with Pataka", ru: "Лицо Roblox, позже связанное с Патакой" }
             }
@@ -434,32 +926,55 @@ const chronicleEntries = [
             ru: "Считается датой появления Патакино — ещё не как вселенной, но уже с более узнаваемыми кроликами. Весной 2022 года сначала появился зародыш Jerald."
         },
         images: [
-            { src: "images/media/other/JeraldSpring2022.jpg", label: { en: "Spring 2022", ru: "Весна 2022 года" }, alt: { en: "Early embryo form of Jerald from spring 2022", ru: "Зародыш Jerald, весна 2022 года" } },
-            { src: "images/media/other/JeraldJune2022.jpg", label: { en: "June 5, 2022", ru: "5 июня 2022 года" }, alt: { en: "Recognizable Patakyno rabbit from June 5, 2022", ru: "Узнаваемый кролик Патакино, 5 июня 2022 года" } }
+            { src: "media/other/JeraldSpring2022.jpg", label: { en: "Spring 2022", ru: "Весна 2022 года" }, alt: { en: "Early embryo form of Jerald from spring 2022", ru: "Зародыш Jerald, весна 2022 года" } },
+            { src: "media/other/JeraldJune2022.jpg", label: { en: "June 5, 2022", ru: "5 июня 2022 года" }, alt: { en: "Recognizable Patakyno rabbit from June 5, 2022", ru: "Узнаваемый кролик Патакино, 5 июня 2022 года" } }
         ]
     },
     {
         date: { en: "2022–2023", ru: "2022–2023" },
-        title: { en: "Pedro and early Kesha", ru: "Появляются Педро и ранний Кеша" },
+        title: { en: "Early Pedro and Early Kesha", ru: "Ранние Педро и Кеша" },
         description: {
             en: "Pedro and an early version of Kesha join the developing cast.",
             ru: "В развивающемся составе персонажей появляются Педро и ранний Кеша."
         },
         images: [
             {
-                src: "images/media/other/OldKesha.jpg",
+                src: "media/other/OldPedro.jpg",
+                label: { en: "Early Pedro", ru: "Ранний Педро" },
+                alt: { en: "An early image of Pedro", ru: "Раннее изображение Педро" }
+            },
+            {
+                src: "media/other/OldKesha.jpg",
                 label: { en: "Old Kesha · formation stage", ru: "Старый Кеша · стадия формирования" },
                 alt: { en: "Early formation stage of Kesha", ru: "Ранняя стадия формирования Кеши" }
             }
         ]
     },
     {
-        date: { en: "2023–2024", ru: "2023–2024" },
+        date: { en: "2023", ru: "2023" },
+        title: { en: "Kesha reaches his full form", ru: "Кеша принимает полноценную форму" },
+        description: {
+            en: "Kesha reaches a full character form.",
+            ru: "Кеша принимает полноценную форму."
+        },
+        images: [{
+            src: "media/characters/KeshaIn2023.png",
+            label: { en: "Kesha in 2023", ru: "Кеша в 2023 году" },
+            alt: { en: "Kesha's 2023 character form", ru: "Образ Кеши в 2023 году" }
+        }]
+    },
+    {
+        date: { en: "Summer 2024", ru: "Лето 2024 года" },
         title: { en: "Petus appears", ru: "Появляется Петус" },
         description: {
             en: "Petus becomes part of the growing group of Roblox characters.",
             ru: "Петус становится частью растущей группы персонажей Roblox."
-        }
+        },
+        images: [{
+            src: "media/other/2024CharactersTest1.jpg",
+            label: { en: "Petus in 2024", ru: "Петус в 2024 году" },
+            alt: { en: "Petus in a 2024 character test", ru: "Петус на тестовом изображении персонажей 2024 года" }
+        }]
     },
     {
         date: { en: "August–September 2024", ru: "Август–сентябрь 2024" },
@@ -470,9 +985,24 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "images/media/other/PedroinALR2024.png",
+                src: "media/other/PedroinALR2024.png",
                 label: { en: "Pedro in A Long Road", ru: "Педро в A Long Road" },
                 alt: { en: "Pedro in the Roblox game A Long Road, 2024", ru: "Педро в игре Roblox A Long Road, 2024 год" }
+            },
+            {
+                src: "media/other/PedroInAlr2024_1.jpg",
+                label: { en: "Pedro in A Long Road · 1", ru: "Педро в A Long Road · 1" },
+                alt: { en: "Pedro in A Long Road, image 1", ru: "Педро в A Long Road, изображение 1" }
+            },
+            {
+                src: "media/other/PedroInAlr2024_2.jpg",
+                label: { en: "Pedro in A Long Road · 2", ru: "Педро в A Long Road · 2" },
+                alt: { en: "Pedro in A Long Road, image 2", ru: "Педро в A Long Road, изображение 2" }
+            },
+            {
+                src: "media/other/PedroInAlr2024_3.jpg",
+                label: { en: "Pedro in A Long Road · 3", ru: "Педро в A Long Road · 3" },
+                alt: { en: "Pedro in A Long Road, image 3", ru: "Педро в A Long Road, изображение 3" }
             }
         ]
     },
@@ -493,7 +1023,7 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "images/media/other/JeraldPedroPetus.png",
+                src: "media/other/JeraldPedroPetus.png",
                 label: { en: "Jerald, Pedro, and Petus", ru: "Джеральд, Педро и Петус" },
                 alt: { en: "Jerald, Pedro, and Petus in the archive story", ru: "Джеральд, Педро и Петус в истории архива" }
             }
@@ -503,12 +1033,12 @@ const chronicleEntries = [
         date: { en: "October 20–23, 2024", ru: "20–23 октября 2024" },
         title: { en: "Pedro loses his nose", ru: "Педро лишается носа" },
         description: {
-            en: "On October 20, and definitively on October 23, it is decided to remove Pedro's nose. The lips from the Roblox face become visible, making him look almost like Pataka.",
-            ru: "20 октября, а затем окончательно 23 октября, решают убрать нос Педро. Становятся видны губы Roblox-лица, из-за чего он начинает выглядеть почти как Патака."
+            en: "On October 20, as a joke, someone asked, “What if Pedro had no nose?” By October 23, the idea had led to a separate character, Pataka, while Pedro kept his nose.",
+            ru: "20 октября в шутку возникла идея: «А что, если убрать нос Педро?» К 23 октября из неё вырос отдельный персонаж — Патака, а сам Педро остался с носом."
         },
         images: [
             {
-                src: "images/media/other/Withoutnose.jpg",
+                src: "media/other/Withoutnose.jpg",
                 label: { en: "Pedro without his nose", ru: "Педро без носа" },
                 alt: { en: "Pedro after his nose is removed", ru: "Педро после удаления носа" }
             }
@@ -520,7 +1050,47 @@ const chronicleEntries = [
         description: {
             en: "Replying to a photo of Pedro without a nose, Vercedius writes “Pataka” — a name a friend had previously used for Vercedius. On October 29, the character is formally named Pataka.",
             ru: "В ответ на фотографию Педро без носа Vercedius пишет «Патака» — это прозвище для Vercedius ранее использовал один из его друзей. 29 октября персонажа официально называют Патакой."
-        }
+        },
+        images: [{
+            src: "media/characters/PatakaCanon.png",
+            label: { en: "Pataka", ru: "Патака", es: "Pataka", uk: "Патака", he: "פטאקה" },
+            alt: { en: "Pataka character sprite", ru: "Спрайт Патаки", es: "Sprite del personaje Pataka", uk: "Спрайт персонажа Патаки", he: "ספרייט של פטאקה" }
+        }]
+    },
+    {
+        date: { en: "October–November 2024", ru: "Октябрь–ноябрь 2024" },
+        title: { en: "Pedro, Petus and Jerald reach their final forms", ru: "Педро, Петус и Джеральд окончательно формируются" },
+        description: {
+            en: "Pedro, Petus and Jerald reach their final forms in autumn 2024, around the time Roblox added accessory size adjustment. Jerald reaches his final form first with a black scarf, then with a pink scarf.",
+            ru: "Осенью 2024 года Педро, Петус и Джеральд окончательно формируются — примерно тогда же, когда в Roblox добавили настройку размеров аксессуаров. Джеральд сначала достигает финальной формы с чёрным шарфом, а затем — с розовым."
+        },
+        images: [
+            {
+                src: "media/characters/Pedro.png",
+                label: { en: "Pedro", ru: "Педро" },
+                alt: { en: "Pedro character sprite", ru: "Спрайт персонажа Педро" }
+            },
+            {
+                src: "media/characters/Jerald2.png",
+                label: { en: "Jerald · black scarf", ru: "Джеральд · чёрный шарф" },
+                alt: { en: "Jerald in his final form with a black scarf", ru: "Джеральд в финальной форме с чёрным шарфом" }
+            },
+            {
+                src: "media/characters/Jerald3.png",
+                label: { en: "Jerald · pink scarf", ru: "Джеральд · розовый шарф" },
+                alt: { en: "Jerald in his final form with a pink scarf", ru: "Джеральд в финальной форме с розовым шарфом" }
+            },
+            {
+                src: "media/characters/Petus2.png",
+                label: { en: "Petus · white scarf", ru: "Петус · белый шарф" },
+                alt: { en: "Petus character sprite with a white scarf", ru: "Спрайт Петуса с белым шарфом" }
+            },
+            {
+                src: "media/characters/Petus.png",
+                label: { en: "Petus · black scarf", ru: "Петус · чёрный шарф" },
+                alt: { en: "Petus character sprite with a black scarf", ru: "Спрайт Петуса с чёрным шарфом" }
+            }
+        ]
     },
     {
         date: { en: "December 2024", ru: "Декабрь 2024" },
@@ -528,18 +1098,75 @@ const chronicleEntries = [
         description: {
             en: "Edward and Pedro's grandfather appear.",
             ru: "Появляются Эдвард и дед Педро."
-        }
+        },
+        images: [
+            {
+                src: "media/other/EdwardIn2024.jpg",
+                label: { en: "Edward in 2024", ru: "Эдвард в 2024 году", es: "Edward en 2024", uk: "Едвард у 2024 році", he: "אדוארד בשנת 2024" },
+                alt: { en: "Edward in 2024", ru: "Эдвард в 2024 году", es: "Edward en 2024", uk: "Едвард у 2024 році", he: "אדוארד בשנת 2024" }
+            },
+            {
+                src: "media/characters/PedrosGrandFather.png",
+                label: { en: "Pedro's grandfather", ru: "Дед Педро", es: "Abuelo de Pedro", uk: "Дідусь Педро", he: "סבו של פדרו" },
+                alt: { en: "Pedro's grandfather character sprite", ru: "Спрайт деда Педро", es: "Sprite del abuelo de Pedro", uk: "Спрайт дідуся Педро", he: "ספרייט של סבו של פדרו" }
+            }
+        ]
     },
     {
         type: "era",
         title: { en: "Patakyno and the formation of the universe", ru: "Патакино и становление вселенной" }
     },
     {
-        date: { en: "January 2025", ru: "Январь 2025" },
-        title: { en: "The name Patakyno and Pedro's Fat Mom", ru: "Название Патакино и Жирная мамаша Педро" },
+        date: { en: "January 8, 2025", ru: "8 января 2025" },
+        title: { en: "Pedro's Fat Mom appears", ru: "Появляется Жирная мамаша Педро" },
         description: {
-            en: "The name Patakyno appears, along with Pedro's Fat Mom.",
-            ru: "Появляются название Патакино и персонаж Жирная мамаша Педро."
+            en: "Pedro's Fat Mom first appears purely as a meme. Since then, she has gained six forms, including PATAKAFACE, and continues to develop in 2026.",
+            ru: "Жирная мамаша Педро впервые появляется исключительно как мем. С тех пор у неё сформировалось шесть форм, включая PATAKAFACE, и она продолжает развиваться в 2026 году."
+        },
+        images: [
+            {
+                src: "media/memes/EarlyPedroFatMom.png",
+                label: { en: "Original screenshot", ru: "Оригинальный скриншот" },
+                alt: { en: "Original screenshot of the Pedro's Fat Mom meme", ru: "Оригинальный скриншот мема о Жирной мамаше Педро" }
+            },
+            {
+                src: "media/characters/FatMom1.png",
+                label: { en: "Fat Mom 1", ru: "Жирная мамаша 1", es: "Fat Mom 1", uk: "Товста мама 1", he: "אמא שמנה 1" },
+                alt: { en: "Pedro's Fat Mom · form 1", ru: "Жирная мамаша Педро · форма 1", es: "Fat Mom de Pedro · forma 1", uk: "Товста мама Педро · форма 1", he: "אמו השמנה של פדרו · צורה 1" }
+            },
+            {
+                src: "media/characters/FatMom2.png",
+                label: { en: "Fat Mom 2", ru: "Жирная мамаша 2", es: "Fat Mom 2", uk: "Товста мама 2", he: "אמא שמנה 2" },
+                alt: { en: "Pedro's Fat Mom · form 2", ru: "Жирная мамаша Педро · форма 2", es: "Fat Mom de Pedro · forma 2", uk: "Товста мама Педро · форма 2", he: "אמו השמנה של פדרו · צורה 2" }
+            },
+            {
+                src: "media/characters/FatMom3.png",
+                label: { en: "Fat Mom 3", ru: "Жирная мамаша 3", es: "Fat Mom 3", uk: "Товста мама 3", he: "אמא שמנה 3" },
+                alt: { en: "Pedro's Fat Mom · form 3", ru: "Жирная мамаша Педро · форма 3", es: "Fat Mom de Pedro · forma 3", uk: "Товста мама Педро · форма 3", he: "אמו השמנה של פדרו · צורה 3" }
+            },
+            {
+                src: "media/characters/FatMom4.png",
+                label: { en: "Fat Mom 4", ru: "Жирная мамаша 4", es: "Fat Mom 4", uk: "Товста мама 4", he: "אמא שמנה 4" },
+                alt: { en: "Pedro's Fat Mom · form 4", ru: "Жирная мамаша Педро · форма 4", es: "Fat Mom de Pedro · forma 4", uk: "Товста мама Педро · форма 4", he: "אמו השמנה של פדרו · צורה 4" }
+            },
+            {
+                src: "media/characters/FatMom5.png",
+                label: { en: "Fat Mom 5", ru: "Жирная мамаша 5", es: "Fat Mom 5", uk: "Товста мама 5", he: "אמא שמנה 5" },
+                alt: { en: "Pedro's Fat Mom · form 5", ru: "Жирная мамаша Педро · форма 5", es: "Fat Mom de Pedro · forma 5", uk: "Товста мама Педро · форма 5", he: "אמו השמנה של פדרו · צורה 5" }
+            },
+            {
+                src: "media/characters/PatakaFace.png",
+                label: { en: "PATAKAFACE", ru: "PATAKAFACE", es: "PATAKAFACE", uk: "PATAKAFACE", he: "PATAKAFACE" },
+                alt: { en: "Pedro's Fat Mom as PATAKAFACE", ru: "Жирная мамаша Педро в форме PATAKAFACE", es: "Fat Mom de Pedro como PATAKAFACE", uk: "Товста мама Педро у формі PATAKAFACE", he: "אמו השמנה של פדרו בצורת PATAKAFACE" }
+            }
+        ]
+    },
+    {
+        date: { en: "January 19, 2025", ru: "19 января 2025" },
+        title: { en: "The name Patakyno appears", ru: "Появляется название Патакино" },
+        description: {
+            en: "The name Patakyno appears.",
+            ru: "Появляется название Патакино."
         }
     },
     {
@@ -548,23 +1175,43 @@ const chronicleEntries = [
         description: {
             en: "The Patakyno Telegram channel is created.",
             ru: "Создаётся телеграм-канал Патакино."
-        }
+        },
+        images: [{
+            src: "media/other/PatakynoTG3.png",
+            label: { en: "Patakyno Telegram channel avatar", ru: "Аватарка Telegram-канала Патакино", es: "Avatar del canal de Telegram de Patakyno", uk: "Аватарка Telegram-каналу Патакіно", he: "תמונת ערוץ הטלגרם של Patakyno" },
+            alt: { en: "Patakyno Telegram channel avatar", ru: "Аватарка Telegram-канала Патакино", es: "Avatar del canal de Telegram de Patakyno", uk: "Аватарка Telegram-каналу Патакіно", he: "תמונת ערוץ הטלגרם של Patakyno" },
+            fit: "contain"
+        }],
+        links: [{
+            href: "https://t.me/patakyno",
+            label: { en: "Open Telegram channel", ru: "Открыть Telegram-канал" }
+        }]
     },
     {
-        date: { en: "June–July 2025", ru: "Июнь–июль 2025" },
-        title: { en: "Kesha's final formation", ru: "Окончательное формирование Кеши" },
-        description: {
-            en: "Kesha's character formation reaches its final stage.",
-            ru: "Формирование персонажа Кеши достигает завершённой стадии."
-        }
-    },
-    {
-        date: { en: "July 2025", ru: "Июль 2025" },
+        date: { en: "June 22, 2025", ru: "22 июня 2025" },
         title: { en: "Louie appears", ru: "Появляется Луи" },
         description: {
             en: "Tony Louie becomes part of the universe.",
             ru: "Тони Луи становится частью вселенной."
-        }
+        },
+        images: [{
+            src: "media/characters/TonyLouie.png",
+            label: { en: "Tony Louie", ru: "Тони Луи", es: "Tony Louie", uk: "Тоні Луї", he: "טוני לואי" },
+            alt: { en: "Tony Louie character sprite", ru: "Спрайт персонажа Тони Луи", es: "Sprite del personaje Tony Louie", uk: "Спрайт персонажа Тоні Луї", he: "ספרייט של הדמות טוני לואי" }
+        }]
+    },
+    {
+        date: { en: "June 26, 2025", ru: "26 июня 2025" },
+        title: { en: "Edward's formation", ru: "Формирование Эдварда" },
+        description: {
+            en: "Edward's character form is established.",
+            ru: "Формируется образ Эдварда."
+        },
+        images: [{
+            src: "media/characters/Edward.png",
+            label: { en: "Edward", ru: "Эдвард", es: "Edward", uk: "Едвард", he: "אדוארד" },
+            alt: { en: "Edward character sprite", ru: "Спрайт Эдварда", es: "Sprite del personaje Edward", uk: "Спрайт Едварда", he: "ספרייט של אדוארד" }
+        }]
     },
     {
         date: { en: "July 4, 2025", ru: "4 июля 2025" },
@@ -575,7 +1222,7 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "images/media/memes/Independence.png",
+                src: "media/memes/Independence.png",
                 label: { en: "Patakyno independence", ru: "Независимость Патакино" },
                 alt: { en: "Patakyno independence", ru: "Независимость Патакино" }
             }
@@ -591,11 +1238,18 @@ const chronicleEntries = [
     },
     {
         date: { en: "December 1, 2025", ru: "1 декабря 2025" },
+        id: "patakyno-troll-tower",
         title: { en: "Patakyno Troll Tower launches", ru: "Выходит Patakyno Troll Tower" },
         description: {
             en: "The Patakyno Troll Tower place is released on Roblox.",
             ru: "В Roblox выходит плейс Patakyno Troll Tower."
         },
+        images: [{
+            src: "media/other/PatakynoTrollTower.png",
+            label: { en: "Patakyno Troll Tower", ru: "Patakyno Troll Tower" },
+            alt: { en: "Patakyno Troll Tower image", ru: "Изображение Patakyno Troll Tower" },
+            fit: "contain"
+        }],
         links: [{
             href: "https://www.roblox.com/games/132690678830252",
             label: { en: "Open the Roblox place", ru: "Открыть плейс в Roblox" }
@@ -608,6 +1262,12 @@ const chronicleEntries = [
             en: "The Patakyno Times Telegram channel is created.",
             ru: "Создаётся телеграм-канал The Patakyno Times."
         },
+        images: [{
+            src: "media/other/ThePatakynoTimesLogo.png",
+            label: { en: "The Patakyno Times logo", ru: "Логотип The Patakyno Times" },
+            alt: { en: "The Patakyno Times logo", ru: "Логотип The Patakyno Times" },
+            fit: "contain"
+        }],
         links: [{
             href: "https://t.me/patakynotimes",
             label: { en: "Open Telegram channel", ru: "Открыть канал в Telegram" }
@@ -619,15 +1279,45 @@ const chronicleEntries = [
         description: {
             en: "Lataka's character formation reaches its final stage.",
             ru: "Формирование персонажа Латаки достигает завершённой стадии."
-        }
+        },
+        images: [{
+            src: "media/characters/Lataka2.png",
+            label: { en: "Lataka", ru: "Латака", es: "Lataka", uk: "Латака", he: "לאטאקה" },
+            alt: { en: "Lataka character sprite", ru: "Спрайт Латаки", es: "Sprite del personaje Lataka", uk: "Спрайт Латаки", he: "ספרייט של לאטאקה" }
+        }]
     },
     {
-        date: { en: "December 2025", ru: "Декабрь 2025" },
-        title: { en: "Ratman appears", ru: "Появляется Ratman" },
+        date: { en: "December 15, 2025", ru: "15 декабря 2025" },
+        title: { en: "Boshmak De Perdal'yis is created", ru: "Создан Башмак Де Пердайльис" },
         description: {
-            en: "Ratman joins the universe.",
-            ru: "Во вселенной появляется Ratman."
-        }
+            en: "Boshmak De Perdal'yis was created during development of the unfinished Roblox place Pataka Escape.",
+            ru: "Бошмак Де Пердальйис был создан в ходе разработки незаконченного Roblox-плейса Pataka Escape."
+        },
+        images: [{
+            src: "media/characters/Ratman1.png",
+            label: { en: "Ratman · first form", ru: "Ratman · первая форма", es: "Ratman · primera forma", uk: "Ratman · перша форма", he: "Ratman · צורה ראשונה" },
+            alt: { en: "Boshmak De Perdal'yis, first form", ru: "Башмак Де Пердальйис, первая форма", es: "Boshmak De Perdal'yis, primera forma", uk: "Бошмак Де Пердальїс, перша форма", he: "Boshmak De Perdal'yis, צורה ראשונה" }
+        }]
+    },
+    {
+        date: { en: "January 8, 2026", ru: "8 января 2026" },
+        title: { en: "Boshmak De Perdal'yis reaches his final form", ru: "Окончательная форма Башмака Де Пердайльис" },
+        description: {
+            en: "Boshmak De Perdal'yis reaches his final form.",
+            ru: "Башмак Де Пердайльис принимает окончательную форму."
+        },
+        images: [
+            {
+                src: "media/characters/Ratman2.png",
+                label: { en: "Ratman · form 2", ru: "Ratman · форма 2", es: "Ratman · forma 2", uk: "Ratman · форма 2", he: "Ratman · צורה 2" },
+                alt: { en: "Boshmak De Perdal'yis · form 2", ru: "Башмак Де Пердальйис · форма 2", es: "Boshmak De Perdal'yis · forma 2", uk: "Бошмак Де Пердальїс · форма 2", he: "Boshmak De Perdal'yis · צורה 2" }
+            },
+            {
+                src: "media/characters/Ratman3.png",
+                label: { en: "Ratman · form 3", ru: "Ratman · форма 3", es: "Ratman · forma 3", uk: "Ratman · форма 3", he: "Ratman · צורה 3" },
+                alt: { en: "Boshmak De Perdal'yis · form 3", ru: "Башмак Де Пердальйис · форма 3", es: "Boshmak De Perdal'yis · forma 3", uk: "Бошмак Де Пердальїс · форма 3", he: "Boshmak De Perdal'yis · צורה 3" }
+            }
+        ]
     },
     {
         date: { en: "Q1 2026", ru: "I квартал 2026" },
@@ -643,7 +1333,13 @@ const chronicleEntries = [
         description: {
             en: "Patakusin Shuba joins the character archive.",
             ru: "Патакусин Шуба появляется в архиве персонажей."
-        }
+        },
+        images: [{
+            src: "media/characters/PatakusinShuba.png",
+            label: { en: "Patakusin Shuba", ru: "Патакусин Шуба", es: "Patakusin Shuba", uk: "Патакусін Шуба", he: "פטאקוסין שובה" },
+            alt: { en: "Patakusin Shuba character sprite", ru: "Спрайт Патакусина Шубы", es: "Sprite del personaje Patakusin Shuba", uk: "Спрайт персонажа Патакусіна Шуби", he: "ספרייט של פטאקוסין שובה" },
+            fit: "sprite"
+        }]
     },
     {
         date: { en: "August 12, 2026", ru: "12 августа 2026" },
@@ -651,7 +1347,13 @@ const chronicleEntries = [
         description: {
             en: "Hex joins the universe.",
             ru: "В вселенной появляется Хекс."
-        }
+        },
+        images: [{
+            src: "media/characters/Hex.png",
+            label: { en: "Hex", ru: "Хекс", es: "Hex", uk: "Гекс", he: "הקס" },
+            alt: { en: "Hex character sprite", ru: "Спрайт Хекса", es: "Sprite del personaje Hex", uk: "Спрайт персонажа Гекса", he: "ספרייט של הקס" },
+            fit: "sprite"
+        }]
     },
     {
         date: { en: "August 14, 2026", ru: "14 августа 2026" },
@@ -660,10 +1362,24 @@ const chronicleEntries = [
             en: "The Patakyno Miraheze Wiki is created.",
             ru: "Создаётся вики Патакино на Miraheze."
         },
+        images: [{
+            src: "media/branding/PatakaVectorFace.svg",
+            label: { en: "Patakyno Wiki symbol", ru: "Символ вики Патакино" },
+            alt: { en: "Patakyno character symbol", ru: "Символ персонажа Патакино" },
+            themeIcon: true
+        }],
         links: [{
             href: "https://patakyno.miraheze.org/",
             label: { en: "Open the wiki", ru: "Открыть вики" }
         }]
+    },
+    {
+        date: { en: "August 14 – December 9, 2026", ru: "14 августа — 9 декабря 2026 года" },
+        title: { en: "National symbols of Patakia", ru: "Национальные символы Патакии" },
+        description: {
+            en: "From August 14 to December 9, 2026, flags, coats of arms, and presidential standards were created for the countries of Patakia.",
+            ru: "С 14 августа по 9 декабря 2026 года для стран Патакии были созданы флаги, гербы и президентские штандарты."
+        }
     },
     {
         date: { en: "November 21, 2026", ru: "21 ноября 2026" },
@@ -671,7 +1387,30 @@ const chronicleEntries = [
         description: {
             en: "JEPEG joins the character archive.",
             ru: "JEPEG появляется в архиве персонажей."
-        }
+        },
+        images: [{
+            src: "media/characters/JEPEG.png",
+            label: { en: "JEPEG", ru: "JEPEG", es: "JEPEG", uk: "JEPEG", he: "JEPEG" },
+            alt: { en: "JEPEG character sprite", ru: "Спрайт JEPEG", es: "Sprite del personaje JEPEG", uk: "Спрайт персонажа JEPEG", he: "ספרייט של JEPEG" }
+        }]
+    },
+    {
+        date: { en: "December 9, 2026", ru: "9 декабря 2026 года" },
+        title: { en: "patakyno.github.io opens", ru: "Открывается patakyno.github.io" },
+        description: {
+            en: "The first concepts for the site appeared in October 2025, while Jersey Drush was learning HTML and CSS. The Patakyno Universe website opens at patakyno.github.io.",
+            ru: "Первые концепты сайта появились в октябре 2025 года, когда Jersey Drush изучал HTML и CSS. Сайт Вселенной Патакино открывается по адресу patakyno.github.io."
+        },
+        links: [{
+            href: "https://patakyno.github.io/",
+            label: {
+                en: "Open patakyno.github.io",
+                ru: "Открыть patakyno.github.io",
+                es: "Abrir patakyno.github.io",
+                uk: "Відкрити patakyno.github.io",
+                he: "פתיחת patakyno.github.io"
+            }
+        }]
     }
 ];
 
@@ -684,18 +1423,18 @@ const characters = [
         role: { en: "President of Patakyno", ru: "Президент Патакино" },
         birthDate: { en: "September 7, 2004", ru: "7 сентября 2004 года" },
         birthPlace: { en: "Las Piedras, Uruguay", ru: "Лас-Пьедрас, Уругвай" },
-        image: "images/media/characters/Pataka.png",
-        faceImage: "images/media/characters/PatakasFace.png",
+        image: "media/characters/Pataka.png",
+        faceImage: "media/characters/PatakasFace.png",
         accent: "#6ca880",
         accentStrong: "#8bc99d",
         glow: "rgba(80, 148, 101, 0.18)",
         awards: {
-            en: ["Best Rabbit 2025", "Best Hare 2025", "Best Makeup 2024"],
+            en: ["Best Rabbit 2025", "Best Bunny 2025", "Best Makeup 2024"],
             ru: ["Лучший Кролик 2025", "Лучший Заяц 2025", "Лучший Макияж 2024"]
         },
         bio: {
-            en: "President of Patakyno since its declaration of independence on July 4, 2025. A woman who loves lipstick. Winner of “Best Rabbit 2025”, “Best Hare 2025”, and “Best Makeup 2024”. Has no formal education. Until Pedro and his Los Pedrilos cartel carried out a local coup in early 2024, she was an undocumented migrant in Russia. Her surname is Schmidt; her fake Russian passport read “Siskina Pataka Vladimirovna”. Born September 7, 2004, in Las Piedras, Uruguay.",
-            ru: "Президент Патакино с провозглашения независимости 4 июля 2025 года. Женщина, любит помаду. Получила премии «Лучший Кролик 2025», «Лучший Заяц 2025» и «Лучший Макияж 2024». Образования нет. До местного переворота, устроенного Педро и его картелем Los Pedrilos в начале 2024 года, была нелегальным мигрантом в РФ. Фамилия — Шмидт; в фейковом паспорте РФ значилась как «Сиськина Патака Владимировна». Родилась 7 сентября 2004 года в Лас-Пьедрас, Уругвай."
+            en: "President of Patakyno since its declaration of independence on July 4, 2025. Pataka emerged from a joke about removing Pedro's nose on October 20, 2024; by October 23 she was a separate character, while Pedro kept his nose. She was formally named on October 29. A woman who loves lipstick. Winner of “Best Rabbit 2025”, “Best Bunny 2025”, and “Best Makeup 2024”. Has no formal education. Until Pedro and his Los Pedrilos cartel carried out a local coup in early 2024, she was an undocumented migrant in Russia. Her surname is Schmidt; her fake Russian passport read “Siskina Pataka Vladimirovna”. Born September 7, 2004, in Las Piedras, Uruguay.",
+            ru: "Президент Патакино с провозглашения независимости 4 июля 2025 года. Патака появилась из шутки об удалении носа Педро 20 октября 2024 года; к 23 октября она стала отдельным персонажем, а Педро остался с носом. Официальное имя Патака получила 29 октября. Женщина, любит помаду. Получила премии «Лучший Кролик 2025», «Лучший Заяц 2025» и «Лучший Макияж 2024». Образования нет. До местного переворота, устроенного Педро и его картелем Los Pedrilos в начале 2024 года, была нелегальным мигрантом в РФ. Фамилия — Шмидт; в фейковом паспорте РФ значилась как «Сиськина Патака Владимировна». Родилась 7 сентября 2004 года в Лас-Пьедрас, Уругвай."
         }
     },
     {
@@ -705,7 +1444,7 @@ const characters = [
         role: { en: "Leader of Mexico · Los Pedrilos cartel head", ru: "Лидер Мексики · глава картеля Los Pedrilos" },
         birthDate: { en: "September 11, 1999", ru: "11 сентября 1999 года" },
         birthPlace: { en: "Mexico City, Mexico", ru: "Мехико, Мексика" },
-        image: "images/media/characters/Pedro.png",
+        image: "media/characters/Pedro.png",
         accent: "#55795c",
         accentStrong: "#83a789",
         glow: "rgba(67, 117, 76, 0.18)",
@@ -714,8 +1453,8 @@ const characters = [
             ru: ["Лучший Президент 2025"]
         },
         bio: {
-            en: "Leader of Mexico and head of the Los Pedrilos cartel, founded on December 10, 2019. A man who adores cheese. Winner of “Best President 2025”. Came to power after a coup on December 13, 2022. His surname is Nicolas; his fake Russian citizenship used the name “Сырный Педро Николаевич”. Born September 11, 1999, in Mexico City, Mexico.",
-            ru: "Лидер Мексики и глава главного картеля Los Pedrilos, основанного 10 декабря 2019 года. Мужчина, обожает сыр. Получил премию «Лучший Президент 2025». Пришёл к власти после переворота 13 декабря 2022 года. Фамилия — Николас; в фейковом российском гражданстве фигурировал как «Сырный Педро Николаевич». Родился 11 сентября 1999 года в Мехико, Мексика."
+            en: "Leader of Mexico and head of the Los Pedrilos cartel, founded on December 10, 2019. A man who adores cheese. Winner of “Best President 2025”. Came to power after a coup on December 13, 2022. Pedro appeared in the Roblox game A Long Road in August–September 2024 and was removed in October. His surname is Nicolas; his fake Russian citizenship used the name “Сырный Педро Николаевич”. Born September 11, 1999, in Mexico City, Mexico.",
+            ru: "Лидер Мексики и глава главного картеля Los Pedrilos, основанного 10 декабря 2019 года. Мужчина, обожает сыр. Получил премию «Лучший Президент 2025». Пришёл к власти после переворота 13 декабря 2022 года. В августе–сентябре 2024 года Педро появился в игре Roblox A Long Road, а в октябре его удалили. Фамилия — Николас; в фейковом российском гражданстве фигурировал как «Сырный Педро Николаевич». Родился 11 сентября 1999 года в Мехико, Мексика."
         }
     },
     {
@@ -725,13 +1464,17 @@ const characters = [
         role: { en: "Leader of Venezuela", ru: "Лидер Венесуэлы" },
         birthDate: { en: "November 29, 2005", ru: "29 ноября 2005 года" },
         birthPlace: { en: "Ottawa, Canada", ru: "Оттава, Канада" },
-        image: "images/media/characters/Jerald.png",
+        image: "media/characters/Jerald.png",
+        spriteOptions: [
+            { id: "pink-scarf", image: "media/characters/Jerald.png", label: "pinkScarfSprite" },
+            { id: "black-scarf", image: "media/characters/Jerald2.png", label: "blackScarfSprite" }
+        ],
         accent: "#dedbd1",
         accentStrong: "#f1eee5",
         glow: "rgba(227, 224, 212, 0.14)",
         bio: {
-            en: "Leader of Venezuela. A man with a good sense of humour and a slightly crazy streak. Came to power on October 31, 2023. Born November 29, 2005, in Ottawa, Canada.",
-            ru: "Лидер Венесуэлы. Мужчина, довольно юморной и слегка сумасшедший. Пришёл к власти 31 октября 2023 года. Родился 29 ноября 2005 года в Оттаве, Канада."
+            en: "Leader of Venezuela. A man with a good sense of humour and a slightly crazy streak. The first Roblox rabbit avatars included an early Jerald prototype; his embryo form appeared in spring 2022, followed by a recognizable rabbit on June 5. Came to power on October 31, 2023. Born November 29, 2005, in Ottawa, Canada.",
+            ru: "Лидер Венесуэлы. Мужчина, довольно юморной и слегка сумасшедший. Среди первых кроликов-аватаров Roblox был ранний прототип Джеральда; его зародышевая форма появилась весной 2022 года, а узнаваемый кролик — 5 июня. Пришёл к власти 31 октября 2023 года. Родился 29 ноября 2005 года в Оттаве, Канада."
         }
     },
     {
@@ -742,13 +1485,17 @@ const characters = [
         role: { en: "Head of United Patakia", ru: "Глава Объединения Патакия" },
         birthDate: { en: "January 12, 2006", ru: "12 января 2006 года" },
         birthPlace: { en: "New Jersey, USA", ru: "Нью-Джерси, США" },
-        image: "images/media/characters/Petus.png",
+        image: "media/characters/Petus.png",
+        spriteOptions: [
+            { id: "black-scarf", image: "media/characters/Petus.png", label: "blackScarfSprite" },
+            { id: "white-scarf", image: "media/characters/Petus2.png", label: "whiteScarfSprite" }
+        ],
         accent: "#9b795b",
         accentStrong: "#c5a17f",
         glow: "rgba(164, 119, 78, 0.17)",
         bio: {
-            en: "Head of all United Patakia. A man with a firm, confident character. His name is Petus — do not confuse it with the Russian word “Петух”; he is Petus. Became its leader when United Patakia was formed on January 19, 2025. Born January 12, 2006, in New Jersey, USA.",
-            ru: "Глава всей Патакии. Мужчина с твёрдым, уверенным характером. Не путать имя Петус со словом «Петух» — он именно Петус. Стал главой при образовании Объединения Патакия 19 января 2025 года. Родился 12 января 2006 года в штате Нью-Джерси, США."
+            en: "Head of all United Patakia. A man with a firm, confident character. His name is Petus — do not confuse it with the Russian word “Петух”; he is Petus. He joined the growing group of Roblox characters in 2023–2024 and became its leader when United Patakia was formed on January 19, 2025. Born January 12, 2006, in New Jersey, USA.",
+            ru: "Глава всей Патакии. Мужчина с твёрдым, уверенным характером. Не путать имя Петус со словом «Петух» — он именно Петус. В 2023–2024 годах он стал частью растущей группы персонажей Roblox, а 19 января 2025 года возглавил образованное Объединение Патакия. Родился 12 января 2006 года в штате Нью-Джерси, США."
         }
     },
     {
@@ -758,13 +1505,13 @@ const characters = [
         role: { en: "Leader of Israel", ru: "Лидер Израиля" },
         birthDate: { en: "May 22, 2000", ru: "22 мая 2000 года" },
         birthPlace: { en: "Jerusalem, Israel", ru: "Иерусалим, Израиль" },
-        image: "images/media/characters/Kesha.png",
+        image: "media/characters/Kesha.png",
         accent: "#507fca",
         accentStrong: "#82a8ec",
         glow: "rgba(68, 122, 214, 0.19)",
         bio: {
-            en: "Leader of Israel. A man who came to power on April 20, 2023. Born May 22, 2000, in Jerusalem, Israel.",
-            ru: "Лидер Израиля. Мужчина. Пришёл к власти 20 апреля 2023 года. Родился 22 мая 2000 года в Иерусалиме, Израиль."
+            en: "Leader of Israel. An early version of Kesha appeared in 2022–2023, and the character reached a full form in 2023. A man who came to power on April 20, 2023. Born May 22, 2000, in Jerusalem, Israel.",
+            ru: "Лидер Израиля. Ранняя версия Кеши появилась в 2022–2023 годах, а полноценную форму персонаж получил в 2023 году. Мужчина. Пришёл к власти 20 апреля 2023 года. Родился 22 мая 2000 года в Иерусалиме, Израиль."
         }
     },
     {
@@ -774,7 +1521,7 @@ const characters = [
         role: { en: "Leader of Uruguay", ru: "Лидер Уругвая" },
         birthDate: { en: "June 14, 2003", ru: "14 июня 2003 года" },
         birthPlace: { en: "Amsterdam, the Netherlands", ru: "Амстердам, Нидерланды" },
-        image: "images/media/characters/Edward.png",
+        image: "media/characters/Edward.png",
         accent: "#c8799a",
         accentStrong: "#e5a1bc",
         glow: "rgba(208, 103, 148, 0.18)",
@@ -790,13 +1537,13 @@ const characters = [
         role: { en: "Leader of Latakian Syria", ru: "Лидер Латакийской Сирии" },
         birthDate: { en: "September 28, 2002", ru: "28 сентября 2002 года" },
         birthPlace: { en: "Latakia, Syria", ru: "Латакия, Сирия" },
-        image: "images/media/characters/Lataka.png",
+        image: "media/characters/Lataka.png",
         accent: "#747986",
         accentStrong: "#a2a6b0",
         glow: "rgba(119, 126, 145, 0.18)",
         bio: {
-            en: "Leader of Syria. The capital of Latakian Syria is Latakia. A woman who came to power after a coup on October 20, 2024. Born September 28, 2002, in Latakia, Syria.",
-            ru: "Лидер Сирии. Столица Латакийской Сирии находится в Латакии. Женщина, пришла к власти после переворота 20 октября 2024 года. Родилась 28 сентября 2002 года в Латакии, Сирия."
+            en: "Leader of Syria. The capital of Latakian Syria is Latakia. Lataka joined the character archive in October–November 2025, and her final formation was reached on December 11, 2025. A woman who came to power after a coup on October 20, 2024. Born September 28, 2002, in Latakia, Syria.",
+            ru: "Лидер Сирии. Столица Латакийской Сирии — Латакия. Латака появилась в архиве персонажей в октябре–ноябре 2025 года; окончательная стадия её формирования наступила 11 декабря 2025 года. Женщина, пришла к власти после переворота 20 октября 2024 года. Родилась 28 сентября 2002 года в Латакии, Сирия."
         }
     },
     {
@@ -806,13 +1553,13 @@ const characters = [
         role: { en: "Leader of Iran", ru: "Лидер Ирана" },
         birthDate: { en: "October 27, 2005", ru: "27 октября 2005 года" },
         birthPlace: { en: "Tehran, Iran", ru: "Тегеран, Иран" },
-        image: "images/media/characters/Hex.png",
+        image: "media/characters/Hex.png",
         accent: "#4b8f69",
         accentStrong: "#80c699",
         glow: "rgba(64, 148, 94, 0.18)",
         bio: {
-            en: "Leader of Iran. A woman who came to power after the Iranian Revolution on March 31, 2026. Iran then became a secular state and joined United Patakia. Born October 27, 2005, in Tehran, Iran.",
-            ru: "Лидер Ирана. Женщина, пришла к власти после революции в Иране 31 марта 2026 года. После этого Иран стал светским государством и вошёл в Объединение Патакия. Родилась 27 октября 2005 года в Тегеране, Иран."
+            en: "Leader of Iran. Hex joined the universe on August 12, 2026. A woman who came to power after the Iranian Revolution on March 31, 2026. Iran then became a secular state and joined United Patakia. Born October 27, 2005, in Tehran, Iran.",
+            ru: "Лидер Ирана. Хекс появилась во вселенной 12 августа 2026 года. Женщина, пришла к власти после Иранской революции 31 марта 2026 года. После этого Иран стал светским государством и вошёл в Объединение Патакия. Родилась 27 октября 2005 года в Тегеране, Иран."
         }
     },
     {
@@ -822,13 +1569,13 @@ const characters = [
         role: { en: "Leader of Afghanistan", ru: "Лидер Афганистана" },
         birthDate: { en: "April 28, 2001", ru: "28 апреля 2001 года" },
         birthPlace: { en: "Kabul, Afghanistan", ru: "Кабул, Афганистан" },
-        image: "images/media/characters/TonyLouie.png",
+        image: "media/characters/TonyLouie.png",
         accent: "#77797b",
         accentStrong: "#a5a7a9",
         glow: "rgba(133, 136, 141, 0.17)",
         bio: {
-            en: "Leader of Afghanistan. Uses gender-neutral grammatical forms. Came to power after a coup on August 22, 2022. Born April 28, 2001, in Kabul, Afghanistan.",
-            ru: "Лидер Афганистана. Средний род. Пришёл(ла) к власти 22 августа 2022 года после переворота. Родился(ась) 28 апреля 2001 года в Кабуле, Афганистан."
+            en: "Leader of Afghanistan. Tony Louie became part of the universe on June 22, 2025. Uses gender-neutral grammatical forms. Came to power after a coup on August 22, 2022. Born April 28, 2001, in Kabul, Afghanistan.",
+            ru: "Лидер Афганистана. Тони Луи стал частью вселенной 22 июня 2025 года. Средний род. Пришёл(ла) к власти 22 августа 2022 года после переворота. Родился(ась) 28 апреля 2001 года в Кабуле, Афганистан."
         }
     },
     {
@@ -839,7 +1586,11 @@ const characters = [
         role: { en: "Cartel associate", ru: "Связана с картелями" },
         birthDate: { en: "August 19, 1975", ru: "19 августа 1975 года" },
         birthPlace: { en: "Mexico City, Mexico", ru: "Мехико, Мексика" },
-        image: "images/media/characters/FatMom.png",
+        image: "media/characters/FatMom.png",
+        spriteOptions: [
+            { id: "pedro-fat-mom-5", image: "media/characters/FatMom.png", label: "pedroFatMomSprite" },
+            { id: "patakaface", image: "media/characters/PatakaFace.png", label: "patakafaceSprite" }
+        ],
         accent: "#70272d",
         accentStrong: "#a4454d",
         glow: "rgba(145, 32, 43, 0.2)",
@@ -859,8 +1610,8 @@ const characters = [
         accentStrong: "#c2a17e",
         glow: "rgba(148, 112, 78, 0.16)",
         bio: {
-            en: "Pedro's father. Born May 13, 1960, in Seville, Spain.",
-            ru: "Отец Педро. Мужчина. Родился 13 мая 1960 года в Севилье, Испания."
+            en: "Pedro's father; in the timeline he appears only in the lore, in Q1 2026. Born May 13, 1960, in Seville, Spain.",
+            ru: "Отец Педро; в хронологии он появляется только в лоре, в I квартале 2026 года. Мужчина. Родился 13 мая 1960 года в Севилье, Испания."
         }
     },
     {
@@ -873,7 +1624,7 @@ const characters = [
             en: "US laboratory in Alamogordo, New Mexico",
             ru: "Лаборатория США в Аламогордо, штат Нью-Мексико"
         },
-        image: "images/media/characters/PedrosGrandFather.png",
+        image: "media/characters/PedrosGrandFather.png",
         accent: "#858b95",
         accentStrong: "#b7bec8",
         glow: "rgba(150, 158, 171, 0.18)",
@@ -889,13 +1640,13 @@ const characters = [
         role: { en: "Factory worker", ru: "Работник завода" },
         birthDate: { en: "September 1, 2000", ru: "1 сентября 2000 года" },
         birthPlace: { en: "Near Rzhev, Russia", ru: "Под Ржевом, Россия" },
-        image: "images/media/characters/PatakusinShuba.png",
+        image: "media/characters/PatakusinShuba.png",
         accent: "#d8d8dc",
         accentStrong: "#f0f0f2",
         glow: "rgba(225, 225, 232, 0.14)",
         bio: {
-            en: "A man who works at a factory. Born September 1, 2000, near Rzhev, Russia.",
-            ru: "Мужчина, работает на заводе. Родился 1 сентября 2000 года под Ржевом."
+            en: "A man who works at a factory. His official name is Shubert, not Shuba. He joined the character archive on May 29, 2026. Born September 1, 2000, near Rzhev, Russia.",
+            ru: "Мужчина, работает на заводе. Его официальное имя — Shubert, а не Shuba. В архив персонажей он добавлен 29 мая 2026 года. Родился 1 сентября 2000 года под Ржевом."
         }
     },
     {
@@ -906,7 +1657,7 @@ const characters = [
         role: { en: "Press rabbit of Patakyno", ru: "Пресс-кролик Патакино" },
         birthDate: { en: "Not recorded", ru: "Не указана" },
         birthPlace: { en: "Kunitsyno, Kameshkovo District", ru: "Куницыно, Камешковский район" },
-        image: "images/media/characters/Cellophane.png",
+        image: "media/characters/Cellophane.png",
         accent: "#77877b",
         accentStrong: "#a6b6aa",
         glow: "rgba(109, 145, 119, 0.17)",
@@ -917,18 +1668,18 @@ const characters = [
     },
     {
         id: "ratman",
-        name: { en: "Ratman", ru: "Рэтмэн" },
-        alias: { en: "Boshmak De Perdal'yis", ru: "Бошмак Де Пердальйис" },
+        name: { en: "Boshmak De Perdal'yis / Ratman", ru: "Бошмак Де Пердальйис / Ratman" },
         country: "france",
         role: { en: "Patakia's ambassador to France", ru: "Посол Патакии во Франции" },
         birthDate: { en: "December 15, 2003", ru: "15 декабря 2003 года" },
         birthPlace: { en: "Paris, France", ru: "Париж, Франция" },
+        image: "media/characters/Ratman3.png",
         accent: "#44464d",
         accentStrong: "#777a84",
         glow: "rgba(74, 77, 89, 0.18)",
         bio: {
-            en: "Also known as Boshmak De Perdal'yis. Patakia's ambassador to France. A man who resembles Pedro and Pataka but is a rat. Born December 15, 2003, in Paris, France.",
-            ru: "Также известен как Бошмак Де Пердальйис. Посол Патакии во Франции. Мужчина, похож на Педро и Патаку, но является крысой. Родился 15 декабря 2003 года в Париже, Франция."
+            en: "Also known as Boshmak De Perdal'yis. The character was created on December 15, 2025, and reached his final form on January 8, 2026. Patakia's ambassador to France. A man who resembles Pedro and Pataka but is a rat. Born December 15, 2003, in Paris, France.",
+            ru: "Также известен как Бошмак Де Пердальйис. Персонаж создан 15 декабря 2025 года, а окончательную форму получил 8 января 2026 года. Посол Патакии во Франции. Мужчина, похож на Педро и Патаку, но является крысой. Родился 15 декабря 2003 года в Париже, Франция."
         }
     },
     {
@@ -938,13 +1689,13 @@ const characters = [
         role: { en: "Rabbit cartel boss", ru: "Кролик-главарь картеля" },
         birthDate: { en: "June 13, 2003", ru: "13 июня 2003 года" },
         birthPlace: { en: "Carcer City", ru: "Карсер-Сити" },
-        image: "images/media/characters/JEPEG.png",
+        image: "media/characters/JEPEG.png",
         accent: "#c9869b",
         accentStrong: "#e3a9ba",
         glow: "rgba(212, 125, 153, 0.17)",
         bio: {
-            en: "A man and rabbit boss of Mexico's “De Cosquillas Depravadas” cartel. Born June 13, 2003, in Carcer City; arrived in Mexico in 2013. Since 2021 he has attacked people with tickling whiskers. This began after Los Pedrilos pressured pharmaceutical companies to raise the price of PATALICIN, prompting JEPEG's personal revenge campaign. His cartel's allies are Fiji, Cyprus, Cambodia, Saudi Arabia, Pakistan, and Dagestan.",
-            ru: "Мужчина, кролик-главарь мексиканского картеля «De Cosquillas Depravadas». Родился 13 июня 2003 года в Карсер-Сити. В 2013 году приехал в Мексику. С 2021 года атакует людей щекоткой усами, после того как картель Los Pedrilos заставил фармацевтические компании поднять цены на лекарство ПАТАЛИЦИН. После этого JEPEG начал собственную кампанию мести. Союзники его картеля: Фиджи, Кипр, Камбоджа, Саудовская Аравия, Пакистан и Дагестан."
+            en: "A man and rabbit boss of Mexico's “De Cosquillas Depravadas” cartel. JEPEG joined the character archive on November 21, 2026. Born June 13, 2003, in Carcer City; arrived in Mexico in 2013. Since 2021 he has attacked people with tickling whiskers. This began after Los Pedrilos pressured pharmaceutical companies to raise the price of PATALICIN, prompting JEPEG's personal revenge campaign. His cartel's allies are Fiji, Cyprus, Cambodia, Saudi Arabia, Pakistan, and Dagestan.",
+            ru: "Мужчина, кролик-главарь мексиканского картеля «De Cosquillas Depravadas». JEPEG появился в архиве персонажей 21 ноября 2026 года. Родился 13 июня 2003 года в Карсер-Сити. В 2013 году приехал в Мексику. С 2021 года атакует людей щекоткой усами, после того как картель Los Pedrilos заставил фармацевтические компании поднять цены на лекарство ПАТАЛИЦИН. После этого JEPEG начал собственную кампанию мести. Союзники его картеля: Фиджи, Кипр, Камбоджа, Саудовская Аравия, Пакистан и Дагестан."
         }
     }
 ];
@@ -952,7 +1703,10 @@ const characters = [
 const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector("#primary-nav");
 const wikiMenu = document.querySelector(".wiki-menu");
-const languageToggle = document.querySelector(".language-toggle");
+const languagePicker = document.querySelector("#language-picker");
+const languagePickerCurrentFlag = document.querySelector("#language-current-flag");
+const languagePickerCurrentName = document.querySelector("#language-current-name");
+const languageButtons = document.querySelectorAll(".language-option");
 const characterGrid = document.querySelector("#character-grid");
 const countryGrid = document.querySelector("#country-grid");
 const countryDossier = document.querySelector("#country-dossier");
@@ -962,8 +1716,32 @@ const mediaGrid = document.querySelector("#media-grid");
 const mediaFilters = document.querySelector("#media-filters");
 const mediaSortButtons = document.querySelectorAll(".media-sort-button");
 const mediaStatus = document.querySelector("#media-status");
-let currentLanguage = "en";
+const mediaLightbox = document.querySelector("#media-lightbox");
+const mediaLightboxImage = document.querySelector("#media-lightbox-image");
+const mediaLightboxCaption = document.querySelector("#media-lightbox-caption");
+const languageStorageKey = "patakyno-language";
+const languageOptions = {
+    en: { name: "English", flag: "flag-en" },
+    es: { name: "Español", flag: "flag-es" },
+    ru: { name: "Русский", flag: "flag-ru" },
+    uk: { name: "Українська", flag: "flag-uk" },
+    he: { name: "עברית", flag: "flag-he" }
+};
+const supportedLanguages = Object.keys(languageOptions);
+
+function getInitialLanguage() {
+    try {
+        const savedLanguage = window.localStorage.getItem(languageStorageKey);
+        return supportedLanguages.includes(savedLanguage) ? savedLanguage : "en";
+    } catch (error) {
+        console.error("Could not read the saved language preference.", error);
+        return "en";
+    }
+}
+
+let currentLanguage = getInitialLanguage();
 let selectedCharacterId = "pataka";
+const selectedCharacterSprites = new Map();
 let selectedCountryId = countrySectionEntries[0].key;
 let mediaEntries = [];
 let activeMediaCategory = "characters";
@@ -971,10 +1749,16 @@ let activeMediaSort = "alphabetical";
 const flagMediaOrder = new Map([
     "afghanistan-presidential-standard",
     "afghanistan-flag",
+    "afghanistan-emblem",
+    "iran-presidential-standard",
     "iran-flag",
+    "iranian-persian-emblem",
+    "israel-presidential-standard",
     "israel-flag",
+    "israel-emblem",
     "latakian-syria-presidential-standard",
     "latakian-syria-flag",
+    "latakian-syria-emblem",
     "mexico-presidential-standard",
     "mexico-flag",
     "mexico-coat-of-arms",
@@ -982,30 +1766,98 @@ const flagMediaOrder = new Map([
     "patakyno-flag",
     "patakyno-coat-of-arms",
     "patakyno-symbol",
+    "united-patakia-white-scarf-flag",
+    "united-patakia-black-scarf-flag",
+    "united-patakia-cheese-flag",
+    "united-patakia-emblem",
+    "uruguay-presidential-standard",
+    "uruguay-flag",
+    "uruguay-coat-of-arms",
+    "venezuela-presidential-standard",
+    "venezuela-flag",
+    "venezuela-coat-of-arms",
+    "france-flag",
 ].map((id, index) => [id, index]));
+const mediaMeaningGroups = [
+    ["pedro", ["pedro", "fat-mom", "fatmom", "patakaface", "pedros-grandfather", "momopedro"]],
+    ["pataka", ["pataka", "patakas-face", "pataking"]],
+    ["jerald", ["jerald"]],
+    ["petus", ["petus"]],
+    ["patakusin", ["patakusin"]],
+    ["kesha", ["kesha"]],
+    ["edward", ["edward"]],
+    ["lataka", ["lataka"]],
+    ["hex", ["hex"]],
+    ["tony-louie", ["tony", "louie"]],
+    ["ratman", ["ratman", "boshmak"]],
+    ["cellophane", ["cellophane"]],
+    ["jepeg", ["jepeg"]],
+    ["other", []]
+];
+const mediaCategoryOrder = new Map([
+    "characters",
+    "flags",
+    "other",
+    "memes",
+    "screenshots",
+    "places"
+].map((category, index) => [category, index]));
+
+function getMediaMeaningRank(entry) {
+    const searchable = `${entry.id} ${entry.src}`.toLowerCase();
+    const groupIndex = mediaMeaningGroups.findIndex(([, terms]) =>
+        terms.some((term) => searchable.includes(term))
+    );
+    return groupIndex === -1 ? mediaMeaningGroups.length - 1 : groupIndex;
+}
 
 function getCharacterName(character, language) {
-    return typeof character.name === "string" ? character.name : character.name[language];
+    return localize(character.name, language);
 }
 
 function getAlias(character, language) {
     if (!character.alias) return "";
-    return typeof character.alias === "string" ? character.alias : character.alias[language];
+    return localize(character.alias, language);
 }
 
 function getCharacterCountryName(character, country, language) {
-    return character.countryLabel?.[language] || country[language];
+    return localize(character.countryLabel, language) || localize(country, language);
 }
 
-function createCountryFlag(country, language, flag = document.createElement("span")) {
+function openImagePreview(image) {
+    if (!mediaLightbox || !mediaLightboxImage || !mediaLightboxCaption) return;
+    const caption = image.closest("figure")?.querySelector("figcaption");
+    mediaLightboxImage.src = image.currentSrc || image.src;
+    mediaLightboxImage.alt = image.alt;
+    mediaLightboxCaption.textContent =
+        caption?.querySelector("span")?.textContent || caption?.textContent || "";
+    if (!mediaLightbox.open) mediaLightbox.showModal();
+}
+
+function handleImagePreviewClick(event) {
+    const target = event.target;
+    const image = target instanceof HTMLImageElement
+        ? target
+        : target instanceof Element
+            ? target.closest(".chronicle-winter-image-trigger")?.querySelector("img")
+            : null;
+    if (!image) return;
+    event.preventDefault();
+    openImagePreview(image);
+}
+
+function createCountryFlag(country, language, flag = document.createElement("span"), imageSource = country.image) {
     flag.replaceChildren();
     flag.className = "country-flag";
-    flag.setAttribute("aria-label", country.alt?.[language] || country[language]);
+    flag.setAttribute(
+        "aria-label",
+        localize(country.buttonAlt, language) || localize(country.alt, language) || localize(country, language)
+    );
     flag.setAttribute("role", "img");
 
-    if (country.image) {
+    if (imageSource) {
         const image = document.createElement("img");
-        image.src = country.image;
+        image.src = imageSource;
         image.alt = "";
         image.addEventListener("error", () => {
             image.remove();
@@ -1025,13 +1877,44 @@ function renderCountryFlagFallback(flag, country, language) {
         flag.textContent = country.flag;
     } else {
         flag.classList.add("country-flag-monogram");
-        flag.textContent =
-            (typeof country.mark === "string" ? country.mark : country.mark?.[language]) || "?";
+        flag.textContent = localize(country.mark, language) || "?";
+    }
+}
+
+function applyCountryFlagSizing(flag, image) {
+    const updateSize = () => {
+        if (!image.naturalWidth || !image.naturalHeight) return;
+        const ratio = image.naturalWidth / image.naturalHeight;
+        flag.style.setProperty("--country-flag-ratio", `${image.naturalWidth} / ${image.naturalHeight}`);
+
+        if (flag.classList.contains("country-symbol-flag")) {
+            flag.style.width = "100%";
+            flag.style.maxWidth = `${Math.min(180, 128 * ratio)}px`;
+        } else if (flag.parentElement?.classList.contains("country-thumb")) {
+            const height = 28;
+            const width = Math.max(24, Math.min(72, height * ratio));
+            flag.parentElement.style.width = `${width}px`;
+            flag.parentElement.style.flexBasis = `${width}px`;
+        } else {
+            const height = flag.id === "dossier-flag" ? 20 : 17;
+            const minWidth = flag.id === "dossier-flag" ? 25 : 18;
+            const maxWidth = flag.id === "dossier-flag" ? 40 : 34;
+            const width = Math.max(minWidth, Math.min(maxWidth, height * ratio));
+            flag.style.height = `${height}px`;
+            flag.style.width = `${width}px`;
+            flag.style.flexBasis = `${width}px`;
+        }
+    };
+
+    if (image.complete) {
+        updateSize();
+    } else {
+        image.addEventListener("load", updateSize, { once: true });
     }
 }
 
 function getCountryName(country, language) {
-    return country.label ? translations[language][country.label] : countries[country.key][language];
+    return country.label ? translations[language][country.label] : localize(countries[country.key], language);
 }
 
 function renderCountrySymbols(country, container) {
@@ -1056,12 +1939,16 @@ function renderCountrySymbols(country, container) {
         art.className = "country-symbol-art";
 
         if (symbol.key === "flag") {
-            art.append(createCountryFlag(country, currentLanguage));
+            const flag = createCountryFlag(country, currentLanguage);
+            flag.classList.add("country-symbol-flag");
+            const flagImage = flag.querySelector("img");
+            if (flagImage) applyCountryFlagSizing(flag, flagImage);
+            art.append(flag);
         } else {
             const image = document.createElement("img");
             image.src = symbol.image;
-            image.alt = `${country[currentLanguage]} — ${symbol.label.toLowerCase()}`;
-            image.loading = "lazy";
+            image.alt = `${localize(country)} — ${symbol.label.toLowerCase()}`;
+            image.loading = "eager";
             image.addEventListener("error", () => {
                 image.remove();
                 const fallback = document.createElement("span");
@@ -1075,6 +1962,7 @@ function renderCountrySymbols(country, container) {
         card.append(title, art);
         container.append(card);
     });
+
 }
 
 function renderCountryDossier() {
@@ -1089,11 +1977,24 @@ function renderCountryDossier() {
 
     document.querySelector("#country-id").textContent =
         `POLITY—${String(countrySectionEntries.findIndex((entry) => entry.key === selectedCountryId) + 1).padStart(3, "0")}`;
-    countryName.textContent = country[currentLanguage];
-    const currentLeader = country.leader?.[currentLanguage];
-    leader.textContent = currentLeader ? `${currentLeader.role}: ${currentLeader.name}` : "";
+    countryName.textContent = localize(country);
+    const currentLeader = localize(country.leader);
+    leader.textContent = currentLeader?.role ? `${currentLeader.role}: ${currentLeader.name}` : "";
     leader.hidden = !currentLeader;
-    description.textContent = `${country.description?.[currentLanguage] || ""} ${words.countryDetailsPending}`.trim();
+    const details = [localize(country.description)];
+    if (country.capital) {
+        details.push(`${words.countryCapitalLabel}: ${localize(country.capital)}.`);
+    }
+    if (currentLeader?.role && country.leaderSince) {
+        const locale = { en: "en-US", es: "es-ES", ru: "ru-RU", uk: "uk-UA", he: "he-IL" }[currentLanguage];
+        const leaderSince = new Intl.DateTimeFormat(locale, {
+            year: "numeric",
+            month: "long",
+            day: "numeric"
+        }).format(new Date(`${country.leaderSince}T00:00:00`));
+        details.push(`${currentLeader.role}: ${currentLeader.name} · ${words.countryLeaderSinceLabel} ${leaderSince}`);
+    }
+    description.textContent = details.filter(Boolean).join(" ");
     renderCountrySymbols(country, symbols);
 
     countrySectionEntries.forEach((entry) => {
@@ -1107,7 +2008,7 @@ function renderCountryDossier() {
         button.dataset.countryId = entry.key;
         button.setAttribute("aria-pressed", String(entry.key === selectedCountryId));
         const name = getCountryName(entry, currentLanguage);
-        const currentEntryLeader = countries[entry.key].leader?.[currentLanguage];
+        const currentEntryLeader = localize(countries[entry.key].leader);
         button.setAttribute(
             "aria-label",
             currentEntryLeader ? `${name} — ${currentEntryLeader.role}: ${currentEntryLeader.name}` : name
@@ -1116,7 +2017,15 @@ function renderCountryDossier() {
 
         const flag = document.createElement("span");
         flag.className = "character-thumb country-thumb";
-        flag.append(createCountryFlag(countries[entry.key], currentLanguage));
+        const countryFlag = createCountryFlag(
+            countries[entry.key],
+            currentLanguage,
+            document.createElement("span"),
+            countries[entry.key].buttonImage
+        );
+        flag.append(countryFlag);
+        const countryFlagImage = countryFlag.querySelector("img");
+        if (countryFlagImage) applyCountryFlagSizing(countryFlag, countryFlagImage);
         const copy = document.createElement("span");
         copy.className = "character-choice-copy";
         const title = document.createElement("span");
@@ -1147,7 +2056,7 @@ function renderChronicle() {
             label.className = "eyebrow mono";
             label.textContent = words.chronicleEraLabel;
             const title = document.createElement("h3");
-            title.textContent = entry.title[currentLanguage];
+            title.textContent = localize(entry.title);
             item.append(label, title);
             chronicleTimeline.append(item);
             return;
@@ -1156,13 +2065,13 @@ function renderChronicle() {
         item.className = "chronicle-entry glass";
         const date = document.createElement("span");
         date.className = "chronicle-date mono";
-        date.textContent = entry.date[currentLanguage];
+        date.textContent = localize(entry.date);
         const content = document.createElement("div");
         content.className = "chronicle-copy";
         const title = document.createElement("h3");
-        title.textContent = entry.title[currentLanguage];
+        title.textContent = localize(entry.title);
         const description = document.createElement("p");
-        description.textContent = entry.description[currentLanguage];
+        description.textContent = localize(entry.description);
         content.append(title, description);
 
         if (entry.images?.length) {
@@ -1170,17 +2079,42 @@ function renderChronicle() {
             gallery.className = "chronicle-gallery";
             entry.images.forEach((imageEntry) => {
                 const figure = document.createElement("figure");
-                const image = document.createElement("img");
-                image.src = imageEntry.src;
-                image.alt = imageEntry.alt[currentLanguage];
-                image.loading = "lazy";
-                image.decoding = "async";
-                image.addEventListener("error", () => figure.remove(), { once: true });
                 const caption = document.createElement("figcaption");
-                caption.textContent = typeof imageEntry.label === "string"
-                    ? imageEntry.label
-                    : imageEntry.label[currentLanguage];
-                figure.append(image, caption);
+                caption.textContent = localize(imageEntry.label);
+                if (imageEntry.themeIcon) {
+                    const icon = document.createElement("span");
+                    icon.className = "chronicle-theme-icon";
+                    icon.setAttribute("role", "img");
+                    icon.setAttribute("aria-label", localize(imageEntry.alt));
+                    figure.append(icon, caption);
+                } else {
+                    const image = document.createElement("img");
+                    image.src = imageEntry.src;
+                    image.alt = localize(imageEntry.alt);
+                    image.loading = "lazy";
+                    image.decoding = "async";
+                    if (imageEntry.fit === "contain") image.classList.add("chronicle-image-contain");
+                    if (imageEntry.fit === "sprite" || imageEntry.src.startsWith("media/characters/")) {
+                        image.classList.add("chronicle-image-sprite");
+                    }
+                    if (entry.id !== "patakyno-troll-tower") {
+                        image.tabIndex = 0;
+                        image.setAttribute("role", "button");
+                        image.setAttribute("aria-label", `${words.mediaPreviewLabel}: ${image.alt}`);
+                    }
+                    image.addEventListener("error", () => figure.remove(), { once: true });
+                    if (entry.id === "patakyno-troll-tower") {
+                        const trigger = document.createElement("button");
+                        trigger.className = "chronicle-winter-image-trigger";
+                        trigger.type = "button";
+                        trigger.dataset.winterTrigger = "";
+                        trigger.setAttribute("aria-label", image.alt);
+                        trigger.append(image);
+                        figure.append(trigger, caption);
+                    } else {
+                        figure.append(image, caption);
+                    }
+                }
                 gallery.append(figure);
             });
             content.append(gallery);
@@ -1194,7 +2128,7 @@ function renderChronicle() {
                 link.href = linkEntry.href;
                 link.target = "_blank";
                 link.rel = "noopener noreferrer";
-                link.textContent = linkEntry.label[currentLanguage];
+                link.textContent = localize(linkEntry.label);
                 link.append(document.createTextNode(" ↗"));
                 links.append(link);
             });
@@ -1256,7 +2190,10 @@ function renderCharacterGrid() {
         name.textContent = getCharacterName(character, currentLanguage);
         const region = document.createElement("span");
         region.className = "character-choice-region";
-        region.append(createCountryFlag(country, currentLanguage));
+        const countryFlag = createCountryFlag(country, currentLanguage);
+        const countryFlagImage = countryFlag.querySelector("img");
+        if (countryFlagImage) applyCountryFlagSizing(countryFlag, countryFlagImage);
+        region.append(countryFlag);
         const regionName = document.createElement("span");
         regionName.textContent = getCharacterCountryName(character, country, currentLanguage);
         region.append(regionName);
@@ -1285,13 +2222,15 @@ function renderDossier() {
     name.textContent = getCharacterName(character, currentLanguage);
     const alias = getAlias(character, currentLanguage);
     if (alias) name.append(document.createTextNode(` / ${alias}`));
-    role.textContent = character.role?.[currentLanguage] || translations[currentLanguage].unknownRole;
+    role.textContent = localize(character.role) || words.unknownRole;
     countryName.textContent = getCharacterCountryName(character, country, currentLanguage);
     document.querySelector("#dossier-birth-date").textContent =
-        character.birthDate?.[currentLanguage] || words.birthDateUnknown;
+        localize(character.birthDate) || words.birthDateUnknown;
     document.querySelector("#dossier-birth-place").textContent =
-        character.birthPlace?.[currentLanguage] || words.birthPlaceUnknown;
+        localize(character.birthPlace) || words.birthPlaceUnknown;
     createCountryFlag(country, currentLanguage, flag);
+    const dossierFlagImage = flag.querySelector("img");
+    if (dossierFlagImage) applyCountryFlagSizing(flag, dossierFlagImage);
     if (character.id === "kesha") {
         flag.classList.add("is-secret-trigger");
         flag.setAttribute("role", "button");
@@ -1300,22 +2239,49 @@ function renderDossier() {
     }
     renderBiography(
         document.querySelector("#dossier-description"),
-        character.bio[currentLanguage],
-        character.awards?.[currentLanguage] || []
+        localize(character.bio),
+        localize(character.awards) || []
     );
     setCharacterTheme(character);
 
     portrait.replaceChildren();
     portrait.classList.toggle("is-placeholder", !character.image);
-    if (character.image) {
+    const spriteOptions = character.spriteOptions || [];
+    const activeSprite = spriteOptions.find((sprite) => sprite.id === selectedCharacterSprites.get(character.id))
+        || spriteOptions[0];
+    const portraitImage = activeSprite?.image || character.image;
+    if (portraitImage) {
         const image = document.createElement("img");
-        image.src = character.image;
+        image.src = portraitImage;
         image.alt = getCharacterName(character, currentLanguage);
         image.addEventListener("error", () => {
             renderPortraitPlaceholder(portrait);
             portrait.classList.add("is-placeholder");
         }, { once: true });
         portrait.append(image);
+        if (spriteOptions.length > 1) {
+            const picker = document.createElement("div");
+            picker.className = "sprite-picker glass";
+            picker.setAttribute("role", "group");
+            picker.setAttribute("aria-label", words.spritePickerLabel);
+            spriteOptions.forEach((sprite) => {
+                const button = document.createElement("button");
+                button.className = "sprite-option";
+                button.type = "button";
+                button.textContent = words[sprite.label];
+                button.setAttribute("aria-pressed", String(sprite.id === activeSprite.id));
+                button.addEventListener("click", () => {
+                    selectedCharacterSprites.set(character.id, sprite.id);
+                    image.src = sprite.image;
+                    image.alt = `${getCharacterName(character, currentLanguage)} — ${words[sprite.label]}`;
+                    picker.querySelectorAll(".sprite-option").forEach((option) => {
+                        option.setAttribute("aria-pressed", String(option === button));
+                    });
+                });
+                picker.append(button);
+            });
+            portrait.append(picker);
+        }
     } else {
         renderPortraitPlaceholder(portrait);
     }
@@ -1402,15 +2368,10 @@ function renderMedia() {
         : mediaEntries.filter((entry) => entry.category === activeMediaCategory);
     const archiveOrder = new Map(mediaEntries.map((entry, index) => [entry.id, index]));
     const entries = [...filteredEntries].sort((a, b) => {
-        const titleOrder = a.title[currentLanguage].localeCompare(
-            b.title[currentLanguage],
-            currentLanguage,
-            { sensitivity: "base", numeric: true }
-        );
         const archiveOrderDifference =
             (archiveOrder.get(a.id) ?? 0) - (archiveOrder.get(b.id) ?? 0);
 
-        if (activeMediaSort !== "date") {
+        if (activeMediaSort === "alphabetical") {
             if (activeMediaCategory === "flags") {
                 const aFlagOrder = flagMediaOrder.get(a.id);
                 const bFlagOrder = flagMediaOrder.get(b.id);
@@ -1420,25 +2381,24 @@ function renderMedia() {
                 if (aFlagOrder !== undefined) return -1;
                 if (bFlagOrder !== undefined) return 1;
             }
-            return titleOrder;
+            return localize(a.title).localeCompare(
+                localize(b.title),
+                currentLanguage,
+                { sensitivity: "base", numeric: true }
+            );
         }
 
-        const aDate = Date.parse(a.eventDate || "");
-        const bDate = Date.parse(b.eventDate || "");
-        const aHasDate = Number.isFinite(aDate);
-        const bHasDate = Number.isFinite(bDate);
-        if (aHasDate !== bHasDate) return aHasDate ? -1 : 1;
-        if (aHasDate && aDate !== bDate) return bDate - aDate;
-        if (activeMediaCategory === "flags") {
+        const categoryOrder = (mediaCategoryOrder.get(a.category) ?? 99) -
+            (mediaCategoryOrder.get(b.category) ?? 99);
+        if (categoryOrder) return categoryOrder;
+        if (a.category === "flags") {
             const aFlagOrder = flagMediaOrder.get(a.id);
             const bFlagOrder = flagMediaOrder.get(b.id);
-            if (aFlagOrder !== undefined && bFlagOrder !== undefined) {
-                return aFlagOrder - bFlagOrder;
-            }
+            if (aFlagOrder !== undefined && bFlagOrder !== undefined) return aFlagOrder - bFlagOrder;
             if (aFlagOrder !== undefined) return -1;
             if (bFlagOrder !== undefined) return 1;
         }
-        return archiveOrderDifference;
+        return getMediaMeaningRank(a) - getMediaMeaningRank(b) || archiveOrderDifference;
     });
 
     mediaGrid.replaceChildren();
@@ -1456,18 +2416,23 @@ function renderMedia() {
             link.href = entry.href;
             link.target = "_blank";
             link.rel = "noopener noreferrer";
-            link.setAttribute("aria-label", `${words.mediaSourceLabel}: ${entry.title[currentLanguage]}`);
+            link.setAttribute("aria-label", `${words.mediaSourceLabel}: ${localize(entry.title)}`);
             imageFrame.append(link);
             imageTarget = link;
         }
 
         const image = document.createElement("img");
         image.src = entry.src;
-        image.alt = entry.alt[currentLanguage];
-        image.width = 640;
-        image.height = 420;
+        const mediaTitle = localize(entry.title);
+        const mediaAlt = localize(entry.alt);
+        image.alt = currentLanguage !== "en" && mediaAlt === entry.alt.en
+            ? `${words.mediaPreviewLabel}: ${mediaTitle}`
+            : mediaAlt;
         image.loading = "lazy";
         image.decoding = "async";
+        image.tabIndex = 0;
+        image.setAttribute("role", "button");
+        image.setAttribute("aria-label", `${words.mediaPreviewLabel}: ${image.alt}`);
         imageTarget.append(image);
 
         image.addEventListener("error", () => {
@@ -1480,7 +2445,7 @@ function renderMedia() {
 
         const caption = document.createElement("figcaption");
         const title = document.createElement("span");
-        title.textContent = entry.title[currentLanguage];
+        title.textContent = localize(entry.title);
         const category = document.createElement("span");
         category.className = "mono";
         category.textContent = `MEDIA / ${String(entries.indexOf(entry) + 1).padStart(2, "0")}`;
@@ -1491,21 +2456,29 @@ function renderMedia() {
 
     mediaStatus.hidden = entries.length > 0;
     if (!entries.length) mediaStatus.textContent = words.mediaCategoryEmpty;
-    const sortNote = document.querySelector("#media-sort-note");
-    if (sortNote) {
-        const hasEventDates = filteredEntries.some((entry) => Number.isFinite(Date.parse(entry.eventDate || "")));
-        if (activeMediaCategory === "flags") {
-            sortNote.textContent = hasEventDates ? words.mediaSortFlagsUndated : words.mediaSortFlagsNoDates;
-        } else {
-            sortNote.textContent = hasEventDates ? words.mediaSortUndated : words.mediaSortNoDates;
-        }
-        sortNote.hidden = activeMediaSort !== "date";
-    }
     const count = document.querySelector("#media-count");
     if (count) {
-        count.textContent = currentLanguage === "en"
-            ? `${entries.length} ${entries.length === 1 ? "ITEM" : "ITEMS"}`
-            : `${entries.length} ${entries.length === 1 ? "ФАЙЛ" : "ФАЙЛОВ"}`;
+        const number = new Intl.NumberFormat(currentLanguage).format(entries.length);
+        const remainder10 = entries.length % 10;
+        const remainder100 = entries.length % 100;
+        const russianPlural = remainder10 === 1 && remainder100 !== 11
+            ? "элемент"
+            : remainder10 >= 2 && remainder10 <= 4 && (remainder100 < 12 || remainder100 > 14)
+                ? "элемента"
+                : "элементов";
+        const ukrainianPlural = remainder10 === 1 && remainder100 !== 11
+            ? "елемент"
+            : remainder10 >= 2 && remainder10 <= 4 && (remainder100 < 12 || remainder100 > 14)
+                ? "елементи"
+                : "елементів";
+        const countLabel = {
+            en: entries.length === 1 ? "ITEM" : "ITEMS",
+            es: entries.length === 1 ? "ELEMENTO" : "ELEMENTOS",
+            ru: russianPlural,
+            uk: ukrainianPlural,
+            he: "פריטים"
+        }[currentLanguage];
+        count.textContent = `${number} ${countLabel}`;
     }
 
     renderMediaFilters();
@@ -1513,13 +2486,11 @@ function renderMedia() {
         const isActive = button.dataset.sort === activeMediaSort;
         button.setAttribute("aria-pressed", String(isActive));
         button.classList.toggle("is-active", isActive);
-        if (button.dataset.sort === "alphabetical") {
-            const label = activeMediaCategory === "flags"
-                ? words.mediaSortFlagsGrouped
-                : words.mediaSortAlphabetical;
-            button.setAttribute("aria-label", label);
-            button.title = label;
-        }
+        const label = button.dataset.sort === "alphabetical"
+            ? activeMediaCategory === "flags" ? words.mediaSortFlagsGrouped : words.mediaSortAlphabetical
+            : words.mediaSortMeaning;
+        button.setAttribute("aria-label", label);
+        button.title = label;
     });
 }
 
@@ -1557,7 +2528,7 @@ mediaFilters?.addEventListener("click", (event) => {
 
 mediaSortButtons.forEach((button) => {
     button.addEventListener("click", () => {
-        activeMediaSort = button.dataset.sort === "date" ? "date" : "alphabetical";
+        activeMediaSort = button.dataset.sort === "meaning" ? "meaning" : "alphabetical";
         renderMedia();
     });
 });
@@ -1587,8 +2558,14 @@ function selectCountry(countryId) {
 function setLanguage(language) {
     currentLanguage = language;
     const words = translations[language];
+    try {
+        window.localStorage.setItem(languageStorageKey, language);
+    } catch (error) {
+        console.error("Could not save the language preference.", error);
+    }
 
     document.documentElement.lang = language;
+    document.documentElement.dir = language === "he" ? "rtl" : "ltr";
     document.title = words.title;
     document.querySelector('meta[name="description"]')?.setAttribute("content", words.description);
 
@@ -1604,11 +2581,13 @@ function setLanguage(language) {
         });
     });
 
-    if (languageToggle) {
-        languageToggle.setAttribute("aria-label", words.languageLabel);
-        const languageFlag = languageToggle.querySelector(".language-flag");
-        languageFlag?.classList.toggle("flag-ru", language === "ru");
-        languageFlag?.classList.toggle("flag-en", language === "en");
+    if (languagePicker && languagePickerCurrentFlag && languagePickerCurrentName) {
+        languagePicker.setAttribute("aria-label", words.languageLabel);
+        languagePickerCurrentName.textContent = languageOptions[language].name;
+        languagePickerCurrentFlag.className = `language-flag ${languageOptions[language].flag}`;
+        languageButtons.forEach((button) => {
+            button.setAttribute("aria-pressed", String(button.dataset.language === language));
+        });
     }
 
     const menuLabel = menuToggle?.querySelector(".visually-hidden");
@@ -1637,8 +2616,30 @@ menuToggle?.addEventListener("click", () => {
     if (menuLabel) menuLabel.textContent = translations[currentLanguage][!isOpen ? "closeMenu" : "openMenu"];
 });
 
-languageToggle?.addEventListener("click", () => {
-    setLanguage(currentLanguage === "en" ? "ru" : "en");
+languageButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+        const { language } = button.dataset;
+        if (!language || !supportedLanguages.includes(language)) {
+            throw new Error("The selected language is not supported.");
+        }
+        setLanguage(language);
+        if (languagePicker) languagePicker.open = false;
+    });
+});
+
+mediaGrid?.addEventListener("click", handleImagePreviewClick);
+chronicleTimeline?.addEventListener("click", handleImagePreviewClick);
+const handleImagePreviewKeydown = (event) => {
+    if (!(event.target instanceof HTMLImageElement) || event.target.tabIndex !== 0 ||
+        (event.key !== "Enter" && event.key !== " ")) return;
+    event.preventDefault();
+    openImagePreview(event.target);
+};
+mediaGrid?.addEventListener("keydown", handleImagePreviewKeydown);
+chronicleTimeline?.addEventListener("keydown", handleImagePreviewKeydown);
+mediaLightbox?.querySelector(".media-lightbox-close")?.addEventListener("click", () => mediaLightbox.close());
+mediaLightbox?.addEventListener("click", (event) => {
+    if (event.target === mediaLightbox) mediaLightbox.close();
 });
 
 primaryNav?.addEventListener("click", (event) => {
@@ -1647,12 +2648,16 @@ primaryNav?.addEventListener("click", (event) => {
 
 document.addEventListener("click", (event) => {
     if (wikiMenu?.open && event.target instanceof Node && !wikiMenu.contains(event.target)) wikiMenu.open = false;
+    if (languagePicker?.open && event.target instanceof Node && !languagePicker.contains(event.target)) {
+        languagePicker.open = false;
+    }
 });
 
 document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
         closeNavigation();
         if (wikiMenu) wikiMenu.open = false;
+        if (languagePicker) languagePicker.open = false;
     }
 });
 

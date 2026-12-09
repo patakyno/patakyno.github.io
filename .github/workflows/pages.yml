@@ -28,7 +28,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp index.html _site/
-          cp -R css js images media _site/
+          cp -R css js media _site/
           cp data/media.json _site/data/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3

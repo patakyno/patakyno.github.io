@@ -2,14 +2,14 @@
   {
     "id": "pataka",
     "category": "characters",
-    "src": "images/media/characters/Pataka.png",
+    "src": "media/characters/Pataka.png",
     "title": { "en": "Pataka", "ru": "Патака" },
     "alt": { "en": "Pataka character portrait", "ru": "Портрет персонажа Патака" }
   },
   {
     "id": "patakas-face",
     "category": "characters",
-    "src": "images/media/characters/PatakasFace.png",
+    "src": "media/characters/PatakasFace.png",
     "eventDate": "2022-05-27",
     "title": { "en": "Pataka's Face", "ru": "Лицо Патаки" },
     "alt": { "en": "Pataka's face image", "ru": "Изображение лица Патаки" }
@@ -17,35 +17,35 @@
   {
     "id": "pedro",
     "category": "characters",
-    "src": "images/media/characters/Pedro.png",
+    "src": "media/characters/Pedro.png",
     "title": { "en": "Pedro", "ru": "Педро" },
     "alt": { "en": "Pedro character portrait", "ru": "Портрет персонажа Педро" }
   },
   {
     "id": "gerald",
     "category": "characters",
-    "src": "images/media/characters/Jerald.png",
+    "src": "media/characters/Jerald.png",
     "title": { "en": "Jerald", "ru": "Джеральд" },
     "alt": { "en": "Jerald character portrait", "ru": "Портрет персонажа Джеральд" }
   },
   {
     "id": "jeraldac-logo",
     "category": "characters",
-    "src": "images/media/characters/Jerald3.png",
+    "src": "media/characters/Jerald3.png",
     "title": { "en": "Jerald · another sprite", "ru": "Джеральд · ещё один спрайт" },
     "alt": { "en": "Another Jerald sprite", "ru": "Ещё один спрайт Джеральда" }
   },
   {
     "id": "kesha",
     "category": "characters",
-    "src": "images/media/characters/Kesha.png",
+    "src": "media/characters/Kesha.png",
     "title": { "en": "Kesha", "ru": "Кеша" },
     "alt": { "en": "Kesha character portrait", "ru": "Портрет персонажа Кеша" }
   },
   {
     "id": "lataka",
     "category": "characters",
-    "src": "images/media/characters/Lataka.png",
+    "src": "media/characters/Lataka.png",
     "eventDate": "2025-12-11",
     "title": { "en": "Lataka", "ru": "Латака" },
     "alt": { "en": "Lataka character portrait", "ru": "Портрет персонажа Латака" }
@@ -53,231 +53,224 @@
   {
     "id": "tony-louie",
     "category": "characters",
-    "src": "images/media/characters/TonyLouie.png",
+    "src": "media/characters/TonyLouie.png",
     "title": { "en": "Tony Louie", "ru": "Тони Луи" },
     "alt": { "en": "Tony Louie character portrait", "ru": "Портрет персонажа Тони Луи" }
   },
   {
     "id": "fat-mom",
     "category": "characters",
-    "src": "images/media/characters/FatMom.png",
-    "title": { "en": "Pedro's Fat Mom (circle-like) variant 5", "ru": "Жирная мамаша Педро (круглый вариант), вариант 5" },
-    "alt": { "en": "Pedro's Fat Mom, circle-like variant 5", "ru": "Жирная мамаша Педро, круглый вариант 5" }
+    "src": "media/characters/FatMom.png",
+    "title": { "en": "Pedro's Fat Mom", "ru": "Жирная мамаша Педро" },
+    "alt": { "en": "Pedro's Fat Mom character sprite", "ru": "Спрайт Жирной мамаши Педро" }
   },
   {
     "id": "fat-mom-unhappy",
     "category": "characters",
-    "src": "images/media/characters/FatMom4Unhappy.png",
+    "src": "media/characters/FatMom4Unhappy.png",
     "title": { "en": "Unhappy Fat Mom", "ru": "Несчастная Мамаша" },
     "alt": { "en": "Unhappy Fat Mom character sprite", "ru": "Спрайт Несчастной Мамаши" }
   },
   {
     "id": "patakaface",
     "category": "characters",
-    "src": "images/media/characters/PatakaFace.png",
+    "src": "media/characters/PatakaFace.png",
     "title": { "en": "PATAKAFACE", "ru": "PATAKAFACE" },
     "alt": { "en": "PATAKAFACE character sprite", "ru": "Спрайт персонажа PATAKAFACE" }
   },
   {
     "id": "pedro-grandfather",
     "category": "characters",
-    "src": "images/media/characters/PedrosGrandFather.png",
+    "src": "media/characters/PedrosGrandFather.png",
     "title": { "en": "Pedro's Grandfather", "ru": "Дед Педро" },
     "alt": { "en": "Pedro's Grandfather character sprite", "ru": "Спрайт Деда Педро" }
   },
   {
     "id": "patakusin",
     "category": "characters",
-    "src": "images/media/characters/PatakusinShuba.png",
+    "src": "media/characters/PatakusinShuba.png",
     "title": { "en": "Patakusin Shuba", "ru": "Патакусин Шуба" },
     "alt": { "en": "Patakusin Shuba character portrait", "ru": "Портрет персонажа Патакусин Шуба" }
   },
   {
     "id": "cellophane",
     "category": "characters",
-    "src": "images/media/characters/Cellophane.png",
+    "src": "media/characters/Cellophane.png",
     "title": { "en": "Cellophane", "ru": "Целлофан" },
     "alt": { "en": "Cellophane character image", "ru": "Изображение персонажа Целлофан" }
   },
   {
     "id": "pataka-archive",
     "category": "characters",
-    "src": "images/media/characters/PatakaArchive.png",
+    "src": "media/characters/PatakaArchive.png",
     "title": { "en": "Pataka · earlier portrait", "ru": "Патака · прежний образ" },
     "alt": { "en": "Earlier portrait of Pataka", "ru": "Прежний портрет Патаки" }
   },
   {
     "id": "patakyno-flag",
     "category": "flags",
-    "src": "images/media/flags/Patakyno_flag.svg",
+    "src": "media/flags/Patakyno_flag.svg",
     "title": { "en": "Flag of the Republic of Patakyno", "ru": "Флаг Республики Патакино" },
     "alt": { "en": "Flag of the Republic of Patakyno", "ru": "Флаг Республики Патакино" }
   },
   {
     "id": "latakian-syria-flag",
     "category": "flags",
-    "src": "images/media/flags/Latakian_Syria_flag.svg",
+    "src": "media/flags/Latakian_Syria_flag.svg",
     "title": { "en": "Flag of Latakian Syria", "ru": "Флаг Латакийской Сирии" },
     "alt": { "en": "Flag of Latakian Syria", "ru": "Флаг Латакийской Сирии" }
   },
   {
     "id": "afghanistan-flag",
     "category": "flags",
-    "src": "images/media/flags/Tony_Louies_afghanistan_flag.svg",
+    "src": "media/flags/Tony_Louies_afghanistan_flag.svg",
     "title": { "en": "Flag of Afghanistan", "ru": "Флаг Афганистана" },
     "alt": { "en": "Flag of Afghanistan", "ru": "Флаг Афганистана" }
   },
   {
     "id": "iran-flag",
     "category": "flags",
-    "src": "images/media/flags/Hex_Iran_flag.svg",
+    "src": "media/flags/Hex_Iran_flag.svg",
     "title": { "en": "Flag of Iran", "ru": "Флаг Ирана" },
     "alt": { "en": "Flag of Iran", "ru": "Флаг Ирана" }
   },
   {
     "id": "patakyno-symbol",
     "category": "flags",
-    "src": "images/media/flags/Simbolo_de-Patakyno_sol_Patak.svg",
+    "src": "media/flags/Simbolo_de-Patakyno_sol_Patak.svg",
     "title": { "en": "Patakyno sun symbol", "ru": "Солнечный символ Патакино" },
     "alt": { "en": "Sun symbol of Patakyno", "ru": "Солнечный символ Патакино" }
   },
   {
     "id": "patakyno-coat-of-arms",
     "category": "flags",
-    "src": "images/media/flags/Coat_of_arms_of_Patakyno.png",
+    "src": "media/flags/Coat_of_arms_of_Patakyno.png",
     "title": { "en": "Coat of arms of Patakyno", "ru": "Герб Патакино" },
     "alt": { "en": "Coat of arms of Patakyno", "ru": "Герб Патакино" }
   },
   {
     "id": "mexico-flag",
     "category": "flags",
-    "src": "images/media/flags/Flag_of_Mexico.svg",
+    "src": "media/flags/Flag_of_Mexico.svg",
     "title": { "en": "Flag of Mexico", "ru": "Флаг Мексики" },
     "alt": { "en": "Flag of Mexico", "ru": "Флаг Мексики" }
   },
   {
     "id": "mexico-coat-of-arms",
     "category": "flags",
-    "src": "images/media/flags/Coat_of_arms_of_Pedros_Mexico.svg",
+    "src": "media/flags/Coat_of_arms_of_Pedros_Mexico.svg",
     "title": { "en": "Coat of arms of Mexico", "ru": "Герб Мексики" },
     "alt": { "en": "Coat of arms of Mexico", "ru": "Герб Мексики" }
   },
   {
     "id": "israel-flag",
     "category": "flags",
-    "src": "images/media/flags/Flag_of_Israel.svg",
+    "src": "media/flags/Flag_of_Israel.svg",
     "title": { "en": "Flag of Israel", "ru": "Флаг Израиля" },
     "alt": { "en": "Flag of Israel", "ru": "Флаг Израиля" }
   },
   {
     "id": "patakyno-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Standard_of_the_President_of_Patakyno.svg",
+    "src": "media/flags/Standard_of_the_President_of_Patakyno.svg",
     "title": { "en": "Presidential standard of Patakyno", "ru": "Президентский штандарт Патакино" },
     "alt": { "en": "Standard of the President of Patakyno", "ru": "Штандарт президента Патакино" }
   },
   {
     "id": "mexico-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Pedros_Mexican_Presidential_Standard.svg",
+    "src": "media/flags/Pedros_Mexican_Presidential_Standard.svg",
     "title": { "en": "Pedro's Mexican presidential standard", "ru": "Президентский штандарт Педро в Мексике" },
     "alt": { "en": "Pedro's Mexican presidential standard", "ru": "Президентский штандарт Педро в Мексике" }
   },
   {
     "id": "latakian-syria-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Standard_of_the_President_of_Latakian_Syria.svg",
+    "src": "media/flags/Standard_of_the_President_of_Latakian_Syria.svg",
     "title": { "en": "Presidential standard of Latakian Syria", "ru": "Президентский штандарт Латакийской Сирии" },
     "alt": { "en": "Standard of the President of Latakian Syria", "ru": "Штандарт президента Латакийской Сирии" }
   },
   {
     "id": "afghanistan-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Standard_of_the_President_of_Tony_Louie_Afghanistan.svg",
+    "src": "media/flags/Standard_of_the_President_of_Tony_Louie_Afghanistan.svg",
     "title": { "en": "Presidential standard of Afghanistan", "ru": "Президентский штандарт Афганистана" },
     "alt": { "en": "Standard of the President of Tony Louie's Afghanistan", "ru": "Штандарт президента Афганистана Тони Луи" }
   },
   {
     "id": "petus",
     "category": "characters",
-    "src": "images/media/characters/Petus.png",
+    "src": "media/characters/Petus.png",
     "title": { "en": "Petus", "ru": "Петус" },
     "alt": { "en": "Petus character portrait", "ru": "Портрет персонажа Петус" }
   },
   {
     "id": "petus-scarf-secondary",
     "category": "characters",
-    "src": "images/media/characters/Petus2.png",
+    "src": "media/characters/Petus2.png",
     "title": { "en": "Petus · alternate scarf", "ru": "Петус · второй шарф" },
     "alt": { "en": "Alternate scarf version of Petus", "ru": "Второй вариант шарфа Петуса" }
   },
   {
     "id": "jerald-scarf-secondary",
     "category": "characters",
-    "src": "images/media/characters/Jerald2.png",
+    "src": "media/characters/Jerald2.png",
     "title": { "en": "Jerald · alternate scarf", "ru": "Джеральд · второй шарф" },
     "alt": { "en": "Alternate scarf version of Jerald", "ru": "Второй вариант шарфа Джеральда" }
   },
   {
     "id": "jepeg",
     "category": "characters",
-    "src": "images/media/characters/JEPEG.png",
+    "src": "media/characters/JEPEG.png",
     "title": { "en": "JEPEG", "ru": "JEPEG" },
     "alt": { "en": "JEPEG character portrait", "ru": "Портрет персонажа JEPEG" }
   },
   {
     "id": "patakyno-times-art",
     "category": "characters",
-    "src": "images/media/characters/FatMom2.png",
-    "title": { "en": "Pedro's Fat Mom (circle-like) variant 5 alt", "ru": "Жирная мамаша Педро (круглый вариант), вариант 5 alt" },
-    "alt": { "en": "Alternate Pedro's Fat Mom circle-like variant 5 sprite", "ru": "Альтернативный спрайт Жирной мамаши Педро, круглый вариант 5" }
+    "src": "media/characters/FatMom2.png",
+    "title": { "en": "Fat Mom2", "ru": "Fat Mom2" },
+    "alt": { "en": "Pedro's Fat Mom · form 2", "ru": "Жирная мамаша Педро · форма 2" }
   },
   {
     "id": "other-pataka-drawing",
     "category": "other",
-    "src": "images/media/other/PatakaDrawing.png",
+    "src": "media/other/PatakaDrawing.png",
     "title": { "en": "Pataka Drawing", "ru": "Рисунок Патаки" },
     "alt": { "en": "Drawing of Pataka", "ru": "Рисунок Патаки" }
   },
   {
     "id": "jerald-2019",
     "category": "other",
-    "src": "images/media/other/Jerald2019.jpg",
+    "src": "media/other/Jerald2019.jpg",
     "title": { "en": "Jerald · 2019", "ru": "Джеральд · 2019" },
     "alt": { "en": "Early Jerald from 2019", "ru": "Ранний Джеральд, 2019 год" }
   },
   {
     "id": "jerald-2020",
     "category": "other",
-    "src": "images/media/other/Jerald2020.jpg",
+    "src": "media/other/Jerald2020.jpg",
     "title": { "en": "Jerald · 2020", "ru": "Джеральд · 2020" },
     "alt": { "en": "Early Jerald from 2020", "ru": "Ранний Джеральд, 2020 год" }
   },
   {
     "id": "jerald-2021",
     "category": "other",
-    "src": "images/media/other/Jerald2021.jpg",
+    "src": "media/other/Jerald2021.jpg",
     "title": { "en": "Jerald · 2021", "ru": "Джеральд · 2021" },
     "alt": { "en": "Early Jerald from 2021", "ru": "Ранний Джеральд, 2021 год" }
   },
   {
-    "id": "jerald-2022",
-    "category": "other",
-    "src": "images/media/other/Jerald2022.jpg",
-    "title": { "en": "Jerald · 2022", "ru": "Джеральд · 2022" },
-    "alt": { "en": "Early Jerald from 2022", "ru": "Ранний Джеральд, 2022 год" }
-  },
-  {
     "id": "jerald-spring-2022",
     "category": "other",
-    "src": "images/media/other/JeraldSpring2022.jpg",
+    "src": "media/other/JeraldSpring2022.jpg",
     "title": { "en": "Jerald · spring 2022", "ru": "Джеральд · весна 2022" },
     "alt": { "en": "Early embryo form of Jerald from spring 2022", "ru": "Зародыш Jerald, весна 2022 года" }
   },
   {
     "id": "jerald-june-2022",
     "category": "other",
-    "src": "images/media/other/JeraldJune2022.jpg",
+    "src": "media/other/JeraldJune2022.jpg",
     "eventDate": "2022-06-05",
     "title": { "en": "Jerald · June 5, 2022", "ru": "Джеральд · 5 июня 2022" },
     "alt": { "en": "Recognizable Patakyno rabbit from June 5, 2022", "ru": "Узнаваемый кролик Патакино, 5 июня 2022 года" }
@@ -285,21 +278,21 @@
   {
     "id": "old-kesha",
     "category": "other",
-    "src": "images/media/other/OldKesha.jpg",
+    "src": "media/other/OldKesha.jpg",
     "title": { "en": "Old Kesha · formation stage", "ru": "Старый Кеша · стадия формирования" },
     "alt": { "en": "Early formation stage of Kesha", "ru": "Ранняя стадия формирования Кеши" }
   },
   {
     "id": "pedro-in-alr-2024",
     "category": "other",
-    "src": "images/media/other/PedroinALR2024.png",
+    "src": "media/other/PedroinALR2024.png",
     "title": { "en": "Pedro in A Long Road", "ru": "Педро в A Long Road" },
     "alt": { "en": "Pedro in the Roblox game A Long Road, 2024", "ru": "Педро в игре Roblox A Long Road, 2024 год" }
   },
   {
     "id": "jerald-pedro-petus",
     "category": "other",
-    "src": "images/media/other/JeraldPedroPetus.png",
+    "src": "media/other/JeraldPedroPetus.png",
     "eventDate": "2024-10-20",
     "title": { "en": "Jerald, Pedro, and Petus", "ru": "Джеральд, Педро и Петус" },
     "alt": { "en": "Jerald, Pedro, and Petus in the archive story", "ru": "Джеральд, Педро и Петус в истории архива" }
@@ -307,7 +300,7 @@
   {
     "id": "pedro-without-nose",
     "category": "other",
-    "src": "images/media/other/Withoutnose.jpg",
+    "src": "media/other/Withoutnose.jpg",
     "eventDate": "2024-10-23",
     "title": { "en": "Pedro without his nose", "ru": "Педро без носа" },
     "alt": { "en": "Pedro after his nose is removed", "ru": "Педро после удаления носа" }
@@ -315,9 +308,156 @@
   {
     "id": "patakyno-independence",
     "category": "memes",
-    "src": "images/media/memes/Independence.png",
+    "src": "media/memes/Independence.png",
     "eventDate": "2025-07-04",
     "title": { "en": "Patakyno independence", "ru": "Независимость Патакино" },
     "alt": { "en": "Patakyno independence", "ru": "Независимость Патакино" }
+  },
+  {
+    "id": "jerald-mid-2021",
+    "category": "other",
+    "src": "media/other/Jerald2021_2.jpg",
+    "title": { "en": "Jerald · mid-2021", "ru": "Джеральд · середина 2021 года" },
+    "alt": { "en": "Jerald prototype from mid-2021", "ru": "Прототип Джеральда середины 2021 года" }
+  },
+  {
+    "id": "uruguay-coat-of-arms",
+    "category": "flags",
+    "src": "media/flags/Coat_of_arms_of_Uruguay.svg",
+    "title": { "en": "Coat of arms of Uruguay", "ru": "Герб Уругвая" },
+    "alt": { "en": "Coat of arms of Uruguay", "ru": "Герб Уругвая" }
+  },
+  {
+    "id": "venezuela-coat-of-arms",
+    "category": "flags",
+    "src": "media/flags/Coat_of_arms_of_Venezuela.svg",
+    "title": { "en": "Coat of arms of Venezuela", "ru": "Герб Венесуэлы" },
+    "alt": { "en": "Coat of arms of Venezuela", "ru": "Герб Венесуэлы" }
+  },
+  {
+    "id": "israel-emblem",
+    "category": "flags",
+    "src": "media/flags/Emblem_of_Israel.svg",
+    "title": { "en": "Emblem of Israel", "ru": "Эмблема Израиля" },
+    "alt": { "en": "Emblem of Israel", "ru": "Эмблема Израиля" }
+  },
+  {
+    "id": "latakian-syria-emblem",
+    "category": "flags",
+    "src": "media/flags/Emblem_of_Latakian_Syria.svg",
+    "title": { "en": "Emblem of Latakian Syria", "ru": "Эмблема Латакийской Сирии" },
+    "alt": { "en": "Emblem of Latakian Syria", "ru": "Эмблема Латакийской Сирии" }
+  },
+  {
+    "id": "afghanistan-emblem",
+    "category": "flags",
+    "src": "media/flags/Emblem_of_Tony_Louies_Afghanistan.svg",
+    "title": { "en": "Emblem of Afghanistan", "ru": "Эмблема Афганистана" },
+    "alt": { "en": "Emblem of Afghanistan", "ru": "Эмблема Афганистана" }
+  },
+  {
+    "id": "france-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_France.svg",
+    "title": { "en": "Flag of France", "ru": "Флаг Франции" },
+    "alt": { "en": "Flag of France", "ru": "Флаг Франции" }
+  },
+  {
+    "id": "united-patakia-black-scarf-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_the_United_Patakia_Black_Scarf.svg",
+    "title": { "en": "United Patakia flag · black scarf", "ru": "Флаг Объединения Патакия · чёрный шарф" },
+    "alt": { "en": "United Patakia flag with a black scarf", "ru": "Флаг Объединения Патакия с чёрным шарфом" }
+  },
+  {
+    "id": "united-patakia-cheese-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_the_United_Patakia_Cheese.svg",
+    "title": { "en": "United Patakia flag · cheese", "ru": "Флаг Объединения Патакия · сыр" },
+    "alt": { "en": "United Patakia flag with cheese", "ru": "Флаг Объединения Патакия с сыром" }
+  },
+  {
+    "id": "united-patakia-white-scarf-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_the_United_Patakia_White_Scarf.svg",
+    "title": { "en": "United Patakia flag · white scarf", "ru": "Флаг Объединения Патакия · белый шарф" },
+    "alt": { "en": "United Patakia flag with a white scarf", "ru": "Флаг Объединения Патакия с белым шарфом" }
+  },
+  {
+    "id": "iranian-persian-emblem",
+    "category": "flags",
+    "src": "media/flags/Lion_and_Sun_Emblem_of_Persia.svg",
+    "title": { "en": "Lion and Sun emblem of Persia", "ru": "Эмблема Персии «Лев и Солнце»" },
+    "alt": { "en": "Lion and Sun emblem of Persia", "ru": "Эмблема Персии «Лев и Солнце»" }
+  },
+  {
+    "id": "old-afghanistan-flag",
+    "category": "flags",
+    "src": "media/flags/OldPatakia Afghanistan-flag.png",
+    "title": { "en": "Historical Afghanistan flag", "ru": "Исторический флаг Афганистана" },
+    "alt": { "en": "Historical Afghanistan flag", "ru": "Исторический флаг Афганистана" }
+  },
+  {
+    "id": "uruguay-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_Uruguay.svg",
+    "title": { "en": "Flag of Uruguay", "ru": "Флаг Уругвая" },
+    "alt": { "en": "Flag of Uruguay", "ru": "Флаг Уругвая" }
+  },
+  {
+    "id": "venezuela-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_Venezuela.svg",
+    "title": { "en": "Flag of Venezuela", "ru": "Флаг Венесуэлы" },
+    "alt": { "en": "Flag of Venezuela", "ru": "Флаг Венесуэлы" }
+  },
+  {
+    "id": "uruguay-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Presidential_Standard_of_Uruguay.svg",
+    "title": { "en": "Presidential standard of Uruguay", "ru": "Президентский штандарт Уругвая" },
+    "alt": { "en": "Presidential standard of Uruguay", "ru": "Президентский штандарт Уругвая" }
+  },
+  {
+    "id": "venezuela-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Presidential_Standard_of_Venezuela.svg",
+    "title": { "en": "Presidential standard of Venezuela", "ru": "Президентский штандарт Венесуэлы" },
+    "alt": { "en": "Presidential standard of Venezuela", "ru": "Президентский штандарт Венесуэлы" }
+  },
+  {
+    "id": "israel-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Presidential_standard_of_Israel.svg",
+    "title": { "en": "Presidential standard of Israel", "ru": "Президентский штандарт Израиля" },
+    "alt": { "en": "Presidential standard of Israel", "ru": "Президентский штандарт Израиля" }
+  },
+  {
+    "id": "iran-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Standard_of_President_of_Iran.svg",
+    "title": { "en": "Presidential standard of Iran", "ru": "Президентский штандарт Ирана" },
+    "alt": { "en": "Presidential standard of Iran", "ru": "Президентский штандарт Ирана" }
+  },
+  {
+    "id": "united-patakia-emblem",
+    "category": "flags",
+    "src": "media/flags/UP_emblem.svg",
+    "title": { "en": "Emblem of United Patakia", "ru": "Эмблема Объединения Патакия" },
+    "alt": { "en": "Emblem of United Patakia", "ru": "Эмблема Объединения Патакия" }
+  },
+  {
+    "id": "screenshots-rose-pedro-in-countrol-europe",
+    "category": "screenshots",
+    "src": "media/screenshots/RosePedroInCountrolEurope.png",
+    "title": { "en": "Rose Pedro in Countrol Europe · 2025", "ru": "Rose Pedro в Countrol Europe · 2025" },
+    "alt": { "en": "Rose Pedro in Countrol Europe screenshot from 2025", "ru": "Скриншот Rose Pedro в Countrol Europe, 2025 год" }
+  },
+  {
+    "id": "screenshots-rose-pedro-in-countrol-europe-2",
+    "category": "screenshots",
+    "src": "media/screenshots/RosePedroInCountrolEurope_2.png",
+    "title": { "en": "Rose Pedro in Countrol Europe · 2025 (2)", "ru": "Rose Pedro в Countrol Europe · 2025 (2)" },
+    "alt": { "en": "Second Rose Pedro in Countrol Europe screenshot from 2025", "ru": "Второй скриншот Rose Pedro в Countrol Europe, 2025 год" }
   }
 ]

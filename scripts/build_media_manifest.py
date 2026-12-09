@@ -1,11 +1,12 @@
 import json
+import hashlib
 import re
 from datetime import date
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MEDIA_ROOT = ROOT / "images" / "media"
+MEDIA_ROOT = ROOT / "media"
 METADATA_PATH = ROOT / "data" / "media-metadata.json"
 OUTPUT_PATH = ROOT / "data" / "media.json"
 IMAGE_EXTENSIONS = {".avif", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"}
@@ -15,7 +16,7 @@ def humanize(filename):
     name = Path(filename).stem
     name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", name)
     name = re.sub(r"[_-]+", " ", name)
-    return re.sub(r"\s+", " ", name).strip()
+    return re.sub(r"\s+", " ", name).strip() or Path(filename).stem
 
 
 def validate_created_at(entry, source):
@@ -59,7 +60,8 @@ def main():
         else:
             label = humanize(image_path.name)
             slug = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
-            identifier = f"{category}-{slug}"
+            fallback_slug = hashlib.sha1(source.encode("utf-8")).hexdigest()[:8]
+            identifier = f"{category}-{slug or fallback_slug}"
             if identifier in seen_ids:
                 raise ValueError(f"Duplicate media id generated for {source}: {identifier}")
             generated = {

@@ -2,7 +2,7 @@
   {
     "id": "cellophane",
     "category": "characters",
-    "src": "images/media/characters/Cellophane.png",
+    "src": "media/characters/Cellophane.png",
     "title": {
       "en": "Cellophane",
       "ru": "Целлофан"
@@ -13,9 +13,48 @@
     }
   },
   {
+    "id": "characters-cursed-fat-mom-1st-step",
+    "category": "characters",
+    "src": "media/characters/Cursed FatMom 1st step.png",
+    "title": {
+      "en": "Cursed Fat Mom 1st step",
+      "ru": "Cursed Fat Mom 1st step"
+    },
+    "alt": {
+      "en": "Cursed Fat Mom 1st step",
+      "ru": "Cursed Fat Mom 1st step"
+    }
+  },
+  {
+    "id": "characters-cursed-fat-mom-2nd-step",
+    "category": "characters",
+    "src": "media/characters/Cursed FatMom 2nd step.png",
+    "title": {
+      "en": "Cursed Fat Mom 2nd step",
+      "ru": "Cursed Fat Mom 2nd step"
+    },
+    "alt": {
+      "en": "Cursed Fat Mom 2nd step",
+      "ru": "Cursed Fat Mom 2nd step"
+    }
+  },
+  {
+    "id": "characters-cursed-fat-mom-idle",
+    "category": "characters",
+    "src": "media/characters/Cursed FatMom Idle.png",
+    "title": {
+      "en": "Cursed Fat Mom Idle",
+      "ru": "Cursed Fat Mom Idle"
+    },
+    "alt": {
+      "en": "Cursed Fat Mom Idle",
+      "ru": "Cursed Fat Mom Idle"
+    }
+  },
+  {
     "id": "characters-edward",
     "category": "characters",
-    "src": "images/media/characters/Edward.png",
+    "src": "media/characters/Edward.png",
     "title": {
       "en": "Edward",
       "ru": "Edward"
@@ -23,38 +62,142 @@
     "alt": {
       "en": "Edward",
       "ru": "Edward"
+    }
+  },
+  {
+    "id": "characters-edward-in2026",
+    "category": "characters",
+    "src": "media/characters/EdwardIn2026.png",
+    "title": {
+      "en": "Edward In2026",
+      "ru": "Edward In2026"
+    },
+    "alt": {
+      "en": "Edward In2026",
+      "ru": "Edward In2026"
     }
   },
   {
     "id": "fat-mom",
     "category": "characters",
-    "src": "images/media/characters/FatMom.png",
+    "src": "media/characters/FatMom.png",
     "title": {
-      "en": "Pedro's Fat Mom (circle-like) variant 5",
-      "ru": "Жирная мамаша Педро (круглый вариант), вариант 5"
+      "en": "Pedro's Fat Mom",
+      "ru": "Жирная мамаша Педро"
     },
     "alt": {
-      "en": "Pedro's Fat Mom, circle-like variant 5",
-      "ru": "Жирная мамаша Педро, круглый вариант 5"
+      "en": "Pedro's Fat Mom character sprite",
+      "ru": "Спрайт Жирной мамаши Педро"
+    }
+  },
+  {
+    "id": "characters-fat-mom1",
+    "category": "characters",
+    "src": "media/characters/FatMom1.png",
+    "title": {
+      "en": "Fat Mom1",
+      "ru": "Fat Mom1"
+    },
+    "alt": {
+      "en": "Fat Mom1",
+      "ru": "Fat Mom1"
     }
   },
   {
     "id": "patakyno-times-art",
     "category": "characters",
-    "src": "images/media/characters/FatMom2.png",
+    "src": "media/characters/FatMom2.png",
     "title": {
-      "en": "Pedro's Fat Mom (circle-like) variant 5 alt",
-      "ru": "Жирная мамаша Педро (круглый вариант), вариант 5 alt"
+      "en": "Fat Mom2",
+      "ru": "Fat Mom2"
     },
     "alt": {
-      "en": "Alternate Pedro's Fat Mom circle-like variant 5 sprite",
-      "ru": "Альтернативный спрайт Жирной мамаши Педро, круглый вариант 5"
+      "en": "Pedro's Fat Mom · form 2",
+      "ru": "Жирная мамаша Педро · форма 2"
+    }
+  },
+  {
+    "id": "characters-fat-mom2-cook",
+    "category": "characters",
+    "src": "media/characters/FatMom2Cook.png",
+    "title": {
+      "en": "Fat Mom2 Cook",
+      "ru": "Fat Mom2 Cook"
+    },
+    "alt": {
+      "en": "Fat Mom2 Cook",
+      "ru": "Fat Mom2 Cook"
+    }
+  },
+  {
+    "id": "characters-fat-mom2-cook-distance",
+    "category": "characters",
+    "src": "media/characters/FatMom2CookDistance.png",
+    "title": {
+      "en": "Fat Mom2 Cook Distance",
+      "ru": "Fat Mom2 Cook Distance"
+    },
+    "alt": {
+      "en": "Fat Mom2 Cook Distance",
+      "ru": "Fat Mom2 Cook Distance"
+    }
+  },
+  {
+    "id": "characters-fat-mom2-scary1",
+    "category": "characters",
+    "src": "media/characters/FatMom2Scary1.png",
+    "title": {
+      "en": "Fat Mom2 Scary1",
+      "ru": "Fat Mom2 Scary1"
+    },
+    "alt": {
+      "en": "Fat Mom2 Scary1",
+      "ru": "Fat Mom2 Scary1"
+    }
+  },
+  {
+    "id": "characters-fat-mom2-scary2",
+    "category": "characters",
+    "src": "media/characters/FatMom2Scary2.png",
+    "title": {
+      "en": "Fat Mom2 Scary2",
+      "ru": "Fat Mom2 Scary2"
+    },
+    "alt": {
+      "en": "Fat Mom2 Scary2",
+      "ru": "Fat Mom2 Scary2"
+    }
+  },
+  {
+    "id": "characters-fat-mom3",
+    "category": "characters",
+    "src": "media/characters/FatMom3.png",
+    "title": {
+      "en": "Fat Mom3",
+      "ru": "Fat Mom3"
+    },
+    "alt": {
+      "en": "Fat Mom3",
+      "ru": "Fat Mom3"
+    }
+  },
+  {
+    "id": "characters-fat-mom4",
+    "category": "characters",
+    "src": "media/characters/FatMom4.png",
+    "title": {
+      "en": "Fat Mom4",
+      "ru": "Fat Mom4"
+    },
+    "alt": {
+      "en": "Fat Mom4",
+      "ru": "Fat Mom4"
     }
   },
   {
     "id": "fat-mom-unhappy",
     "category": "characters",
-    "src": "images/media/characters/FatMom4Unhappy.png",
+    "src": "media/characters/FatMom4Unhappy.png",
     "title": {
       "en": "Unhappy Fat Mom",
       "ru": "Несчастная Мамаша"
@@ -65,9 +208,35 @@
     }
   },
   {
+    "id": "characters-fat-mom5",
+    "category": "characters",
+    "src": "media/characters/FatMom5.png",
+    "title": {
+      "en": "Fat Mom5",
+      "ru": "Fat Mom5"
+    },
+    "alt": {
+      "en": "Fat Mom5",
+      "ru": "Fat Mom5"
+    }
+  },
+  {
+    "id": "characters-fat-mom5-alt",
+    "category": "characters",
+    "src": "media/characters/FatMom5Alt.png",
+    "title": {
+      "en": "Fat Mom5 Alt",
+      "ru": "Fat Mom5 Alt"
+    },
+    "alt": {
+      "en": "Fat Mom5 Alt",
+      "ru": "Fat Mom5 Alt"
+    }
+  },
+  {
     "id": "characters-hex",
     "category": "characters",
-    "src": "images/media/characters/Hex.png",
+    "src": "media/characters/Hex.png",
     "title": {
       "en": "Hex",
       "ru": "Hex"
@@ -78,9 +247,22 @@
     }
   },
   {
+    "id": "characters-hex2",
+    "category": "characters",
+    "src": "media/characters/Hex2.png",
+    "title": {
+      "en": "Hex2",
+      "ru": "Hex2"
+    },
+    "alt": {
+      "en": "Hex2",
+      "ru": "Hex2"
+    }
+  },
+  {
     "id": "jepeg",
     "category": "characters",
-    "src": "images/media/characters/JEPEG.png",
+    "src": "media/characters/JEPEG.png",
     "title": {
       "en": "JEPEG",
       "ru": "JEPEG"
@@ -93,7 +275,7 @@
   {
     "id": "gerald",
     "category": "characters",
-    "src": "images/media/characters/Jerald.png",
+    "src": "media/characters/Jerald.png",
     "title": {
       "en": "Jerald",
       "ru": "Джеральд"
@@ -106,7 +288,7 @@
   {
     "id": "jerald-scarf-secondary",
     "category": "characters",
-    "src": "images/media/characters/Jerald2.png",
+    "src": "media/characters/Jerald2.png",
     "title": {
       "en": "Jerald · alternate scarf",
       "ru": "Джеральд · второй шарф"
@@ -119,7 +301,7 @@
   {
     "id": "jeraldac-logo",
     "category": "characters",
-    "src": "images/media/characters/Jerald3.png",
+    "src": "media/characters/Jerald3.png",
     "title": {
       "en": "Jerald · another sprite",
       "ru": "Джеральд · ещё один спрайт"
@@ -130,9 +312,48 @@
     }
   },
   {
+    "id": "characters-jerald4",
+    "category": "characters",
+    "src": "media/characters/Jerald4.png",
+    "title": {
+      "en": "Jerald4",
+      "ru": "Jerald4"
+    },
+    "alt": {
+      "en": "Jerald4",
+      "ru": "Jerald4"
+    }
+  },
+  {
+    "id": "characters-jerald5",
+    "category": "characters",
+    "src": "media/characters/Jerald5.png",
+    "title": {
+      "en": "Jerald5",
+      "ru": "Jerald5"
+    },
+    "alt": {
+      "en": "Jerald5",
+      "ru": "Jerald5"
+    }
+  },
+  {
+    "id": "characters-jerald6",
+    "category": "characters",
+    "src": "media/characters/Jerald6.png",
+    "title": {
+      "en": "Jerald6",
+      "ru": "Jerald6"
+    },
+    "alt": {
+      "en": "Jerald6",
+      "ru": "Jerald6"
+    }
+  },
+  {
     "id": "kesha",
     "category": "characters",
-    "src": "images/media/characters/Kesha.png",
+    "src": "media/characters/Kesha.png",
     "title": {
       "en": "Kesha",
       "ru": "Кеша"
@@ -143,9 +364,22 @@
     }
   },
   {
+    "id": "characters-kesha-center",
+    "category": "characters",
+    "src": "media/characters/KeshaCenter.png",
+    "title": {
+      "en": "Kesha Center",
+      "ru": "Kesha Center"
+    },
+    "alt": {
+      "en": "Kesha Center",
+      "ru": "Kesha Center"
+    }
+  },
+  {
     "id": "lataka",
     "category": "characters",
-    "src": "images/media/characters/Lataka.png",
+    "src": "media/characters/Lataka.png",
     "eventDate": "2025-12-11",
     "title": {
       "en": "Lataka",
@@ -157,9 +391,35 @@
     }
   },
   {
+    "id": "characters-lataka2",
+    "category": "characters",
+    "src": "media/characters/Lataka2.png",
+    "title": {
+      "en": "Lataka2",
+      "ru": "Lataka2"
+    },
+    "alt": {
+      "en": "Lataka2",
+      "ru": "Lataka2"
+    }
+  },
+  {
+    "id": "characters-lataka-in2026",
+    "category": "characters",
+    "src": "media/characters/LatakaIn2026.png",
+    "title": {
+      "en": "Lataka In2026",
+      "ru": "Lataka In2026"
+    },
+    "alt": {
+      "en": "Lataka In2026",
+      "ru": "Lataka In2026"
+    }
+  },
+  {
     "id": "pataka",
     "category": "characters",
-    "src": "images/media/characters/Pataka.png",
+    "src": "media/characters/Pataka.png",
     "title": {
       "en": "Pataka",
       "ru": "Патака"
@@ -172,7 +432,7 @@
   {
     "id": "pataka-archive",
     "category": "characters",
-    "src": "images/media/characters/PatakaArchive.png",
+    "src": "media/characters/PatakaArchive.png",
     "title": {
       "en": "Pataka · earlier portrait",
       "ru": "Патака · прежний образ"
@@ -183,9 +443,35 @@
     }
   },
   {
+    "id": "characters-pataka-canon",
+    "category": "characters",
+    "src": "media/characters/PatakaCanon.png",
+    "title": {
+      "en": "Pataka Canon",
+      "ru": "Pataka Canon"
+    },
+    "alt": {
+      "en": "Pataka Canon",
+      "ru": "Pataka Canon"
+    }
+  },
+  {
+    "id": "characters-pataka-christmas",
+    "category": "characters",
+    "src": "media/characters/PatakaChristmas.png",
+    "title": {
+      "en": "Pataka Christmas",
+      "ru": "Pataka Christmas"
+    },
+    "alt": {
+      "en": "Pataka Christmas",
+      "ru": "Pataka Christmas"
+    }
+  },
+  {
     "id": "patakaface",
     "category": "characters",
-    "src": "images/media/characters/PatakaFace.png",
+    "src": "media/characters/PatakaFace.png",
     "title": {
       "en": "PATAKAFACE",
       "ru": "PATAKAFACE"
@@ -196,9 +482,61 @@
     }
   },
   {
+    "id": "characters-pataka-in2024",
+    "category": "characters",
+    "src": "media/characters/PatakaIn2024.png",
+    "title": {
+      "en": "Pataka In2024",
+      "ru": "Pataka In2024"
+    },
+    "alt": {
+      "en": "Pataka In2024",
+      "ru": "Pataka In2024"
+    }
+  },
+  {
+    "id": "characters-pataka-maid",
+    "category": "characters",
+    "src": "media/characters/PatakaMaid.png",
+    "title": {
+      "en": "Pataka Maid",
+      "ru": "Pataka Maid"
+    },
+    "alt": {
+      "en": "Pataka Maid",
+      "ru": "Pataka Maid"
+    }
+  },
+  {
+    "id": "characters-pataka-march2025",
+    "category": "characters",
+    "src": "media/characters/PatakaMarch2025.png",
+    "title": {
+      "en": "Pataka March2025",
+      "ru": "Pataka March2025"
+    },
+    "alt": {
+      "en": "Pataka March2025",
+      "ru": "Pataka March2025"
+    }
+  },
+  {
+    "id": "characters-pataka-non-canon",
+    "category": "characters",
+    "src": "media/characters/PatakaNonCanon.png",
+    "title": {
+      "en": "Pataka Non Canon",
+      "ru": "Pataka Non Canon"
+    },
+    "alt": {
+      "en": "Pataka Non Canon",
+      "ru": "Pataka Non Canon"
+    }
+  },
+  {
     "id": "patakas-face",
     "category": "characters",
-    "src": "images/media/characters/PatakasFace.png",
+    "src": "media/characters/PatakasFace.png",
     "eventDate": "2022-05-27",
     "title": {
       "en": "Pataka's Face",
@@ -210,9 +548,22 @@
     }
   },
   {
+    "id": "characters-pataking",
+    "category": "characters",
+    "src": "media/characters/Pataking.png",
+    "title": {
+      "en": "Pataking",
+      "ru": "Pataking"
+    },
+    "alt": {
+      "en": "Pataking",
+      "ru": "Pataking"
+    }
+  },
+  {
     "id": "patakusin",
     "category": "characters",
-    "src": "images/media/characters/PatakusinShuba.png",
+    "src": "media/characters/PatakusinShuba.png",
     "title": {
       "en": "Patakusin Shuba",
       "ru": "Патакусин Шуба"
@@ -225,7 +576,7 @@
   {
     "id": "pedro",
     "category": "characters",
-    "src": "images/media/characters/Pedro.png",
+    "src": "media/characters/Pedro.png",
     "title": {
       "en": "Pedro",
       "ru": "Педро"
@@ -236,9 +587,139 @@
     }
   },
   {
+    "id": "characters-pedro-the-bunny",
+    "category": "characters",
+    "src": "media/characters/Pedro_the_bunny.png",
+    "title": {
+      "en": "Pedro the bunny",
+      "ru": "Pedro the bunny"
+    },
+    "alt": {
+      "en": "Pedro the bunny",
+      "ru": "Pedro the bunny"
+    }
+  },
+  {
+    "id": "characters-pedro-christmas",
+    "category": "characters",
+    "src": "media/characters/PedroChristmas.png",
+    "title": {
+      "en": "Pedro Christmas",
+      "ru": "Pedro Christmas"
+    },
+    "alt": {
+      "en": "Pedro Christmas",
+      "ru": "Pedro Christmas"
+    }
+  },
+  {
+    "id": "characters-pedro-christmas2",
+    "category": "characters",
+    "src": "media/characters/PedroChristmas2.png",
+    "title": {
+      "en": "Pedro Christmas2",
+      "ru": "Pedro Christmas2"
+    },
+    "alt": {
+      "en": "Pedro Christmas2",
+      "ru": "Pedro Christmas2"
+    }
+  },
+  {
+    "id": "characters-pedro-christmas3",
+    "category": "characters",
+    "src": "media/characters/PedroChristmas3.png",
+    "title": {
+      "en": "Pedro Christmas3",
+      "ru": "Pedro Christmas3"
+    },
+    "alt": {
+      "en": "Pedro Christmas3",
+      "ru": "Pedro Christmas3"
+    }
+  },
+  {
+    "id": "characters-pedro-in2024",
+    "category": "characters",
+    "src": "media/characters/PedroIn2024.png",
+    "title": {
+      "en": "Pedro In2024",
+      "ru": "Pedro In2024"
+    },
+    "alt": {
+      "en": "Pedro In2024",
+      "ru": "Pedro In2024"
+    }
+  },
+  {
+    "id": "characters-pedro-in2024-without-parameters",
+    "category": "characters",
+    "src": "media/characters/PedroIn2024WithoutParameters.png",
+    "title": {
+      "en": "Pedro In2024 Without Parameters",
+      "ru": "Pedro In2024 Without Parameters"
+    },
+    "alt": {
+      "en": "Pedro In2024 Without Parameters",
+      "ru": "Pedro In2024 Without Parameters"
+    }
+  },
+  {
+    "id": "characters-pedro-rose1",
+    "category": "characters",
+    "src": "media/characters/PedroRose1.png",
+    "title": {
+      "en": "Pedro Rose1",
+      "ru": "Pedro Rose1"
+    },
+    "alt": {
+      "en": "Pedro Rose1",
+      "ru": "Pedro Rose1"
+    }
+  },
+  {
+    "id": "characters-pedro-rose2",
+    "category": "characters",
+    "src": "media/characters/PedroRose2.png",
+    "title": {
+      "en": "Pedro Rose2",
+      "ru": "Pedro Rose2"
+    },
+    "alt": {
+      "en": "Pedro Rose2",
+      "ru": "Pedro Rose2"
+    }
+  },
+  {
+    "id": "characters-pedro-rose3",
+    "category": "characters",
+    "src": "media/characters/PedroRose3.png",
+    "title": {
+      "en": "Pedro Rose3",
+      "ru": "Pedro Rose3"
+    },
+    "alt": {
+      "en": "Pedro Rose3",
+      "ru": "Pedro Rose3"
+    }
+  },
+  {
+    "id": "characters-pedro-rose4",
+    "category": "characters",
+    "src": "media/characters/PedroRose4.png",
+    "title": {
+      "en": "Pedro Rose4",
+      "ru": "Pedro Rose4"
+    },
+    "alt": {
+      "en": "Pedro Rose4",
+      "ru": "Pedro Rose4"
+    }
+  },
+  {
     "id": "pedro-grandfather",
     "category": "characters",
-    "src": "images/media/characters/PedrosGrandFather.png",
+    "src": "media/characters/PedrosGrandFather.png",
     "title": {
       "en": "Pedro's Grandfather",
       "ru": "Дед Педро"
@@ -249,9 +730,35 @@
     }
   },
   {
+    "id": "characters-pedro-starry",
+    "category": "characters",
+    "src": "media/characters/PedroStarry.png",
+    "title": {
+      "en": "Pedro Starry",
+      "ru": "Pedro Starry"
+    },
+    "alt": {
+      "en": "Pedro Starry",
+      "ru": "Pedro Starry"
+    }
+  },
+  {
+    "id": "characters-pedro-the-bunny-remastered",
+    "category": "characters",
+    "src": "media/characters/PedroTheBunnyRemastered.png",
+    "title": {
+      "en": "Pedro The Bunny Remastered",
+      "ru": "Pedro The Bunny Remastered"
+    },
+    "alt": {
+      "en": "Pedro The Bunny Remastered",
+      "ru": "Pedro The Bunny Remastered"
+    }
+  },
+  {
     "id": "petus",
     "category": "characters",
-    "src": "images/media/characters/Petus.png",
+    "src": "media/characters/Petus.png",
     "title": {
       "en": "Petus",
       "ru": "Петус"
@@ -264,7 +771,7 @@
   {
     "id": "petus-scarf-secondary",
     "category": "characters",
-    "src": "images/media/characters/Petus2.png",
+    "src": "media/characters/Petus2.png",
     "title": {
       "en": "Petus · alternate scarf",
       "ru": "Петус · второй шарф"
@@ -275,9 +782,87 @@
     }
   },
   {
+    "id": "characters-petus3",
+    "category": "characters",
+    "src": "media/characters/Petus3.png",
+    "title": {
+      "en": "Petus3",
+      "ru": "Petus3"
+    },
+    "alt": {
+      "en": "Petus3",
+      "ru": "Petus3"
+    }
+  },
+  {
+    "id": "characters-ratman1",
+    "category": "characters",
+    "src": "media/characters/Ratman1.png",
+    "title": {
+      "en": "Ratman1",
+      "ru": "Ratman1"
+    },
+    "alt": {
+      "en": "Ratman1",
+      "ru": "Ratman1"
+    }
+  },
+  {
+    "id": "characters-ratman2",
+    "category": "characters",
+    "src": "media/characters/Ratman2.png",
+    "title": {
+      "en": "Ratman2",
+      "ru": "Ratman2"
+    },
+    "alt": {
+      "en": "Ratman2",
+      "ru": "Ratman2"
+    }
+  },
+  {
+    "id": "characters-ratman3",
+    "category": "characters",
+    "src": "media/characters/Ratman3.png",
+    "title": {
+      "en": "Ratman3",
+      "ru": "Ratman3"
+    },
+    "alt": {
+      "en": "Ratman3",
+      "ru": "Ratman3"
+    }
+  },
+  {
+    "id": "characters-rose-pedro",
+    "category": "characters",
+    "src": "media/characters/RosePedro.png",
+    "title": {
+      "en": "Rose Pedro",
+      "ru": "Rose Pedro"
+    },
+    "alt": {
+      "en": "Rose Pedro",
+      "ru": "Rose Pedro"
+    }
+  },
+  {
+    "id": "characters-tony2",
+    "category": "characters",
+    "src": "media/characters/Tony2.png",
+    "title": {
+      "en": "Tony2",
+      "ru": "Tony2"
+    },
+    "alt": {
+      "en": "Tony2",
+      "ru": "Tony2"
+    }
+  },
+  {
     "id": "tony-louie",
     "category": "characters",
-    "src": "images/media/characters/TonyLouie.png",
+    "src": "media/characters/TonyLouie.png",
     "title": {
       "en": "Tony Louie",
       "ru": "Тони Луи"
@@ -288,9 +873,22 @@
     }
   },
   {
+    "id": "characters-white-louie",
+    "category": "characters",
+    "src": "media/characters/WhiteLouie.svg",
+    "title": {
+      "en": "White Louie",
+      "ru": "White Louie"
+    },
+    "alt": {
+      "en": "White Louie",
+      "ru": "White Louie"
+    }
+  },
+  {
     "id": "patakyno-coat-of-arms",
     "category": "flags",
-    "src": "images/media/flags/Coat_of_arms_of_Patakyno.png",
+    "src": "media/flags/Coat_of_arms_of_Patakyno.png",
     "title": {
       "en": "Coat of arms of Patakyno",
       "ru": "Герб Патакино"
@@ -303,7 +901,7 @@
   {
     "id": "mexico-coat-of-arms",
     "category": "flags",
-    "src": "images/media/flags/Coat_of_arms_of_Pedros_Mexico.svg",
+    "src": "media/flags/Coat_of_arms_of_Pedros_Mexico.svg",
     "title": {
       "en": "Coat of arms of Mexico",
       "ru": "Герб Мексики"
@@ -314,9 +912,87 @@
     }
   },
   {
+    "id": "uruguay-coat-of-arms",
+    "category": "flags",
+    "src": "media/flags/Coat_of_arms_of_Uruguay.svg",
+    "title": {
+      "en": "Coat of arms of Uruguay",
+      "ru": "Герб Уругвая"
+    },
+    "alt": {
+      "en": "Coat of arms of Uruguay",
+      "ru": "Герб Уругвая"
+    }
+  },
+  {
+    "id": "venezuela-coat-of-arms",
+    "category": "flags",
+    "src": "media/flags/Coat_of_arms_of_Venezuela.svg",
+    "title": {
+      "en": "Coat of arms of Venezuela",
+      "ru": "Герб Венесуэлы"
+    },
+    "alt": {
+      "en": "Coat of arms of Venezuela",
+      "ru": "Герб Венесуэлы"
+    }
+  },
+  {
+    "id": "israel-emblem",
+    "category": "flags",
+    "src": "media/flags/Emblem_of_Israel.svg",
+    "title": {
+      "en": "Emblem of Israel",
+      "ru": "Эмблема Израиля"
+    },
+    "alt": {
+      "en": "Emblem of Israel",
+      "ru": "Эмблема Израиля"
+    }
+  },
+  {
+    "id": "latakian-syria-emblem",
+    "category": "flags",
+    "src": "media/flags/Emblem_of_Latakian_Syria.svg",
+    "title": {
+      "en": "Emblem of Latakian Syria",
+      "ru": "Эмблема Латакийской Сирии"
+    },
+    "alt": {
+      "en": "Emblem of Latakian Syria",
+      "ru": "Эмблема Латакийской Сирии"
+    }
+  },
+  {
+    "id": "afghanistan-emblem",
+    "category": "flags",
+    "src": "media/flags/Emblem_of_Tony_Louies_Afghanistan.svg",
+    "title": {
+      "en": "Emblem of Afghanistan",
+      "ru": "Эмблема Афганистана"
+    },
+    "alt": {
+      "en": "Emblem of Afghanistan",
+      "ru": "Эмблема Афганистана"
+    }
+  },
+  {
+    "id": "france-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_France.svg",
+    "title": {
+      "en": "Flag of France",
+      "ru": "Флаг Франции"
+    },
+    "alt": {
+      "en": "Flag of France",
+      "ru": "Флаг Франции"
+    }
+  },
+  {
     "id": "israel-flag",
     "category": "flags",
-    "src": "images/media/flags/Flag_of_Israel.svg",
+    "src": "media/flags/Flag_of_Israel.svg",
     "title": {
       "en": "Flag of Israel",
       "ru": "Флаг Израиля"
@@ -329,7 +1005,7 @@
   {
     "id": "mexico-flag",
     "category": "flags",
-    "src": "images/media/flags/Flag_of_Mexico.svg",
+    "src": "media/flags/Flag_of_Mexico.svg",
     "title": {
       "en": "Flag of Mexico",
       "ru": "Флаг Мексики"
@@ -340,9 +1016,74 @@
     }
   },
   {
+    "id": "united-patakia-black-scarf-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_the_United_Patakia_Black_Scarf.svg",
+    "title": {
+      "en": "United Patakia flag · black scarf",
+      "ru": "Флаг Объединения Патакия · чёрный шарф"
+    },
+    "alt": {
+      "en": "United Patakia flag with a black scarf",
+      "ru": "Флаг Объединения Патакия с чёрным шарфом"
+    }
+  },
+  {
+    "id": "united-patakia-cheese-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_the_United_Patakia_Cheese.svg",
+    "title": {
+      "en": "United Patakia flag · cheese",
+      "ru": "Флаг Объединения Патакия · сыр"
+    },
+    "alt": {
+      "en": "United Patakia flag with cheese",
+      "ru": "Флаг Объединения Патакия с сыром"
+    }
+  },
+  {
+    "id": "united-patakia-white-scarf-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_the_United_Patakia_White_Scarf.svg",
+    "title": {
+      "en": "United Patakia flag · white scarf",
+      "ru": "Флаг Объединения Патакия · белый шарф"
+    },
+    "alt": {
+      "en": "United Patakia flag with a white scarf",
+      "ru": "Флаг Объединения Патакия с белым шарфом"
+    }
+  },
+  {
+    "id": "uruguay-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_Uruguay.svg",
+    "title": {
+      "en": "Flag of Uruguay",
+      "ru": "Флаг Уругвая"
+    },
+    "alt": {
+      "en": "Flag of Uruguay",
+      "ru": "Флаг Уругвая"
+    }
+  },
+  {
+    "id": "venezuela-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_Venezuela.svg",
+    "title": {
+      "en": "Flag of Venezuela",
+      "ru": "Флаг Венесуэлы"
+    },
+    "alt": {
+      "en": "Flag of Venezuela",
+      "ru": "Флаг Венесуэлы"
+    }
+  },
+  {
     "id": "iran-flag",
     "category": "flags",
-    "src": "images/media/flags/Hex_Iran_flag.svg",
+    "src": "media/flags/Hex_Iran_flag.svg",
     "title": {
       "en": "Flag of Iran",
       "ru": "Флаг Ирана"
@@ -355,7 +1096,7 @@
   {
     "id": "latakian-syria-flag",
     "category": "flags",
-    "src": "images/media/flags/Latakian_Syria_flag.svg",
+    "src": "media/flags/Latakian_Syria_flag.svg",
     "title": {
       "en": "Flag of Latakian Syria",
       "ru": "Флаг Латакийской Сирии"
@@ -366,9 +1107,48 @@
     }
   },
   {
+    "id": "iranian-persian-emblem",
+    "category": "flags",
+    "src": "media/flags/Lion_and_Sun_Emblem_of_Persia.svg",
+    "title": {
+      "en": "Lion and Sun emblem of Persia",
+      "ru": "Эмблема Персии «Лев и Солнце»"
+    },
+    "alt": {
+      "en": "Lion and Sun emblem of Persia",
+      "ru": "Эмблема Персии «Лев и Солнце»"
+    }
+  },
+  {
+    "id": "old-afghanistan-flag",
+    "category": "flags",
+    "src": "media/flags/OldPatakia Afghanistan-flag.png",
+    "title": {
+      "en": "Historical Afghanistan flag",
+      "ru": "Исторический флаг Афганистана"
+    },
+    "alt": {
+      "en": "Historical Afghanistan flag",
+      "ru": "Исторический флаг Афганистана"
+    }
+  },
+  {
+    "id": "flags-old-patakyno-flag",
+    "category": "flags",
+    "src": "media/flags/OldPatakynoFlag.png",
+    "title": {
+      "en": "Old Patakyno Flag",
+      "ru": "Old Patakyno Flag"
+    },
+    "alt": {
+      "en": "Old Patakyno Flag",
+      "ru": "Old Patakyno Flag"
+    }
+  },
+  {
     "id": "patakyno-flag",
     "category": "flags",
-    "src": "images/media/flags/Patakyno_flag.svg",
+    "src": "media/flags/Patakyno_flag.svg",
     "title": {
       "en": "Flag of the Republic of Patakyno",
       "ru": "Флаг Республики Патакино"
@@ -381,7 +1161,7 @@
   {
     "id": "mexico-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Pedros_Mexican_Presidential_Standard.svg",
+    "src": "media/flags/Pedros_Mexican_Presidential_Standard.svg",
     "title": {
       "en": "Pedro's Mexican presidential standard",
       "ru": "Президентский штандарт Педро в Мексике"
@@ -392,9 +1172,48 @@
     }
   },
   {
+    "id": "israel-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Presidential_standard_of_Israel.svg",
+    "title": {
+      "en": "Presidential standard of Israel",
+      "ru": "Президентский штандарт Израиля"
+    },
+    "alt": {
+      "en": "Presidential standard of Israel",
+      "ru": "Президентский штандарт Израиля"
+    }
+  },
+  {
+    "id": "uruguay-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Presidential_Standard_of_Uruguay.svg",
+    "title": {
+      "en": "Presidential standard of Uruguay",
+      "ru": "Президентский штандарт Уругвая"
+    },
+    "alt": {
+      "en": "Presidential standard of Uruguay",
+      "ru": "Президентский штандарт Уругвая"
+    }
+  },
+  {
+    "id": "venezuela-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Presidential_Standard_of_Venezuela.svg",
+    "title": {
+      "en": "Presidential standard of Venezuela",
+      "ru": "Президентский штандарт Венесуэлы"
+    },
+    "alt": {
+      "en": "Presidential standard of Venezuela",
+      "ru": "Президентский штандарт Венесуэлы"
+    }
+  },
+  {
     "id": "patakyno-symbol",
     "category": "flags",
-    "src": "images/media/flags/Simbolo_de-Patakyno_sol_Patak.svg",
+    "src": "media/flags/Simbolo_de-Patakyno_sol_Patak.svg",
     "title": {
       "en": "Patakyno sun symbol",
       "ru": "Солнечный символ Патакино"
@@ -405,9 +1224,22 @@
     }
   },
   {
+    "id": "iran-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/Standard_of_President_of_Iran.svg",
+    "title": {
+      "en": "Presidential standard of Iran",
+      "ru": "Президентский штандарт Ирана"
+    },
+    "alt": {
+      "en": "Presidential standard of Iran",
+      "ru": "Президентский штандарт Ирана"
+    }
+  },
+  {
     "id": "latakian-syria-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Standard_of_the_President_of_Latakian_Syria.svg",
+    "src": "media/flags/Standard_of_the_President_of_Latakian_Syria.svg",
     "title": {
       "en": "Presidential standard of Latakian Syria",
       "ru": "Президентский штандарт Латакийской Сирии"
@@ -420,7 +1252,7 @@
   {
     "id": "patakyno-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Standard_of_the_President_of_Patakyno.svg",
+    "src": "media/flags/Standard_of_the_President_of_Patakyno.svg",
     "title": {
       "en": "Presidential standard of Patakyno",
       "ru": "Президентский штандарт Патакино"
@@ -433,7 +1265,7 @@
   {
     "id": "afghanistan-presidential-standard",
     "category": "flags",
-    "src": "images/media/flags/Standard_of_the_President_of_Tony_Louie_Afghanistan.svg",
+    "src": "media/flags/Standard_of_the_President_of_Tony_Louie_Afghanistan.svg",
     "title": {
       "en": "Presidential standard of Afghanistan",
       "ru": "Президентский штандарт Афганистана"
@@ -446,7 +1278,7 @@
   {
     "id": "afghanistan-flag",
     "category": "flags",
-    "src": "images/media/flags/Tony_Louies_afghanistan_flag.svg",
+    "src": "media/flags/Tony_Louies_afghanistan_flag.svg",
     "title": {
       "en": "Flag of Afghanistan",
       "ru": "Флаг Афганистана"
@@ -457,9 +1289,139 @@
     }
   },
   {
+    "id": "united-patakia-emblem",
+    "category": "flags",
+    "src": "media/flags/UP_emblem.svg",
+    "title": {
+      "en": "Emblem of United Patakia",
+      "ru": "Эмблема Объединения Патакия"
+    },
+    "alt": {
+      "en": "Emblem of United Patakia",
+      "ru": "Эмблема Объединения Патакия"
+    }
+  },
+  {
+    "id": "memes-2024-irl-pedro-ai",
+    "category": "memes",
+    "src": "media/memes/2024IrlPedroAi.png",
+    "title": {
+      "en": "2024 Irl Pedro Ai",
+      "ru": "2024 Irl Pedro Ai"
+    },
+    "alt": {
+      "en": "2024 Irl Pedro Ai",
+      "ru": "2024 Irl Pedro Ai"
+    }
+  },
+  {
+    "id": "memes-f101a73d",
+    "category": "memes",
+    "src": "media/memes/___.png",
+    "title": {
+      "en": "___",
+      "ru": "___"
+    },
+    "alt": {
+      "en": "___",
+      "ru": "___"
+    }
+  },
+  {
+    "id": "memes-alotofpatakas",
+    "category": "memes",
+    "src": "media/memes/ALOTOFPATAKAS.png",
+    "title": {
+      "en": "ALOTOFPATAKAS",
+      "ru": "ALOTOFPATAKAS"
+    },
+    "alt": {
+      "en": "ALOTOFPATAKAS",
+      "ru": "ALOTOFPATAKAS"
+    }
+  },
+  {
+    "id": "memes-big-old-pataka",
+    "category": "memes",
+    "src": "media/memes/BigOldPataka.png",
+    "title": {
+      "en": "Big Old Pataka",
+      "ru": "Big Old Pataka"
+    },
+    "alt": {
+      "en": "Big Old Pataka",
+      "ru": "Big Old Pataka"
+    }
+  },
+  {
+    "id": "memes-cellophaneisacalling",
+    "category": "memes",
+    "src": "media/memes/cellophaneisacalling.png",
+    "title": {
+      "en": "cellophaneisacalling",
+      "ru": "cellophaneisacalling"
+    },
+    "alt": {
+      "en": "cellophaneisacalling",
+      "ru": "cellophaneisacalling"
+    }
+  },
+  {
+    "id": "memes-cigarette-pedro-drawing2025",
+    "category": "memes",
+    "src": "media/memes/CigarettePedroDrawing2025.png",
+    "title": {
+      "en": "Cigarette Pedro Drawing2025",
+      "ru": "Cigarette Pedro Drawing2025"
+    },
+    "alt": {
+      "en": "Cigarette Pedro Drawing2025",
+      "ru": "Cigarette Pedro Drawing2025"
+    }
+  },
+  {
+    "id": "memes-cigarette-pedro-drawing2026",
+    "category": "memes",
+    "src": "media/memes/CigarettePedroDrawing2026.png",
+    "title": {
+      "en": "Cigarette Pedro Drawing2026",
+      "ru": "Cigarette Pedro Drawing2026"
+    },
+    "alt": {
+      "en": "Cigarette Pedro Drawing2026",
+      "ru": "Cigarette Pedro Drawing2026"
+    }
+  },
+  {
+    "id": "memes-do-you-feel-patachnossty",
+    "category": "memes",
+    "src": "media/memes/DO YOU FEEL PATACHNOSSTY.png",
+    "title": {
+      "en": "DO YOU FEEL PATACHNOSSTY",
+      "ru": "DO YOU FEEL PATACHNOSSTY"
+    },
+    "alt": {
+      "en": "DO YOU FEEL PATACHNOSSTY",
+      "ru": "DO YOU FEEL PATACHNOSSTY"
+    }
+  },
+  {
+    "id": "memes-fat-pedro",
+    "category": "memes",
+    "src": "media/memes/FatPedro.webp",
+    "title": {
+      "en": "Fat Pedro",
+      "ru": "Fat Pedro"
+    },
+    "alt": {
+      "en": "Fat Pedro",
+      "ru": "Fat Pedro"
+    }
+  },
+  {
     "id": "patakyno-independence",
     "category": "memes",
-    "src": "images/media/memes/Independence.png",
+    "src": "media/memes/Independence.png",
     "eventDate": "2025-07-04",
     "title": {
       "en": "Patakyno independence",
@@ -471,9 +1433,490 @@
     }
   },
   {
+    "id": "memes-jepeggeminimeme",
+    "category": "memes",
+    "src": "media/memes/jepeggeminimeme.jpeg",
+    "title": {
+      "en": "jepeggeminimeme",
+      "ru": "jepeggeminimeme"
+    },
+    "alt": {
+      "en": "jepeggeminimeme",
+      "ru": "jepeggeminimeme"
+    }
+  },
+  {
+    "id": "memes-le-gros-patapouf-de-rat-dans-roblox-cheese-escape-sauf-que-l-il-mange-des-tic-tac",
+    "category": "memes",
+    "src": "media/memes/LE GROS PATAPOUF DE RAT DANS ROBLOX, (CHEESE ESCAPE) sauf que là il mange des tic-tac 🥰✨.jpg",
+    "title": {
+      "en": "LE GROS PATAPOUF DE RAT DANS ROBLOX, (CHEESE ESCAPE) sauf que là il mange des tic tac 🥰✨",
+      "ru": "LE GROS PATAPOUF DE RAT DANS ROBLOX, (CHEESE ESCAPE) sauf que là il mange des tic tac 🥰✨"
+    },
+    "alt": {
+      "en": "LE GROS PATAPOUF DE RAT DANS ROBLOX, (CHEESE ESCAPE) sauf que là il mange des tic tac 🥰✨",
+      "ru": "LE GROS PATAPOUF DE RAT DANS ROBLOX, (CHEESE ESCAPE) sauf que là il mange des tic tac 🥰✨"
+    }
+  },
+  {
+    "id": "memes-mi-stake29052026",
+    "category": "memes",
+    "src": "media/memes/miSTAKE29052026.png",
+    "title": {
+      "en": "mi STAKE29052026",
+      "ru": "mi STAKE29052026"
+    },
+    "alt": {
+      "en": "mi STAKE29052026",
+      "ru": "mi STAKE29052026"
+    }
+  },
+  {
+    "id": "memes-p-atack-a",
+    "category": "memes",
+    "src": "media/memes/P.ATACK.A..png",
+    "title": {
+      "en": "P.ATACK.A.",
+      "ru": "P.ATACK.A."
+    },
+    "alt": {
+      "en": "P.ATACK.A.",
+      "ru": "P.ATACK.A."
+    }
+  },
+  {
+    "id": "memes-patahurka",
+    "category": "memes",
+    "src": "media/memes/Patahurka.png",
+    "title": {
+      "en": "Patahurka",
+      "ru": "Patahurka"
+    },
+    "alt": {
+      "en": "Patahurka",
+      "ru": "Patahurka"
+    }
+  },
+  {
+    "id": "memes-pataka-meme",
+    "category": "memes",
+    "src": "media/memes/PatakaMeme.PNG",
+    "title": {
+      "en": "Pataka Meme",
+      "ru": "Pataka Meme"
+    },
+    "alt": {
+      "en": "Pataka Meme",
+      "ru": "Pataka Meme"
+    }
+  },
+  {
+    "id": "memes-pataka-table",
+    "category": "memes",
+    "src": "media/memes/PatakaTable.png",
+    "title": {
+      "en": "Pataka Table",
+      "ru": "Pataka Table"
+    },
+    "alt": {
+      "en": "Pataka Table",
+      "ru": "Pataka Table"
+    }
+  },
+  {
+    "id": "memes-pataka-with-clocks",
+    "category": "memes",
+    "src": "media/memes/PatakaWithClocks.png",
+    "title": {
+      "en": "Pataka With Clocks",
+      "ru": "Pataka With Clocks"
+    },
+    "alt": {
+      "en": "Pataka With Clocks",
+      "ru": "Pataka With Clocks"
+    }
+  },
+  {
+    "id": "memes-pataka-zelenskyy",
+    "category": "memes",
+    "src": "media/memes/PatakaZelenskyy.png",
+    "title": {
+      "en": "Pataka Zelenskyy",
+      "ru": "Pataka Zelenskyy"
+    },
+    "alt": {
+      "en": "Pataka Zelenskyy",
+      "ru": "Pataka Zelenskyy"
+    }
+  },
+  {
+    "id": "memes-pataka-zelenskyy2",
+    "category": "memes",
+    "src": "media/memes/PatakaZelenskyy2.png",
+    "title": {
+      "en": "Pataka Zelenskyy2",
+      "ru": "Pataka Zelenskyy2"
+    },
+    "alt": {
+      "en": "Pataka Zelenskyy2",
+      "ru": "Pataka Zelenskyy2"
+    }
+  },
+  {
+    "id": "memes-pataka-zelenskyy3",
+    "category": "memes",
+    "src": "media/memes/PatakaZelenskyy3.png",
+    "title": {
+      "en": "Pataka Zelenskyy3",
+      "ru": "Pataka Zelenskyy3"
+    },
+    "alt": {
+      "en": "Pataka Zelenskyy3",
+      "ru": "Pataka Zelenskyy3"
+    }
+  },
+  {
+    "id": "memes-patakusin-halloween-meme",
+    "category": "memes",
+    "src": "media/memes/PatakusinHalloweenMeme.jpg",
+    "title": {
+      "en": "Patakusin Halloween Meme",
+      "ru": "Patakusin Halloween Meme"
+    },
+    "alt": {
+      "en": "Patakusin Halloween Meme",
+      "ru": "Patakusin Halloween Meme"
+    }
+  },
+  {
+    "id": "memes-patakusin-salad",
+    "category": "memes",
+    "src": "media/memes/PatakusinSalad.jpg",
+    "title": {
+      "en": "Patakusin Salad",
+      "ru": "Patakusin Salad"
+    },
+    "alt": {
+      "en": "Patakusin Salad",
+      "ru": "Patakusin Salad"
+    }
+  },
+  {
+    "id": "memes-patakusin-shuba-cigarette",
+    "category": "memes",
+    "src": "media/memes/PatakusinShubaCigarette.JPG",
+    "title": {
+      "en": "Patakusin Shuba Cigarette",
+      "ru": "Patakusin Shuba Cigarette"
+    },
+    "alt": {
+      "en": "Patakusin Shuba Cigarette",
+      "ru": "Patakusin Shuba Cigarette"
+    }
+  },
+  {
+    "id": "memes-patakusin-shuba-tequila",
+    "category": "memes",
+    "src": "media/memes/PatakusinShubaTequila.JPG",
+    "title": {
+      "en": "Patakusin Shuba Tequila",
+      "ru": "Patakusin Shuba Tequila"
+    },
+    "alt": {
+      "en": "Patakusin Shuba Tequila",
+      "ru": "Patakusin Shuba Tequila"
+    }
+  },
+  {
+    "id": "memes-pedro-attacked-carter",
+    "category": "memes",
+    "src": "media/memes/PedroAttackedCarter.png",
+    "title": {
+      "en": "Pedro Attacked Carter",
+      "ru": "Pedro Attacked Carter"
+    },
+    "alt": {
+      "en": "Pedro Attacked Carter",
+      "ru": "Pedro Attacked Carter"
+    }
+  },
+  {
+    "id": "memes-pedro-drawing",
+    "category": "memes",
+    "src": "media/memes/PedroDrawing.webp",
+    "title": {
+      "en": "Pedro Drawing",
+      "ru": "Pedro Drawing"
+    },
+    "alt": {
+      "en": "Pedro Drawing",
+      "ru": "Pedro Drawing"
+    }
+  },
+  {
+    "id": "memes-pedro-irl",
+    "category": "memes",
+    "src": "media/memes/PedroIRL.jpg",
+    "title": {
+      "en": "Pedro IRL",
+      "ru": "Pedro IRL"
+    },
+    "alt": {
+      "en": "Pedro IRL",
+      "ru": "Pedro IRL"
+    }
+  },
+  {
+    "id": "memes-pedro-says-shut-up",
+    "category": "memes",
+    "src": "media/memes/PedroSaysShutUp.PNG",
+    "title": {
+      "en": "Pedro Says Shut Up",
+      "ru": "Pedro Says Shut Up"
+    },
+    "alt": {
+      "en": "Pedro Says Shut Up",
+      "ru": "Pedro Says Shut Up"
+    }
+  },
+  {
+    "id": "memes-pedro-with-phone",
+    "category": "memes",
+    "src": "media/memes/PedroWithPhone.png",
+    "title": {
+      "en": "Pedro With Phone",
+      "ru": "Pedro With Phone"
+    },
+    "alt": {
+      "en": "Pedro With Phone",
+      "ru": "Pedro With Phone"
+    }
+  },
+  {
+    "id": "memes-pedro-with-wine-meme",
+    "category": "memes",
+    "src": "media/memes/PedroWithWineMeme.png",
+    "title": {
+      "en": "Pedro With Wine Meme",
+      "ru": "Pedro With Wine Meme"
+    },
+    "alt": {
+      "en": "Pedro With Wine Meme",
+      "ru": "Pedro With Wine Meme"
+    }
+  },
+  {
+    "id": "memes-photo-2026-06-03-11-07-51",
+    "category": "memes",
+    "src": "media/memes/photo_2026-06-03_11-07-51.jpg",
+    "title": {
+      "en": "photo 2026 06 03 11 07 51",
+      "ru": "photo 2026 06 03 11 07 51"
+    },
+    "alt": {
+      "en": "photo 2026 06 03 11 07 51",
+      "ru": "photo 2026 06 03 11 07 51"
+    }
+  },
+  {
+    "id": "memes-screenshot-1008",
+    "category": "memes",
+    "src": "media/memes/Screenshot_1008.png",
+    "title": {
+      "en": "Screenshot 1008",
+      "ru": "Screenshot 1008"
+    },
+    "alt": {
+      "en": "Screenshot 1008",
+      "ru": "Screenshot 1008"
+    }
+  },
+  {
+    "id": "memes-screenshot-1086",
+    "category": "memes",
+    "src": "media/memes/Screenshot_1086.png",
+    "title": {
+      "en": "Screenshot 1086",
+      "ru": "Screenshot 1086"
+    },
+    "alt": {
+      "en": "Screenshot 1086",
+      "ru": "Screenshot 1086"
+    }
+  },
+  {
+    "id": "memes-screenshot-851",
+    "category": "memes",
+    "src": "media/memes/Screenshot_851.png",
+    "title": {
+      "en": "Screenshot 851",
+      "ru": "Screenshot 851"
+    },
+    "alt": {
+      "en": "Screenshot 851",
+      "ru": "Screenshot 851"
+    }
+  },
+  {
+    "id": "memes-sosiski",
+    "category": "memes",
+    "src": "media/memes/Sosiski.png",
+    "title": {
+      "en": "Sosiski",
+      "ru": "Sosiski"
+    },
+    "alt": {
+      "en": "Sosiski",
+      "ru": "Sosiski"
+    }
+  },
+  {
+    "id": "memes-sosiski2",
+    "category": "memes",
+    "src": "media/memes/Sosiski2.png",
+    "title": {
+      "en": "Sosiski2",
+      "ru": "Sosiski2"
+    },
+    "alt": {
+      "en": "Sosiski2",
+      "ru": "Sosiski2"
+    }
+  },
+  {
+    "id": "memes-sosiski3",
+    "category": "memes",
+    "src": "media/memes/Sosiski3.png",
+    "title": {
+      "en": "Sosiski3",
+      "ru": "Sosiski3"
+    },
+    "alt": {
+      "en": "Sosiski3",
+      "ru": "Sosiski3"
+    }
+  },
+  {
+    "id": "memes-trump-holding-pataka",
+    "category": "memes",
+    "src": "media/memes/TrumpHoldingPataka.png",
+    "title": {
+      "en": "Trump Holding Pataka",
+      "ru": "Trump Holding Pataka"
+    },
+    "alt": {
+      "en": "Trump Holding Pataka",
+      "ru": "Trump Holding Pataka"
+    }
+  },
+  {
+    "id": "memes-fd9c1674",
+    "category": "memes",
+    "src": "media/memes/патокахлеб.png",
+    "title": {
+      "en": "патокахлеб",
+      "ru": "патокахлеб"
+    },
+    "alt": {
+      "en": "патокахлеб",
+      "ru": "патокахлеб"
+    }
+  },
+  {
+    "id": "memes-67759716",
+    "category": "memes",
+    "src": "media/memes/смерть в берёзовой роще.png",
+    "title": {
+      "en": "смерть в берёзовой роще",
+      "ru": "смерть в берёзовой роще"
+    },
+    "alt": {
+      "en": "смерть в берёзовой роще",
+      "ru": "смерть в берёзовой роще"
+    }
+  },
+  {
+    "id": "memes-3b3d672e",
+    "category": "memes",
+    "src": "media/memes/схема управления миром.png",
+    "title": {
+      "en": "схема управления миром",
+      "ru": "схема управления миром"
+    },
+    "alt": {
+      "en": "схема управления миром",
+      "ru": "схема управления миром"
+    }
+  },
+  {
+    "id": "other-edward-drawing",
+    "category": "other",
+    "src": "media/other/EdwardDrawing.png",
+    "title": {
+      "en": "Edward Drawing",
+      "ru": "Edward Drawing"
+    },
+    "alt": {
+      "en": "Edward Drawing",
+      "ru": "Edward Drawing"
+    }
+  },
+  {
+    "id": "other-gemini-pedro-mexican-bar",
+    "category": "other",
+    "src": "media/other/Gemini_PEDRO_Mexican_Bar.svg",
+    "title": {
+      "en": "Gemini PEDRO Mexican Bar",
+      "ru": "Gemini PEDRO Mexican Bar"
+    },
+    "alt": {
+      "en": "Gemini PEDRO Mexican Bar",
+      "ru": "Gemini PEDRO Mexican Bar"
+    }
+  },
+  {
+    "id": "other-gemini-pedro-wow-emblem",
+    "category": "other",
+    "src": "media/other/GeminiPedroWowEmblem.svg",
+    "title": {
+      "en": "Gemini Pedro Wow Emblem",
+      "ru": "Gemini Pedro Wow Emblem"
+    },
+    "alt": {
+      "en": "Gemini Pedro Wow Emblem",
+      "ru": "Gemini Pedro Wow Emblem"
+    }
+  },
+  {
+    "id": "other-halloween-patakusin",
+    "category": "other",
+    "src": "media/other/HalloweenPatakusin.jpg",
+    "title": {
+      "en": "Halloween Patakusin",
+      "ru": "Halloween Patakusin"
+    },
+    "alt": {
+      "en": "Halloween Patakusin",
+      "ru": "Halloween Patakusin"
+    }
+  },
+  {
+    "id": "other-hex-drawing",
+    "category": "other",
+    "src": "media/other/HexDrawing.png",
+    "title": {
+      "en": "Hex Drawing",
+      "ru": "Hex Drawing"
+    },
+    "alt": {
+      "en": "Hex Drawing",
+      "ru": "Hex Drawing"
+    }
+  },
+  {
     "id": "jerald-2019",
     "category": "other",
-    "src": "images/media/other/Jerald2019.jpg",
+    "src": "media/other/Jerald2019.jpg",
     "title": {
       "en": "Jerald · 2019",
       "ru": "Джеральд · 2019"
@@ -486,7 +1929,7 @@
   {
     "id": "jerald-2020",
     "category": "other",
-    "src": "images/media/other/Jerald2020.jpg",
+    "src": "media/other/Jerald2020.jpg",
     "title": {
       "en": "Jerald · 2020",
       "ru": "Джеральд · 2020"
@@ -499,7 +1942,7 @@
   {
     "id": "jerald-2021",
     "category": "other",
-    "src": "images/media/other/Jerald2021.jpg",
+    "src": "media/other/Jerald2021.jpg",
     "title": {
       "en": "Jerald · 2021",
       "ru": "Джеральд · 2021"
@@ -510,22 +1953,35 @@
     }
   },
   {
-    "id": "jerald-2022",
+    "id": "jerald-mid-2021",
     "category": "other",
-    "src": "images/media/other/Jerald2022.jpg",
+    "src": "media/other/Jerald2021_2.jpg",
     "title": {
-      "en": "Jerald · 2022",
-      "ru": "Джеральд · 2022"
+      "en": "Jerald · mid-2021",
+      "ru": "Джеральд · середина 2021 года"
     },
     "alt": {
-      "en": "Early Jerald from 2022",
-      "ru": "Ранний Джеральд, 2022 год"
+      "en": "Jerald prototype from mid-2021",
+      "ru": "Прототип Джеральда середины 2021 года"
+    }
+  },
+  {
+    "id": "other-jerald-drawing",
+    "category": "other",
+    "src": "media/other/JeraldDrawing.png",
+    "title": {
+      "en": "Jerald Drawing",
+      "ru": "Jerald Drawing"
+    },
+    "alt": {
+      "en": "Jerald Drawing",
+      "ru": "Jerald Drawing"
     }
   },
   {
     "id": "jerald-june-2022",
     "category": "other",
-    "src": "images/media/other/JeraldJune2022.jpg",
+    "src": "media/other/JeraldJune2022.jpg",
     "eventDate": "2022-06-05",
     "title": {
       "en": "Jerald · June 5, 2022",
@@ -539,7 +1995,7 @@
   {
     "id": "jerald-pedro-petus",
     "category": "other",
-    "src": "images/media/other/JeraldPedroPetus.png",
+    "src": "media/other/JeraldPedroPetus.png",
     "eventDate": "2024-10-20",
     "title": {
       "en": "Jerald, Pedro, and Petus",
@@ -553,7 +2009,7 @@
   {
     "id": "jerald-spring-2022",
     "category": "other",
-    "src": "images/media/other/JeraldSpring2022.jpg",
+    "src": "media/other/JeraldSpring2022.jpg",
     "title": {
       "en": "Jerald · spring 2022",
       "ru": "Джеральд · весна 2022"
@@ -564,9 +2020,35 @@
     }
   },
   {
+    "id": "other-kesha-drawing",
+    "category": "other",
+    "src": "media/other/KeshaDrawing.png",
+    "title": {
+      "en": "Kesha Drawing",
+      "ru": "Kesha Drawing"
+    },
+    "alt": {
+      "en": "Kesha Drawing",
+      "ru": "Kesha Drawing"
+    }
+  },
+  {
+    "id": "other-lataka-drawing",
+    "category": "other",
+    "src": "media/other/LatakaDrawing.png",
+    "title": {
+      "en": "Lataka Drawing",
+      "ru": "Lataka Drawing"
+    },
+    "alt": {
+      "en": "Lataka Drawing",
+      "ru": "Lataka Drawing"
+    }
+  },
+  {
     "id": "old-kesha",
     "category": "other",
-    "src": "images/media/other/OldKesha.jpg",
+    "src": "media/other/OldKesha.jpg",
     "title": {
       "en": "Old Kesha · formation stage",
       "ru": "Старый Кеша · стадия формирования"
@@ -579,7 +2061,7 @@
   {
     "id": "other-pataka-drawing",
     "category": "other",
-    "src": "images/media/other/PatakaDrawing.png",
+    "src": "media/other/PatakaDrawing.png",
     "title": {
       "en": "Pataka Drawing",
       "ru": "Рисунок Патаки"
@@ -590,9 +2072,126 @@
     }
   },
   {
+    "id": "other-pataka-drawing-with-line",
+    "category": "other",
+    "src": "media/other/PatakaDrawingWithLine.png",
+    "title": {
+      "en": "Pataka Drawing With Line",
+      "ru": "Pataka Drawing With Line"
+    },
+    "alt": {
+      "en": "Pataka Drawing With Line",
+      "ru": "Pataka Drawing With Line"
+    }
+  },
+  {
+    "id": "other-pataka-in-birch-roscha",
+    "category": "other",
+    "src": "media/other/PatakaInBirchRoscha.png",
+    "title": {
+      "en": "Pataka In Birch Roscha",
+      "ru": "Pataka In Birch Roscha"
+    },
+    "alt": {
+      "en": "Pataka In Birch Roscha",
+      "ru": "Pataka In Birch Roscha"
+    }
+  },
+  {
+    "id": "other-pataka-v1-vector",
+    "category": "other",
+    "src": "media/other/PatakaV1Vector.svg",
+    "title": {
+      "en": "Pataka V1 Vector",
+      "ru": "Pataka V1 Vector"
+    },
+    "alt": {
+      "en": "Pataka V1 Vector",
+      "ru": "Pataka V1 Vector"
+    }
+  },
+  {
+    "id": "other-pataka-v2-vector",
+    "category": "other",
+    "src": "media/other/PatakaV2Vector.svg",
+    "title": {
+      "en": "Pataka V2 Vector",
+      "ru": "Pataka V2 Vector"
+    },
+    "alt": {
+      "en": "Pataka V2 Vector",
+      "ru": "Pataka V2 Vector"
+    }
+  },
+  {
+    "id": "other-patakyno-tg2",
+    "category": "other",
+    "src": "media/other/PatakynoTG2.png",
+    "title": {
+      "en": "Patakyno TG2",
+      "ru": "Patakyno TG2"
+    },
+    "alt": {
+      "en": "Patakyno TG2",
+      "ru": "Patakyno TG2"
+    }
+  },
+  {
+    "id": "other-patakyno-tg3",
+    "category": "other",
+    "src": "media/other/PatakynoTG3.png",
+    "title": {
+      "en": "Patakyno TG3",
+      "ru": "Patakyno TG3"
+    },
+    "alt": {
+      "en": "Patakyno TG3",
+      "ru": "Patakyno TG3"
+    }
+  },
+  {
+    "id": "other-pedro-avatar",
+    "category": "other",
+    "src": "media/other/PedroAvatar.png",
+    "title": {
+      "en": "Pedro Avatar",
+      "ru": "Pedro Avatar"
+    },
+    "alt": {
+      "en": "Pedro Avatar",
+      "ru": "Pedro Avatar"
+    }
+  },
+  {
+    "id": "other-pedro-avatar-cuboid",
+    "category": "other",
+    "src": "media/other/PedroAvatarCuboid.png",
+    "title": {
+      "en": "Pedro Avatar Cuboid",
+      "ru": "Pedro Avatar Cuboid"
+    },
+    "alt": {
+      "en": "Pedro Avatar Cuboid",
+      "ru": "Pedro Avatar Cuboid"
+    }
+  },
+  {
+    "id": "other-pedro-drawing",
+    "category": "other",
+    "src": "media/other/PedroDrawing.png",
+    "title": {
+      "en": "Pedro Drawing",
+      "ru": "Pedro Drawing"
+    },
+    "alt": {
+      "en": "Pedro Drawing",
+      "ru": "Pedro Drawing"
+    }
+  },
+  {
     "id": "pedro-in-alr-2024",
     "category": "other",
-    "src": "images/media/other/PedroinALR2024.png",
+    "src": "media/other/PedroinALR2024.png",
     "title": {
       "en": "Pedro in A Long Road",
       "ru": "Педро в A Long Road"
@@ -603,9 +2202,113 @@
     }
   },
   {
+    "id": "other-petus-drawing",
+    "category": "other",
+    "src": "media/other/PetusDrawing.png",
+    "title": {
+      "en": "Petus Drawing",
+      "ru": "Petus Drawing"
+    },
+    "alt": {
+      "en": "Petus Drawing",
+      "ru": "Petus Drawing"
+    }
+  },
+  {
+    "id": "other-petus-drawing-white-scarf",
+    "category": "other",
+    "src": "media/other/PetusDrawingWhiteScarf.png",
+    "title": {
+      "en": "Petus Drawing White Scarf",
+      "ru": "Petus Drawing White Scarf"
+    },
+    "alt": {
+      "en": "Petus Drawing White Scarf",
+      "ru": "Petus Drawing White Scarf"
+    }
+  },
+  {
+    "id": "other-petus-drawing-white-scarf-with-line",
+    "category": "other",
+    "src": "media/other/PetusDrawingWhiteScarfWithLine.png",
+    "title": {
+      "en": "Petus Drawing White Scarf With Line",
+      "ru": "Petus Drawing White Scarf With Line"
+    },
+    "alt": {
+      "en": "Petus Drawing White Scarf With Line",
+      "ru": "Petus Drawing White Scarf With Line"
+    }
+  },
+  {
+    "id": "other-petus-drawing-with-line",
+    "category": "other",
+    "src": "media/other/PetusDrawingWithLine.png",
+    "title": {
+      "en": "Petus Drawing With Line",
+      "ru": "Petus Drawing With Line"
+    },
+    "alt": {
+      "en": "Petus Drawing With Line",
+      "ru": "Petus Drawing With Line"
+    }
+  },
+  {
+    "id": "other-the-patakyno-times-bot",
+    "category": "other",
+    "src": "media/other/ThePatakynoTimesBot.jpg",
+    "title": {
+      "en": "The Patakyno Times Bot",
+      "ru": "The Patakyno Times Bot"
+    },
+    "alt": {
+      "en": "The Patakyno Times Bot",
+      "ru": "The Patakyno Times Bot"
+    }
+  },
+  {
+    "id": "other-the-patakyno-times-logo",
+    "category": "other",
+    "src": "media/other/ThePatakynoTimesLogo.png",
+    "title": {
+      "en": "The Patakyno Times Logo",
+      "ru": "The Patakyno Times Logo"
+    },
+    "alt": {
+      "en": "The Patakyno Times Logo",
+      "ru": "The Patakyno Times Logo"
+    }
+  },
+  {
+    "id": "other-tptbot-thumbnail",
+    "category": "other",
+    "src": "media/other/TPTBotThumbnail.png",
+    "title": {
+      "en": "TPTBot Thumbnail",
+      "ru": "TPTBot Thumbnail"
+    },
+    "alt": {
+      "en": "TPTBot Thumbnail",
+      "ru": "TPTBot Thumbnail"
+    }
+  },
+  {
+    "id": "other-tptchat",
+    "category": "other",
+    "src": "media/other/TPTChat.png",
+    "title": {
+      "en": "TPTChat",
+      "ru": "TPTChat"
+    },
+    "alt": {
+      "en": "TPTChat",
+      "ru": "TPTChat"
+    }
+  },
+  {
     "id": "pedro-without-nose",
     "category": "other",
-    "src": "images/media/other/Withoutnose.jpg",
+    "src": "media/other/Withoutnose.jpg",
     "eventDate": "2024-10-23",
     "title": {
       "en": "Pedro without his nose",
@@ -615,5 +2318,501 @@
       "en": "Pedro after his nose is removed",
       "ru": "Педро после удаления носа"
     }
+  },
+  {
+    "id": "places-birch-roscha",
+    "category": "places",
+    "src": "media/places/BirchRoscha.jpg",
+    "title": {
+      "en": "Birch Roscha",
+      "ru": "Birch Roscha"
+    },
+    "alt": {
+      "en": "Birch Roscha",
+      "ru": "Birch Roscha"
+    }
+  },
+  {
+    "id": "places-mexico",
+    "category": "places",
+    "src": "media/places/Mexico.jpg",
+    "title": {
+      "en": "Mexico",
+      "ru": "Mexico"
+    },
+    "alt": {
+      "en": "Mexico",
+      "ru": "Mexico"
+    }
+  },
+  {
+    "id": "places-mexico-at-night",
+    "category": "places",
+    "src": "media/places/MexicoAtNight.jpg",
+    "title": {
+      "en": "Mexico At Night",
+      "ru": "Mexico At Night"
+    },
+    "alt": {
+      "en": "Mexico At Night",
+      "ru": "Mexico At Night"
+    }
+  },
+  {
+    "id": "screenshots-arab-jerald",
+    "category": "screenshots",
+    "src": "media/screenshots/ArabJerald.jpg",
+    "title": {
+      "en": "Arab Jerald",
+      "ru": "Arab Jerald"
+    },
+    "alt": {
+      "en": "Arab Jerald",
+      "ru": "Arab Jerald"
+    }
+  },
+  {
+    "id": "screenshots-arab-jerald2",
+    "category": "screenshots",
+    "src": "media/screenshots/ArabJerald2.jpg",
+    "title": {
+      "en": "Arab Jerald2",
+      "ru": "Arab Jerald2"
+    },
+    "alt": {
+      "en": "Arab Jerald2",
+      "ru": "Arab Jerald2"
+    }
+  },
+  {
+    "id": "screenshots-chilling",
+    "category": "screenshots",
+    "src": "media/screenshots/Chilling.png",
+    "title": {
+      "en": "Chilling",
+      "ru": "Chilling"
+    },
+    "alt": {
+      "en": "Chilling",
+      "ru": "Chilling"
+    }
+  },
+  {
+    "id": "screenshots-fat-pataka",
+    "category": "screenshots",
+    "src": "media/screenshots/FatPataka.png",
+    "title": {
+      "en": "Fat Pataka",
+      "ru": "Fat Pataka"
+    },
+    "alt": {
+      "en": "Fat Pataka",
+      "ru": "Fat Pataka"
+    }
+  },
+  {
+    "id": "screenshots-fat-pataka2",
+    "category": "screenshots",
+    "src": "media/screenshots/FatPataka2.png",
+    "title": {
+      "en": "Fat Pataka2",
+      "ru": "Fat Pataka2"
+    },
+    "alt": {
+      "en": "Fat Pataka2",
+      "ru": "Fat Pataka2"
+    }
+  },
+  {
+    "id": "screenshots-fat-pataka3",
+    "category": "screenshots",
+    "src": "media/screenshots/FatPataka3.png",
+    "title": {
+      "en": "Fat Pataka3",
+      "ru": "Fat Pataka3"
+    },
+    "alt": {
+      "en": "Fat Pataka3",
+      "ru": "Fat Pataka3"
+    }
+  },
+  {
+    "id": "screenshots-pedro-s-mom-and-grandfather",
+    "category": "screenshots",
+    "src": "media/screenshots/Pedro'sMomAndGrandfather.png",
+    "title": {
+      "en": "Pedro's Mom And Grandfather",
+      "ru": "Pedro's Mom And Grandfather"
+    },
+    "alt": {
+      "en": "Pedro's Mom And Grandfather",
+      "ru": "Pedro's Mom And Grandfather"
+    }
+  },
+  {
+    "id": "screenshots-pedro-in-my-hands",
+    "category": "screenshots",
+    "src": "media/screenshots/Pedro_in_my_hands.png",
+    "title": {
+      "en": "Pedro in my hands",
+      "ru": "Pedro in my hands"
+    },
+    "alt": {
+      "en": "Pedro in my hands",
+      "ru": "Pedro in my hands"
+    }
+  },
+  {
+    "id": "screenshots-pedro-in-apeirophobia",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroInApeirophobia.png",
+    "title": {
+      "en": "Pedro In Apeirophobia",
+      "ru": "Pedro In Apeirophobia"
+    },
+    "alt": {
+      "en": "Pedro In Apeirophobia",
+      "ru": "Pedro In Apeirophobia"
+    }
+  },
+  {
+    "id": "screenshots-pedro-in-saktk5115082026",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroInSAKTK5115082026.png",
+    "title": {
+      "en": "Pedro In SAKTK5115082026",
+      "ru": "Pedro In SAKTK5115082026"
+    },
+    "alt": {
+      "en": "Pedro In SAKTK5115082026",
+      "ru": "Pedro In SAKTK5115082026"
+    }
+  },
+  {
+    "id": "screenshots-pedro-in-sushi-tycoon",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroInSushiTycoon.png",
+    "title": {
+      "en": "Pedro In Sushi Tycoon",
+      "ru": "Pedro In Sushi Tycoon"
+    },
+    "alt": {
+      "en": "Pedro In Sushi Tycoon",
+      "ru": "Pedro In Sushi Tycoon"
+    }
+  },
+  {
+    "id": "screenshots-screenshot-329",
+    "category": "screenshots",
+    "src": "media/screenshots/Screenshot_329.png",
+    "title": {
+      "en": "Screenshot 329",
+      "ru": "Screenshot 329"
+    },
+    "alt": {
+      "en": "Screenshot 329",
+      "ru": "Screenshot 329"
+    }
+  },
+  {
+    "id": "screenshots-rose-pedro-in-countrol-europe",
+    "category": "screenshots",
+    "src": "media/screenshots/RosePedroInCountrolEurope.png",
+    "title": {
+      "en": "Rose Pedro in Countrol Europe · 2025",
+      "ru": "Rose Pedro в Countrol Europe · 2025"
+    },
+    "alt": {
+      "en": "Rose Pedro in Countrol Europe screenshot from 2025",
+      "ru": "Скриншот Rose Pedro в Countrol Europe, 2025 год"
+    }
+  },
+  {
+    "id": "screenshots-rose-pedro-in-countrol-europe-2",
+    "category": "screenshots",
+    "src": "media/screenshots/RosePedroInCountrolEurope_2.png",
+    "title": {
+      "en": "Rose Pedro in Countrol Europe · 2025 (2)",
+      "ru": "Rose Pedro в Countrol Europe · 2025 (2)"
+    },
+    "alt": {
+      "en": "Second Rose Pedro in Countrol Europe screenshot from 2025",
+      "ru": "Второй скриншот Rose Pedro в Countrol Europe, 2025 год"
+    }
+  },
+  {
+    "id": "screenshots-starry-pedro-in-survival-game-august2025-1",
+    "category": "screenshots",
+    "src": "media/screenshots/StarryPedroInSurvivalGameAugust2025 (1).jpg",
+    "title": {
+      "en": "Starry Pedro In Survival Game August2025 (1)",
+      "ru": "Starry Pedro In Survival Game August2025 (1)"
+    },
+    "alt": {
+      "en": "Starry Pedro In Survival Game August2025 (1)",
+      "ru": "Starry Pedro In Survival Game August2025 (1)"
+    }
+  },
+  {
+    "id": "screenshots-starry-pedro-in-survival-game-august2025-2",
+    "category": "screenshots",
+    "src": "media/screenshots/StarryPedroInSurvivalGameAugust2025 (2).jpg",
+    "title": {
+      "en": "Starry Pedro In Survival Game August2025 (2)",
+      "ru": "Starry Pedro In Survival Game August2025 (2)"
+    },
+    "alt": {
+      "en": "Starry Pedro In Survival Game August2025 (2)",
+      "ru": "Starry Pedro In Survival Game August2025 (2)"
+    }
+  },
+  {
+    "id": "screenshots-starry-pedro-in-survival-game-august2025-3",
+    "category": "screenshots",
+    "src": "media/screenshots/StarryPedroInSurvivalGameAugust2025 (3).jpg",
+    "title": {
+      "en": "Starry Pedro In Survival Game August2025 (3)",
+      "ru": "Starry Pedro In Survival Game August2025 (3)"
+    },
+    "alt": {
+      "en": "Starry Pedro In Survival Game August2025 (3)",
+      "ru": "Starry Pedro In Survival Game August2025 (3)"
+    }
+  },
+  {
+    "id": "screenshots-starry-pedro-in-survival-game-august2025-4",
+    "category": "screenshots",
+    "src": "media/screenshots/StarryPedroInSurvivalGameAugust2025 (4).jpg",
+    "title": {
+      "en": "Starry Pedro In Survival Game August2025 (4)",
+      "ru": "Starry Pedro In Survival Game August2025 (4)"
+    },
+    "alt": {
+      "en": "Starry Pedro In Survival Game August2025 (4)",
+      "ru": "Starry Pedro In Survival Game August2025 (4)"
+    }
+  },
+  {
+    "id": "screenshots-starry-pedro-in-survival-game-august2025-5",
+    "category": "screenshots",
+    "src": "media/screenshots/StarryPedroInSurvivalGameAugust2025 (5).jpg",
+    "title": {
+      "en": "Starry Pedro In Survival Game August2025 (5)",
+      "ru": "Starry Pedro In Survival Game August2025 (5)"
+    },
+    "alt": {
+      "en": "Starry Pedro In Survival Game August2025 (5)",
+      "ru": "Starry Pedro In Survival Game August2025 (5)"
+    }
+  },
+  {
+    "id": "character-cool-pedro",
+    "category": "characters",
+    "src": "media/characters/CoolPedro.png",
+    "title": { "en": "Cool Pedro", "ru": "Крутой Педро" },
+    "alt": { "en": "Cool Pedro character art", "ru": "Изображение персонажа Крутого Педро" }
+  },
+  {
+    "id": "character-kesha-2023",
+    "category": "characters",
+    "src": "media/characters/KeshaIn2023.png",
+    "title": { "en": "Kesha in 2023", "ru": "Кеша в 2023 году" },
+    "alt": { "en": "Kesha's 2023 character form", "ru": "Образ Кеши в 2023 году" }
+  },
+  {
+    "id": "character-momo-pedro",
+    "category": "characters",
+    "src": "media/characters/MomoPedro.png",
+    "title": { "en": "Momo Pedro", "ru": "Момо Педро" },
+    "alt": { "en": "Momo Pedro character art", "ru": "Изображение персонажа Момо Педро" }
+  },
+  {
+    "id": "flag-venezuela-coat-of-arms",
+    "category": "flags",
+    "src": "media/flags/CoatofarmsofVenezuela.svg",
+    "title": { "en": "Coat of arms of Venezuela", "ru": "Герб Венесуэлы" },
+    "alt": { "en": "Coat of arms of Venezuela", "ru": "Герб Венесуэлы" }
+  },
+  {
+    "id": "flag-uruguay-presidential-standard",
+    "category": "flags",
+    "src": "media/flags/PresidentialStandardofUruguay.svg",
+    "title": { "en": "Presidential standard of Uruguay", "ru": "Штандарт президента Уругвая" },
+    "alt": { "en": "Presidential standard of Uruguay", "ru": "Штандарт президента Уругвая" }
+  },
+  {
+    "id": "memes-early-pedro-fat-mom",
+    "category": "memes",
+    "src": "media/memes/EarlyPedroFatMom.png",
+    "title": { "en": "Early Pedro and Fat Mom", "ru": "Ранний Педро и Фэт Мам" },
+    "alt": { "en": "Early Pedro and Fat Mom", "ru": "Ранний Педро и Фэт Мам" }
+  },
+  {
+    "id": "memes-ghost-pedro",
+    "category": "memes",
+    "src": "media/memes/GhostPedro.jpg",
+    "title": { "en": "Ghost Pedro", "ru": "Педро-призрак" },
+    "alt": { "en": "Ghost Pedro meme", "ru": "Мем с Педро-призраком" }
+  },
+  {
+    "id": "memes-jeraldado",
+    "category": "memes",
+    "src": "media/memes/Jeraldado.jpg",
+    "title": { "en": "Jeraldado", "ru": "Jeraldado" },
+    "alt": { "en": "Jeraldado meme", "ru": "Мем Jeraldado" }
+  },
+  {
+    "id": "memes-french-pedro-tic-tac",
+    "category": "memes",
+    "src": "media/memes/LE GROS PATAPOUF DE RAT DANS ROBLOX, (CHEESE ESCAPE) sauf que là il mange des tic-tac 🥰✨.jpg",
+    "title": { "en": "Pedro eating Tic-Tacs", "ru": "Педро ест Tic-Tac" },
+    "alt": { "en": "Pedro eating Tic-Tacs in Roblox Cheese Escape", "ru": "Педро ест Tic-Tac в Roblox Cheese Escape" }
+  },
+  {
+    "id": "memes-pedro-and-alligator",
+    "category": "memes",
+    "src": "media/memes/PedroAndAlligator.jpg",
+    "title": { "en": "Pedro and an alligator", "ru": "Педро и аллигатор" },
+    "alt": { "en": "Pedro and an alligator", "ru": "Педро и аллигатор" }
+  },
+  {
+    "id": "memes-pedro-in-fence",
+    "category": "memes",
+    "src": "media/memes/PedroInFence.jpg",
+    "title": { "en": "Pedro in a fence", "ru": "Педро в заборе" },
+    "alt": { "en": "Pedro in a fence", "ru": "Педро в заборе" }
+  },
+  {
+    "id": "memes-pedro-lob",
+    "category": "memes",
+    "src": "media/memes/PedroLob.jpg",
+    "title": { "en": "Pedro Lob", "ru": "Педро Лоб" },
+    "alt": { "en": "Pedro Lob meme", "ru": "Мем Pedro Lob" }
+  },
+  {
+    "id": "memes-sad-pedro",
+    "category": "memes",
+    "src": "media/memes/SadPedro.jpg",
+    "title": { "en": "Sad Pedro", "ru": "Грустный Педро" },
+    "alt": { "en": "Sad Pedro meme", "ru": "Мем с грустным Педро" }
+  },
+  {
+    "id": "memes-shock-xmas-pedro",
+    "category": "memes",
+    "src": "media/memes/ShockXmasPedro.jpg",
+    "title": { "en": "Shocked Christmas Pedro", "ru": "Удивлённый рождественский Педро" },
+    "alt": { "en": "Shocked Christmas Pedro", "ru": "Удивлённый рождественский Педро" }
+  },
+  {
+    "id": "memes-patokahleb",
+    "category": "memes",
+    "src": "media/memes/патокахлеб.png",
+    "title": { "en": "Patokahleb", "ru": "Патокахлеб" },
+    "alt": { "en": "Patokahleb meme", "ru": "Мем «Патокахлеб»" }
+  },
+  {
+    "id": "memes-death-in-birch-grove",
+    "category": "memes",
+    "src": "media/memes/смерть в берёзовой роще.png",
+    "title": { "en": "Death in the Birch Grove", "ru": "Смерть в берёзовой роще" },
+    "alt": { "en": "Death in the Birch Grove meme", "ru": "Мем «Смерть в берёзовой роще»" }
+  },
+  {
+    "id": "memes-sfotaytemya",
+    "category": "memes",
+    "src": "media/memes/сфотайтемя.jpg",
+    "title": { "en": "Sfotaytemya", "ru": "Сфотайтемя" },
+    "alt": { "en": "Sfotaytemya meme", "ru": "Мем «Сфотайтемя»" }
+  },
+  {
+    "id": "memes-world-control-scheme",
+    "category": "memes",
+    "src": "media/memes/схема управления миром.png",
+    "title": { "en": "World control scheme", "ru": "Схема управления миром" },
+    "alt": { "en": "World control scheme meme", "ru": "Мем «Схема управления миром»" }
+  },
+  {
+    "id": "chronicle-2024-characters-test-1",
+    "category": "other",
+    "src": "media/other/2024CharactersTest1.jpg",
+    "title": { "en": "Petus in 2024", "ru": "Петус в 2024 году" },
+    "alt": { "en": "Petus in a 2024 character test", "ru": "Петус в тесте персонажей 2024 года" }
+  },
+  {
+    "id": "chronicle-2024-characters-test-2",
+    "category": "other",
+    "src": "media/other/2024CharactersTest2.jpg",
+    "title": { "en": "2024 Characters Test · 2", "ru": "Тест персонажей 2024 · 2" },
+    "alt": { "en": "Character test image from 2024, number 2", "ru": "Изображение теста персонажей 2024 года, номер 2" }
+  },
+  {
+    "id": "chronicle-2024-characters-test-3",
+    "category": "other",
+    "src": "media/other/2024CharactersTest3.jpg",
+    "title": { "en": "2024 Characters Test · 3", "ru": "Тест персонажей 2024 · 3" },
+    "alt": { "en": "Character test image from 2024, number 3", "ru": "Изображение теста персонажей 2024 года, номер 3" }
+  },
+  {
+    "id": "chronicle-2024-characters-test-4",
+    "category": "other",
+    "src": "media/other/2024CharactersTest4.jpg",
+    "title": { "en": "2024 Characters Test · 4", "ru": "Тест персонажей 2024 · 4" },
+    "alt": { "en": "Character test image from 2024, number 4", "ru": "Изображение теста персонажей 2024 года, номер 4" }
+  },
+  {
+    "id": "chronicle-2024-characters-test-5",
+    "category": "other",
+    "src": "media/other/2024CharactersTest5.jpg",
+    "title": { "en": "2024 Characters Test · 5", "ru": "Тест персонажей 2024 · 5" },
+    "alt": { "en": "Character test image from 2024, number 5", "ru": "Изображение теста персонажей 2024 года, номер 5" }
+  },
+  {
+    "id": "chronicle-2024-characters-test-6",
+    "category": "other",
+    "src": "media/other/2024CharactersTest6.jpg",
+    "title": { "en": "2024 Characters Test · 6", "ru": "Тест персонажей 2024 · 6" },
+    "alt": { "en": "Character test image from 2024, number 6", "ru": "Изображение теста персонажей 2024 года, номер 6" }
+  },
+  {
+    "id": "chronicle-old-pedro",
+    "category": "other",
+    "src": "media/other/OldPedro.jpg",
+    "title": { "en": "Old Pedro", "ru": "Старый Педро" },
+    "alt": { "en": "An early image of Pedro", "ru": "Раннее изображение Педро" }
+  },
+  {
+    "id": "chronicle-old-pedro-2025",
+    "category": "other",
+    "src": "media/other/OldPedro2025.jpg",
+    "title": { "en": "Old Pedro · 2025", "ru": "Старый Педро · 2025" },
+    "alt": { "en": "Old Pedro from 2025", "ru": "Старый Педро, 2025 год" }
+  },
+  {
+    "id": "chronicle-pedro-in-a-long-road-1",
+    "category": "other",
+    "src": "media/other/PedroInAlr2024_1.jpg",
+    "title": { "en": "Pedro in A Long Road · 1", "ru": "Педро в A Long Road · 1" },
+    "alt": { "en": "Pedro in A Long Road, image 1", "ru": "Педро в A Long Road, изображение 1" }
+  },
+  {
+    "id": "chronicle-pedro-in-a-long-road-2",
+    "category": "other",
+    "src": "media/other/PedroInAlr2024_2.jpg",
+    "title": { "en": "Pedro in A Long Road · 2", "ru": "Педро в A Long Road · 2" },
+    "alt": { "en": "Pedro in A Long Road, image 2", "ru": "Педро в A Long Road, изображение 2" }
+  },
+  {
+    "id": "chronicle-pedro-in-a-long-road-3",
+    "category": "other",
+    "src": "media/other/PedroInAlr2024_3.jpg",
+    "title": { "en": "Pedro in A Long Road · 3", "ru": "Педро в A Long Road · 3" },
+    "alt": { "en": "Pedro in A Long Road, image 3", "ru": "Педро в A Long Road, изображение 3" }
+  },
+  {
+    "id": "other-patakyno-troll-tower",
+    "category": "other",
+    "src": "media/other/PatakynoTrollTower.png",
+    "title": { "en": "Patakyno Troll Tower", "ru": "Башня троллей Патакино" },
+    "alt": { "en": "Patakyno Troll Tower", "ru": "Башня троллей Патакино" }
   }
 ]

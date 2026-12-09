@@ -8,7 +8,7 @@
     <meta name="keywords" content="патакино, patakyno, roblox">
     <meta name="theme-color" content="#08090d">
     <title>The Patakyno Universe</title>
-    <link rel="icon" href="images/media/flags/Patakyno_flag.svg" type="image/svg+xml">
+    <link rel="icon" href="media/characters/PatakasFace.png" type="image/png">
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/style.css">
     <script type="module" src="js/main.js"></script>
@@ -16,15 +16,18 @@
 <body>
     <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
     <header class="site-header">
-        <nav class="navbar glass" aria-label="Primary navigation" data-i18n-attr="aria-label:navLabel">
+        <nav class="navbar" aria-label="Primary navigation" data-i18n-attr="aria-label:navLabel">
             <a class="brand" href="#top" aria-label="The Patakyno Universe — home" data-i18n-attr="aria-label:brandLabel">
-                <img class="brand-mark" src="images/media/flags/Patakyno_flag.svg" alt="" width="40" height="40">
+                <img class="brand-mark" src="media/flags/Patakyno_flag.svg" alt="" width="40" height="40">
                 <span class="brand-name" data-i18n="headerTitle">Patakyno Universe</span>
             </a>
             <div class="nav-links" id="primary-nav">
                 <a class="nav-link" href="#top" data-i18n="navHome">Home</a>
                 <a class="nav-link" href="#characters" data-i18n="navCharacters">Characters</a>
                 <a class="nav-link" href="#countries" data-i18n="navCountries">Countries</a>
+                <a class="nav-link" href="#chronicle" data-i18n="navChronicle">Chronicle</a>
+                <a class="nav-link" href="#media" data-i18n="navMedia">Media</a>
+                <a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a>
                 <details class="wiki-menu">
                     <summary class="wiki-trigger">
                         <span class="status-dot" aria-hidden="true"></span>
@@ -43,14 +46,21 @@
                         </form>
                     </div>
                 </details>
-                <a class="nav-link" href="#chronicle" data-i18n="navChronicle">Chronicle</a>
-                <a class="nav-link" href="#media" data-i18n="navMedia">Media</a>
-                <a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a>
             </div>
-            <button class="language-toggle" type="button" aria-label="Switch language to Russian" data-i18n-attr="aria-label:languageLabel">
-                <span class="language-flag flag-en" aria-hidden="true"></span>
-                <span class="visually-hidden" data-i18n="languageToggle">Switch to Russian</span>
-            </button>
+            <details class="language-picker" id="language-picker">
+                <summary class="language-picker-trigger" aria-label="Choose language" data-i18n-attr="aria-label:languageLabel">
+                    <span class="language-flag flag-en" id="language-current-flag" aria-hidden="true"></span>
+                    <span class="language-current-name" id="language-current-name">English</span>
+                    <span class="language-chevron" aria-hidden="true">⌄</span>
+                </summary>
+                <div class="language-options glass" role="group" aria-label="Choose language" data-i18n-attr="aria-label:languageLabel">
+                    <button class="language-option" type="button" data-language="en" aria-pressed="true"><span class="language-flag flag-en" aria-hidden="true"></span><span>English</span></button>
+                    <button class="language-option" type="button" data-language="es" aria-pressed="false"><span class="language-flag flag-es" aria-hidden="true"></span><span>Español</span></button>
+                    <button class="language-option" type="button" data-language="ru" aria-pressed="false"><span class="language-flag flag-ru" aria-hidden="true"></span><span>Русский</span></button>
+                    <button class="language-option" type="button" data-language="uk" aria-pressed="false"><span class="language-flag flag-uk" aria-hidden="true"></span><span>Українська</span></button>
+                    <button class="language-option" type="button" data-language="he" aria-pressed="false"><span class="language-flag flag-he" aria-hidden="true"></span><span lang="he" dir="rtl">עברית</span></button>
+                </div>
+            </details>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
                 <span class="visually-hidden" data-i18n="openMenu">Open menu</span>
                 <span class="menu-icon" aria-hidden="true"></span>
@@ -74,7 +84,7 @@
             </div>
             <div class="hero-art" aria-label="Pataka" data-i18n-attr="aria-label:pataka">
                 <div class="art-glow" aria-hidden="true"></div>
-                <img src="images/media/characters/Pataka.png" alt="Pataka" width="471" height="632" data-i18n-attr="alt:pataka">
+                <img src="media/characters/Pataka.png" alt="Pataka" width="471" height="632" data-i18n-attr="alt:pataka">
                 <span class="art-caption mono" data-i18n="artCaption">FIG. 01 — PATAKA</span>
             </div>
             <a class="scroll-cue mono" href="#characters"><span aria-hidden="true">↓</span> <span data-i18n="scrollMore">SCROLL TO EXPLORE</span></a>
@@ -90,7 +100,7 @@
             </div>
             <p class="character-intro" data-i18n="charactersIntro">Choose a character to open their dossier. Each profile carries its own accent.</p>
             <div class="character-layout">
-                <div class="character-grid" id="character-grid" role="list" aria-label="Character selection" data-i18n-attr="aria-label:characterSelection"></div>
+                <div class="character-grid-shell"><div class="character-grid" id="character-grid" role="list" aria-label="Character selection" data-i18n-attr="aria-label:characterSelection"></div></div>
                 <article class="character-dossier glass" id="character-dossier" aria-live="polite">
                     <div class="dossier-portrait" id="dossier-portrait"></div>
                     <div class="dossier-copy">
@@ -98,7 +108,10 @@
                             <span class="dossier-label"><span class="status-dot" aria-hidden="true"></span><span class="eyebrow mono" data-i18n="dossierLabel">CHARACTER DOSSIER</span></span>
                             <span class="dossier-id mono" id="dossier-id">PK—001</span>
                         </div>
-                        <h3 id="dossier-name"></h3>
+                        <div class="dossier-name-row">
+                            <h3 id="dossier-name"></h3>
+                            <div class="dossier-face-slot" id="dossier-face-slot" hidden></div>
+                        </div>
                         <p class="dossier-role" id="dossier-role"></p>
                         <p class="dossier-country"><span id="dossier-flag" class="country-flag"></span><span id="dossier-country"></span></p>
                         <dl class="dossier-facts">
@@ -111,7 +124,6 @@
                                 <dd id="dossier-birth-place"></dd>
                             </div>
                         </dl>
-                        <div class="dossier-face-slot" id="dossier-face-slot" hidden></div>
                         <p class="dossier-description" id="dossier-description"></p>
                     </div>
                 </article>
@@ -125,7 +137,7 @@
             </div>
             <p class="character-intro" data-i18n="countriesIntro">Choose a country or political entity to open its dossier.</p>
             <div class="country-layout">
-                <div class="character-grid" id="country-grid" role="list" aria-label="Country selection" data-i18n-attr="aria-label:countrySelection"></div>
+                <div class="character-grid-shell"><div class="character-grid" id="country-grid" role="list" aria-label="Country selection" data-i18n-attr="aria-label:countrySelection"></div></div>
                 <article class="character-dossier country-dossier glass" id="country-dossier" aria-live="polite">
                     <div class="country-symbols" id="country-symbols" aria-label="Country symbols" data-i18n-attr="aria-label:countrySymbols"></div>
                     <div class="dossier-copy country-copy">
@@ -166,11 +178,10 @@
                             <button class="media-sort-button glass" type="button" data-sort="alphabetical" aria-label="Sort alphabetically" title="Sort alphabetically" data-i18n-attr="aria-label:mediaSortAlphabetical;title:mediaSortAlphabetical" aria-pressed="true">
                                 <span class="sort-icon sort-icon-alpha" aria-hidden="true">A–Z</span>
                             </button>
-                            <button class="media-sort-button glass" type="button" data-sort="date" aria-label="Sort by event date, newest first" title="Sort by event date, newest first" data-i18n-attr="aria-label:mediaSortDate;title:mediaSortDate" aria-pressed="false">
-                                <svg class="sort-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v3m10-3v3M4 9h16M5 5h14a1 1 0 0 1 1 1v13H4V6a1 1 0 0 1 1-1Zm11 8-2 2-2-2m2-2v4"/></svg>
+                            <button class="media-sort-button glass" type="button" data-sort="meaning" aria-label="Group media by topic" title="Group media by topic" data-i18n-attr="aria-label:mediaSortMeaning;title:mediaSortMeaning" aria-pressed="false">
+                                <svg class="sort-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6M17 10l3 2-3 2"/></svg>
                             </button>
                         </div>
-                        <small class="media-sort-note" id="media-sort-note" hidden></small>
                     </div>
                 </div>
                 <div class="media-grid" id="media-grid" aria-live="polite"></div>
@@ -186,7 +197,7 @@
             <div class="projects-grid">
                 <article class="project-card project-card--times glass">
                     <div class="project-image">
-                            <img src="images/media/characters/FatMom2.png" alt="" width="627" height="709" loading="lazy" decoding="async">
+                            <img src="media/characters/FatMom2.png" alt="" width="627" height="709" loading="lazy" decoding="async">
                     </div>
                     <div class="project-copy">
                         <span class="eyebrow mono" data-i18n="projectLabel">UNIVERSE PROJECT</span>
@@ -199,7 +210,7 @@
                 </article>
                 <article class="project-card project-card--game glass">
                     <div class="project-image">
-                        <img src="images/media/characters/PatakaArchive.png" alt="" width="471" height="632" loading="lazy" decoding="async">
+                        <img src="media/characters/PatakaArchive.png" alt="" width="471" height="632" loading="lazy" decoding="async">
                     </div>
                     <div class="project-copy">
                         <span class="eyebrow mono" data-i18n="projectLabel">UNIVERSE PROJECT</span>
@@ -212,7 +223,7 @@
                 </article>
                 <article class="project-card project-card--jerald-ac glass">
                     <div class="project-image">
-                        <img src="images/media/characters/Jerald3.png" alt="" width="720" height="720" loading="lazy" decoding="async">
+                        <img src="media/characters/Jerald3.png" alt="" width="720" height="720" loading="lazy" decoding="async">
                     </div>
                     <div class="project-copy">
                         <span class="eyebrow mono" data-i18n="projectLabel">UNIVERSE PROJECT</span>
@@ -266,6 +277,12 @@
         <a class="footer-top mono" href="#top"><span data-i18n="backToTop">BACK TO TOP</span> ↑</a>
     </footer>
 
+    <dialog class="media-lightbox" id="media-lightbox" aria-label="Image preview" data-i18n-attr="aria-label:mediaPreviewLabel">
+        <button class="media-lightbox-close" type="button" aria-label="Close image preview" data-i18n-attr="aria-label:mediaPreviewClose">×</button>
+        <img id="media-lightbox-image" alt="">
+        <p id="media-lightbox-caption"></p>
+    </dialog>
+
     <dialog class="terminal glass" id="terminal" aria-labelledby="terminal-title">
         <div class="terminal-head">
             <span class="mono" id="terminal-title" data-i18n="terminalTitle">PK / SYSTEM TERMINAL</span>
@@ -296,7 +313,7 @@
         <svg class="breach-cracks" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true">
             <path d="M512 0 490 108 530 174 470 238 523 301 461 362 501 427 432 493 469 552 400 612 435 680 385 800M490 108 396 127 350 84M530 174 626 154 688 102M470 238 361 242 291 207M523 301 640 289 714 319M461 362 347 390 284 452M501 427 609 453 682 421M432 493 318 503 243 562M469 552 584 583 652 553M400 612 292 650 231 705M435 680 527 726 579 800"/>
         </svg>
-        <img src="images/media/characters/FatMom4Unhappy.png" alt="Unhappy Fat Mom" data-i18n-attr="alt:unhappyFatMomAlt">
+        <img src="media/characters/FatMom4Unhappy.png" alt="Unhappy Fat Mom" data-i18n-attr="alt:unhappyFatMomAlt">
         <div class="breach-controls">
             <p id="breach-audio-status" aria-live="polite"></p>
             <button id="breach-replay-audio" type="button" hidden data-i18n="breachSoundBlocked">Tap the screen to play the sound.</button>
@@ -304,13 +321,18 @@
         </div>
     </div>
     <div class="breach-video-screen" id="breach-video-screen" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Patakaface video" data-i18n-attr="aria-label:patakafaceVideoLabel" tabindex="-1">
-        <video id="breach-video" src="media/sources/atypotak.mp4" playsinline preload="auto"></video>
+        <video id="breach-video" src="media/sounds/atypotak.mp4" playsinline preload="auto"></video>
         <p class="breach-video-subtitle" data-i18n="breachVideoSubtitle">МОЯ РАБОТА - ОТДЫХ, А ТЫ - ПОТАК</p>
         <p class="breach-video-status" id="breach-video-status" aria-live="polite"></p>
         <button class="breach-video-action" id="breach-video-action" type="button" hidden data-i18n="videoPlayLabel">Tap to play video</button>
         <button class="breach-video-close" id="breach-video-close" type="button" aria-label="Close video" data-i18n-attr="aria-label:closeVideo" hidden>×</button>
     </div>
-    <audio id="roofbreaking-audio" src="media/sources/roofbreaking.mp3" preload="auto"></audio>
+    <div class="winter-overlay" id="winter-overlay" hidden aria-hidden="true">
+        <div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
+        <button class="terminal-close winter-close" id="winter-close" type="button" aria-label="Close winter effect" data-i18n-attr="aria-label:closeWinterEffect">×</button>
+    </div>
+    <audio id="roofbreaking-audio" src="media/sounds/roofbreaking.mp3" preload="auto"></audio>
+    <audio id="xmasforever-audio" src="media/sounds/xmasforever.mp3" preload="none" aria-hidden="true"></audio>
     <script type="module" src="js/easter-eggs.js"></script>
 </body>
 </html>

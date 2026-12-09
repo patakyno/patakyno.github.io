@@ -1,3 +1,5 @@
+import { contentTranslations } from "./content-locales.js";
+
 const terminal = document.querySelector("#terminal");
 const terminalForm = terminal?.querySelector(".terminal-form");
 const terminalInput = terminal?.querySelector("#terminal-input");
@@ -45,22 +47,15 @@ terminalForm?.addEventListener("submit", (event) => {
     terminalInput.value = "";
     if (!command) return;
 
-    const russian = document.documentElement.lang === "ru";
-    const responses = russian
-        ? {
-            help: "Команды: help · wiki · secret · clear",
-            wiki: "Открываю внешнюю базу знаний…",
-            secret: "В архиве пока больше вопросов, чем ответов.",
-            unknown: "Неизвестная команда. Введите help."
-        }
-        : {
-            help: "Commands: help · wiki · secret · clear",
-            wiki: "Opening the external knowledge base…",
-            secret: "For now, the archive holds more questions than answers.",
-            unknown: "Unknown command. Type help."
-        };
+    const language = document.documentElement.lang;
+    const responses = {
+        help: archiveText("Commands: help · wiki · secret · clear", "Команды: help · wiki · secret · clear"),
+        wiki: archiveText("Opening the external knowledge base…", "Открываю внешнюю базу знаний…"),
+        secret: archiveText("For now, the archive holds more questions than answers.", "В архиве пока больше вопросов, чем ответов."),
+        unknown: archiveText("Unknown command. Type help.", "Неизвестная команда. Введите help.")
+    };
 
-    writeTerminalLine(`${russian ? "ГОСТ" : "GUEST"}> ${command}`);
+    writeTerminalLine(`${language === "ru" ? "ГОСТ" : "GUEST"}> ${command}`);
     if (command === "help") {
         writeTerminalLine(responses.help);
     } else if (command === "wiki") {
@@ -96,6 +91,137 @@ brand?.addEventListener("click", (event) => {
     }, 1200);
 });
 
+const winterOverlay = document.querySelector("#winter-overlay");
+const snowLayer = document.querySelector("#snow-layer");
+const winterClose = document.querySelector("#winter-close");
+const winterAudio = document.querySelector("#xmasforever-audio");
+let winterClickCount = 0;
+let winterAudioStarted = false;
+let winterJoltTimer;
+const maxActiveSnowflakes = 180;
+
+function triggerWinterEffect() {
+    if (!winterOverlay || !snowLayer) return;
+    winterOverlay.hidden = false;
+    winterOverlay.setAttribute("aria-hidden", "false");
+    winterClickCount += 1;
+
+    const flakeBatch = Math.min(4 + winterClickCount * 2, 28);
+    for (let index = 0; index < flakeBatch; index += 1) {
+        if (snowLayer.childElementCount >= maxActiveSnowflakes) {
+            snowLayer.firstElementChild?.remove();
+        }
+        const flake = document.createElement("span");
+        flake.className = "snowflake";
+        flake.style.setProperty("--snow-left", `${Math.random() * 100}%`);
+        flake.style.setProperty("--snow-size", `${2 + Math.random() * 5}px`);
+        flake.style.setProperty("--snow-duration", `${5 + Math.random() * 5}s`);
+        flake.style.setProperty("--snow-drift", `${Math.round((Math.random() - 0.5) * 120)}px`);
+        flake.style.setProperty("--snow-opacity", `${0.45 + Math.random() * 0.5}`);
+        flake.addEventListener("animationend", () => flake.remove(), { once: true });
+        snowLayer.append(flake);
+    }
+
+    if (winterAudio && !winterAudioStarted) {
+        winterAudioStarted = true;
+        winterAudio.loop = true;
+        winterAudio.volume = 0.42;
+        try {
+            const playback = winterAudio.play();
+            playback?.catch((error) => {
+                winterAudioStarted = false;
+                console.error("The winter ambient audio could not be played.", error);
+            });
+        } catch (error) {
+            winterAudioStarted = false;
+            console.error("The winter ambient audio could not be played.", error);
+        }
+    }
+
+    window.clearTimeout(winterJoltTimer);
+    document.body.classList.remove("winter-jolt");
+    void document.body.offsetWidth;
+    document.body.classList.add("winter-jolt");
+    winterJoltTimer = window.setTimeout(() => {
+        document.body.classList.remove("winter-jolt");
+    }, 420);
+}
+
+let winterLongPressTimer;
+let winterLongPressStart = null;
+let suppressWinterClick = false;
+
+document.addEventListener("pointerdown", (event) => {
+    if (event.pointerType !== "touch" || !(event.target instanceof Element)) return;
+    const trigger = event.target.closest("[data-winter-trigger]");
+    if (!trigger) return;
+
+    window.clearTimeout(winterLongPressTimer);
+    winterLongPressStart = { x: event.clientX, y: event.clientY };
+    suppressWinterClick = false;
+    winterLongPressTimer = window.setTimeout(() => {
+        winterLongPressTimer = undefined;
+        suppressWinterClick = true;
+        triggerWinterEffect();
+    }, 650);
+});
+
+document.addEventListener("pointermove", (event) => {
+    if (event.pointerType !== "touch" || !winterLongPressStart) return;
+    if (Math.hypot(event.clientX - winterLongPressStart.x, event.clientY - winterLongPressStart.y) > 12) {
+        window.clearTimeout(winterLongPressTimer);
+        winterLongPressTimer = undefined;
+        winterLongPressStart = null;
+    }
+});
+
+document.addEventListener("pointerup", (event) => {
+    if (event.pointerType !== "touch") return;
+    window.clearTimeout(winterLongPressTimer);
+    winterLongPressTimer = undefined;
+    winterLongPressStart = null;
+});
+
+document.addEventListener("pointercancel", () => {
+    window.clearTimeout(winterLongPressTimer);
+    winterLongPressTimer = undefined;
+    winterLongPressStart = null;
+    suppressWinterClick = false;
+});
+
+document.addEventListener("click", (event) => {
+    if (!suppressWinterClick || !(event.target instanceof Element) ||
+        !event.target.closest("[data-winter-trigger]")) return;
+    event.preventDefault();
+    event.stopPropagation();
+    suppressWinterClick = false;
+}, true);
+
+document.addEventListener("contextmenu", (event) => {
+    if (!(event.target instanceof Element) || !event.target.closest("[data-winter-trigger]")) return;
+    event.preventDefault();
+    const touchLongPressPending = winterLongPressTimer !== undefined;
+    window.clearTimeout(winterLongPressTimer);
+    winterLongPressTimer = undefined;
+    winterLongPressStart = null;
+    if (!suppressWinterClick) triggerWinterEffect();
+    if (touchLongPressPending) suppressWinterClick = true;
+});
+
+winterClose?.addEventListener("click", () => {
+    if (winterOverlay) {
+        winterOverlay.hidden = true;
+        winterOverlay.setAttribute("aria-hidden", "true");
+    }
+    snowLayer?.replaceChildren();
+    winterClickCount = 0;
+    winterAudio?.pause();
+    if (winterAudio) winterAudio.currentTime = 0;
+    winterAudioStarted = false;
+    window.clearTimeout(winterJoltTimer);
+    document.body.classList.remove("winter-jolt");
+});
+
 const dossierFlag = document.querySelector("#dossier-flag");
 const archiveOutput = document.querySelector("#pedro-terminal-output");
 const archivePrompt = document.querySelector("#pedro-terminal-prompt");
@@ -127,7 +253,8 @@ let flagTapResetTimer;
 let videoWasPlayingBeforeHide = false;
 
 function archiveText(english, russian) {
-    return document.documentElement.lang === "ru" ? russian : english;
+    const language = document.documentElement.lang;
+    return language === "ru" ? russian : contentTranslations[language]?.[english] || english;
 }
 
 function writeArchiveLine(line) {
@@ -243,7 +370,8 @@ function typeArchiveCommand(command, onComplete, characterIndex = 0) {
 }
 
 function runArchiveSimulation() {
-    const progressLines = document.documentElement.lang === "ru"
+    const language = document.documentElement.lang;
+    const progressLines = language === "ru"
         ? [
             "[СИМУЛЯЦИЯ] Подключение к вымышленному архиву…",
             "[СИМУЛЯЦИЯ] Проверка тестового канала…",
@@ -287,7 +415,7 @@ function runArchiveSimulation() {
             "[SIM] PATAKAFACE escaped a US prison in 2014…",
             "[SIM] Waiting for a response…",
             "[SIM] Finishing the process…"
-        ];
+        ].map((line) => contentTranslations[language]?.[line] || line);
     let lineIndex = 0;
 
     function writeProgress() {
