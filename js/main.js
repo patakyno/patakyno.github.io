@@ -94,6 +94,7 @@ const translations = {
         mediaUnavailable: "Original image is currently unavailable.",
         mediaPreviewLabel: "Image preview",
         mediaPreviewClose: "Close image preview",
+        modelLinkLabel: "View 3D model on Roblox",
         portalEyebrow: "THE EXTERNAL KNOWLEDGE BASE",
         portalHeadline: "Everything about Patakyno.",
         portalHeadlineSecond: "All in one place.",
@@ -236,6 +237,7 @@ const translations = {
         mediaUnavailable: "Исходное изображение сейчас недоступно.",
         mediaPreviewLabel: "Просмотр изображения",
         mediaPreviewClose: "Закрыть просмотр изображения",
+        modelLinkLabel: "Открыть 3D-модель в Roblox",
         portalEyebrow: "ВНЕШНЯЯ БАЗА ЗНАНИЙ",
         portalHeadline: "Всё о Патакино.",
         portalHeadlineSecond: "В одном месте.",
@@ -378,6 +380,7 @@ const translations = {
         mediaUnavailable: "La imagen original no está disponible.",
         mediaPreviewLabel: "Vista previa de imagen",
         mediaPreviewClose: "Cerrar vista previa",
+        modelLinkLabel: "Ver modelo 3D en Roblox",
         portalEyebrow: "BASE DE CONOCIMIENTO EXTERNA",
         portalHeadline: "Todo sobre Patakyno.",
         portalHeadlineSecond: "En un solo lugar.",
@@ -520,6 +523,7 @@ const translations = {
         mediaUnavailable: "Оригінальне зображення зараз недоступне.",
         mediaPreviewLabel: "Попередній перегляд зображення",
         mediaPreviewClose: "Закрити попередній перегляд",
+        modelLinkLabel: "Переглянути 3D-модель у Roblox",
         portalEyebrow: "ЗОВНІШНЯ БАЗА ЗНАНЬ",
         portalHeadline: "Усе про Патакіно.",
         portalHeadlineSecond: "В одному місці.",
@@ -662,6 +666,7 @@ const translations = {
         mediaUnavailable: "התמונה המקורית אינה זמינה כרגע.",
         mediaPreviewLabel: "תצוגה מקדימה של התמונה",
         mediaPreviewClose: "סגירת התצוגה המקדימה",
+        modelLinkLabel: "צפייה במודל תלת־ממדי ב־Roblox",
         portalEyebrow: "מאגר ידע חיצוני",
         portalHeadline: "כל מה שצריך לדעת על פטאקינו.",
         portalHeadlineSecond: "במקום אחד.",
@@ -1220,7 +1225,17 @@ const chronicleEntries = [
                 label: { en: "PATAKAFACE", ru: "PATAKAFACE", es: "PATAKAFACE", uk: "PATAKAFACE", he: "PATAKAFACE" },
                 alt: { en: "Pedro's Fat Mom as PATAKAFACE", ru: "Жирная мамаша Педро в форме PATAKAFACE", es: "Fat Mom de Pedro como PATAKAFACE", uk: "Товста мама Педро у формі PATAKAFACE", he: "אמו השמנה של פדרו בצורת PATAKAFACE" }
             }
-        ]
+        ],
+        links: [{
+            href: "https://www.roblox.com/catalog/90556526282409",
+            label: {
+                en: "View PATAKAFACE 3D model on Roblox",
+                ru: "Открыть 3D-модель PATAKAFACE в Roblox",
+                es: "Ver el modelo 3D de PATAKAFACE en Roblox",
+                uk: "Переглянути 3D-модель PATAKAFACE у Roblox",
+                he: "צפייה במודל התלת־ממדי של PATAKAFACE ב־Roblox"
+            }
+        }]
     },
     {
         type: "era",
@@ -1302,6 +1317,47 @@ const chronicleEntries = [
                 fit: "contain"
             }
         ]
+    },
+    {
+        date: {
+            en: "July 22, 2025",
+            ru: "22 июля 2025",
+            es: "22 de julio de 2025",
+            uk: "22 липня 2025",
+            he: "22 ביולי 2025"
+        },
+        title: {
+            en: "Cellophane appears",
+            ru: "Появляется Целлофан",
+            es: "Aparece Celofán",
+            uk: "З'являється Целофан",
+            he: "צלופן מופיע"
+        },
+        description: {
+            en: "Cellophane appears in the universe. He was initially going to be named Bashmak.",
+            ru: "Целлофан появляется во вселенной. Изначально его хотели назвать «Башмак» (Bashmak).",
+            es: "Cellophane aparece en el universo. Al principio, se iba a llamar Bashmak.",
+            uk: "Целофан з'являється у всесвіті. Спочатку його хотіли назвати Bashmak.",
+            he: "Cellophane מופיע ביקום. בתחילה תכננו לקרוא לו Bashmak."
+        },
+        images: [{
+            src: "media/characters/Cellophane.png",
+            label: {
+                en: "Cellophane",
+                ru: "Целлофан",
+                es: "Celofán",
+                uk: "Целофан",
+                he: "צלופן"
+            },
+            alt: {
+                en: "Cellophane character sprite",
+                ru: "Спрайт персонажа Целлофан",
+                es: "Sprite del personaje Cellophane",
+                uk: "Спрайт персонажа Целофан",
+                he: "ספרייט של הדמות Cellophane"
+            },
+            fit: "sprite"
+        }]
     },
     {
         date: { en: "October–November 2025", ru: "Октябрь–ноябрь 2025" },
@@ -1482,6 +1538,33 @@ const chronicleEntries = [
             label: { en: "Patakusin Shuba", ru: "Патакусин Шуба", es: "Patakusin Shuba", uk: "Патакусін Шуба", he: "פטאקוסין שובה" },
             alt: { en: "Patakusin Shuba character sprite", ru: "Спрайт Патакусина Шубы", es: "Sprite del personaje Patakusin Shuba", uk: "Спрайт персонажа Патакусіна Шуби", he: "ספרייט של פטאקוסין שובה" },
             fit: "sprite"
+        }, {
+            src: "media/characters/PatakusinShuba3D.png",
+            label: {
+                en: "Patakusin Shuba · 3D sprite",
+                ru: "Патакусин Шуба · 3D-спрайт",
+                es: "Patakusin Shuba · sprite 3D",
+                uk: "Патакусін Шуба · 3D-спрайт",
+                he: "Patakusin Shuba · ספרייט תלת־ממדי"
+            },
+            alt: {
+                en: "Patakusin Shuba 3D character sprite",
+                ru: "3D-спрайт персонажа Патакусина Шубы",
+                es: "Sprite 3D del personaje Patakusin Shuba",
+                uk: "3D-спрайт персонажа Патакусіна Шуби",
+                he: "ספרייט תלת־ממדי של הדמות Patakusin Shuba"
+            },
+            fit: "contain"
+        }],
+        links: [{
+            href: "https://www.roblox.com/catalog/86533239078769",
+            label: {
+                en: "View Patakusin Shuba 3D model on Roblox",
+                ru: "Открыть 3D-модель Патакусина Шубы в Roblox",
+                es: "Ver el modelo 3D de Patakusin Shuba en Roblox",
+                uk: "Переглянути 3D-модель Патакусіна Шуби у Roblox",
+                he: "צפייה במודל התלת־ממדי של Patakusin Shuba ב־Roblox"
+            }
         }]
     },
     {
@@ -1595,7 +1678,7 @@ const characters = [
             ru: ["Лучший Президент 2025"]
         },
         bio: {
-            en: "Leader of Mexico and head of the Los Pedrilos cartel, founded on December 10, 2019. A man who adores cheese. Winner of “Best President 2025”. Came to power after a coup on December 13, 2022. Pedro appeared in the Roblox game A Long Road in August–September 2024 and was removed in October. His surname is Nicolas; his fake Russian citizenship used the name “Сырный Педро Николаевич”. Born September 11, 1999, in Mexico City, Mexico.",
+            en: "Leader of Mexico and head of the Los Pedrilos cartel, founded on December 10, 2019. A man who adores cheese. Winner of “Best President 2025”. Came to power after a coup on December 13, 2022. Pedro appeared in the Roblox game A Long Road in August–September 2024 and was removed in October. His surname is Nicolas; his fake Russian citizenship used the name “Syrnyy Pedro Nikolaevich”. Born September 11, 1999, in Mexico City, Mexico.",
             ru: "Лидер Мексики и глава главного картеля Los Pedrilos, основанного 10 декабря 2019 года. Мужчина, обожает сыр. Получил премию «Лучший Президент 2025». Пришёл к власти после переворота 13 декабря 2022 года. В августе–сентябре 2024 года Педро появился в игре Roblox A Long Road, а в октябре его удалили. Фамилия — Николас; в фейковом российском гражданстве фигурировал как «Сырный Педро Николаевич». Родился 11 сентября 1999 года в Мехико, Мексика."
         }
     },
@@ -1635,7 +1718,7 @@ const characters = [
         accentStrong: "#c5a17f",
         glow: "rgba(164, 119, 78, 0.17)",
         bio: {
-            en: "Head of all United Patakia. A man with a firm, confident character. His name is Petus — do not confuse it with the Russian word “Петух”; he is Petus. He joined the growing group of Roblox characters in 2023–2024 and became its leader when United Patakia was formed on January 19, 2025. Born January 12, 2006, in New Jersey, USA.",
+            en: "Head of all United Patakia. A man with a firm, confident character. His name is Petus — do not confuse it with the Russian word “Petukh”; he is Petus. He joined the growing group of Roblox characters in 2023–2024 and became its leader when United Patakia was formed on January 19, 2025. Born January 12, 2006, in New Jersey, USA.",
             ru: "Глава всей Патакии. Мужчина с твёрдым, уверенным характером. Не путать имя Петус со словом «Петух» — он именно Петус. В 2023–2024 годах он стал частью растущей группы персонажей Roblox, а 19 января 2025 года возглавил образованное Объединение Патакия. Родился 12 января 2006 года в штате Нью-Джерси, США."
         }
     },
@@ -1666,6 +1749,13 @@ const characters = [
         accent: "#c8799a",
         accentStrong: "#e5a1bc",
         glow: "rgba(208, 103, 148, 0.18)",
+        appearanceNote: {
+            en: "Edward appeared in the universe in December 2024.",
+            ru: "Эдвард появился во вселенной в декабре 2024 года.",
+            es: "Edward apareció en el universo en diciembre de 2024.",
+            uk: "Едвард з'явився у всесвіті в грудні 2024 року.",
+            he: "אדוארד הופיע ביקום בדצמבר 2024."
+        },
         bio: {
             en: "Leader of Uruguay. A man who took office after winning the election on May 1, 2025. Born June 14, 2003, in Amsterdam, the Netherlands.",
             ru: "Лидер Уругвая. Мужчина. Пришёл к власти 1 мая 2025 года после победы на выборах. Родился 14 июня 2003 года в Амстердаме, Нидерланды."
@@ -1735,6 +1825,14 @@ const characters = [
         accent: "#70272d",
         accentStrong: "#a4454d",
         glow: "rgba(145, 32, 43, 0.2)",
+        modelLink: "https://www.roblox.com/catalog/90556526282409",
+        appearanceNote: {
+            en: "She first appeared as a meme on January 8, 2025.",
+            ru: "Впервые она появилась как мем 8 января 2025 года.",
+            es: "Apareció por primera vez como meme el 8 de enero de 2025.",
+            uk: "Вперше вона з'явилася як мем 8 січня 2025 року.",
+            he: "היא הופיעה לראשונה כמם ב־8 בינואר 2025."
+        },
         bio: {
             en: "Also known as PATAKAFACE in another period. A woman connected to the cartels. Escaped from a prison in Tennessee, USA, in 2024 and has rarely appeared in public since. Born August 19, 1975, in Mexico City, Mexico.",
             ru: "В другой период была известна как PATAKAFACE. Женщина, связана с картелями. Сбежала из тюрьмы в штате Теннесси, США, в 2024 году и с тех пор обычно не появляется на публике. Родилась 19 августа 1975 года в Мехико, Мексика."
@@ -1769,6 +1867,13 @@ const characters = [
         accent: "#858b95",
         accentStrong: "#b7bec8",
         glow: "rgba(150, 158, 171, 0.18)",
+        appearanceNote: {
+            en: "He first appears in the timeline in December 2024.",
+            ru: "Впервые в хронологии он появляется в декабре 2024 года.",
+            es: "Su primera aparición en la cronología es en diciembre de 2024.",
+            uk: "Уперше в хроніці він з'являється в грудні 2024 року.",
+            he: "הופעתו הראשונה בציר הזמן היא בדצמבר 2024."
+        },
         bio: {
             en: "Pedro's grandfather. A man who loves tequila and was a smuggler in his youth. He escaped from the US laboratory in Alamogordo, New Mexico, in the mid-1950s. Separately, another base developed intelligent rabbits during World War II; they escaped, and that is how rabbits appeared. He now serves as Patakyno's consul in Mexico. Born October 4, 1942, in the Alamogordo laboratory.",
             ru: "Дед Педро. Любит текилу и в молодости был контрабандистом. В середине 1950-х он сбежал из лаборатории США в Аламогордо, штат Нью-Мексико. Отдельно от неё, на другой базе во время Второй мировой разрабатывали разумных кроликов; они сбежали, и так появились кролики. Сейчас он служит консулом Патакино в Мексике. Родился 4 октября 1942 года в лаборатории Аламогордо."
@@ -1785,6 +1890,7 @@ const characters = [
         accent: "#d8d8dc",
         accentStrong: "#f0f0f2",
         glow: "rgba(225, 225, 232, 0.14)",
+        modelLink: "https://www.roblox.com/catalog/86533239078769",
         bio: {
             en: "A man who works at a factory. His official name is Shubert, not Shuba. He joined the character archive on May 29, 2026. Born September 1, 2000, near Rzhev, Russia.",
             ru: "Мужчина, работает на заводе. Его официальное имя — Shubert, а не Shuba. В архив персонажей он добавлен 29 мая 2026 года. Родился 1 сентября 2000 года под Ржевом."
@@ -1801,6 +1907,13 @@ const characters = [
         accent: "#77877b",
         accentStrong: "#a6b6aa",
         glow: "rgba(109, 145, 119, 0.17)",
+        appearanceNote: {
+            en: "He appeared on July 22, 2025; he was initially going to be named Bashmak.",
+            ru: "Он появился 22 июля 2025 года; изначально его хотели назвать «Башмак» (Bashmak).",
+            es: "Apareció el 22 de julio de 2025; al principio, se iba a llamar Bashmak.",
+            uk: "Він з'явився 22 липня 2025 року; спочатку його хотіли назвати Bashmak.",
+            he: "הוא הופיע ב־22 ביולי 2025; בתחילה תכננו לקרוא לו Bashmak."
+        },
         bio: {
             en: "A man and press rabbit of the Republic of Patakyno. Looks like a mix of Pedro and Pataka. Born under a bush in Kunitsyno, now in the Kameshkovo District.",
             ru: "Мужчина, пресс-кролик Республики Патакино. Выглядит как смесь Педро и Патаки. Родился под кустом в Куницыно, ныне Камешковский район."
@@ -1858,6 +1971,7 @@ const mediaSortButtons = document.querySelectorAll(".media-sort-button");
 const mediaStatus = document.querySelector("#media-status");
 const mediaLightbox = document.querySelector("#media-lightbox");
 const mediaLightboxImage = document.querySelector("#media-lightbox-image");
+const mediaLightboxVector = document.querySelector("#media-lightbox-vector");
 const mediaLightboxCaption = document.querySelector("#media-lightbox-caption");
 const languageStorageKey = "patakyno-language";
 const languageOptions = {
@@ -1966,15 +2080,17 @@ function getCharacterCountryName(country, language) {
 }
 
 function openImagePreview(image) {
-    if (!mediaLightbox || !mediaLightboxImage || !mediaLightboxCaption) return;
+    if (!mediaLightbox || !mediaLightboxImage || !mediaLightboxVector || !mediaLightboxCaption) return;
     const caption = image.closest("figure")?.querySelector("figcaption");
     const previewSource = image.dataset.previewSrc || image.currentSrc || image.src;
     const isVectorTint = image.classList.contains("media-vector-tint");
     mediaLightbox.classList.toggle("is-vector-preview", isVectorTint);
     if (isVectorTint) {
-        mediaLightbox.style.setProperty("--media-preview-mask", `url("${previewSource}")`);
+        mediaLightboxVector.style.maskImage = `url("${previewSource}")`;
+        mediaLightboxVector.style.webkitMaskImage = `url("${previewSource}")`;
     } else {
-        mediaLightbox.style.removeProperty("--media-preview-mask");
+        mediaLightboxVector.style.removeProperty("mask-image");
+        mediaLightboxVector.style.removeProperty("-webkit-mask-image");
     }
     mediaLightboxImage.src = previewSource;
     mediaLightboxImage.alt = image.dataset.previewAlt || image.alt;
@@ -2129,11 +2245,23 @@ function renderCountryDossier() {
         `POLITY—${String(countrySectionEntries.findIndex((entry) => entry.key === selectedCountryId) + 1).padStart(3, "0")}`;
     countryName.textContent = localize(country);
     const currentLeader = localize(country.leader);
-    leader.textContent = currentLeader?.role ? `${currentLeader.role}: ${currentLeader.name}` : "";
+    if (currentLeader?.role) {
+        const role = document.createElement("strong");
+        role.textContent = `${currentLeader.role}:`;
+        leader.replaceChildren(role, document.createTextNode(` ${currentLeader.name}`));
+    } else {
+        leader.replaceChildren();
+    }
     leader.hidden = !currentLeader;
-    const details = [localize(country.description)];
+    description.replaceChildren(document.createTextNode(localize(country.description) || ""));
+    const appendDetail = (label, value, suffix = "") => {
+        description.append(document.createTextNode(" "));
+        const strong = document.createElement("strong");
+        strong.textContent = `${label}:`;
+        description.append(strong, document.createTextNode(` ${value}${suffix}`));
+    };
     if (country.capital) {
-        details.push(`${words.countryCapitalLabel}: ${localize(country.capital)}.`);
+        appendDetail(words.countryCapitalLabel, localize(country.capital), ".");
     }
     if (currentLeader?.role && country.leaderSince) {
         const locale = { en: "en-US", es: "es-ES", ru: "ru-RU", uk: "uk-UA", he: "he-IL" }[currentLanguage];
@@ -2142,9 +2270,11 @@ function renderCountryDossier() {
             month: "long",
             day: "numeric"
         }).format(new Date(`${country.leaderSince}T00:00:00`));
-        details.push(`${currentLeader.role}: ${currentLeader.name} · ${words.countryLeaderSinceLabel} ${leaderSince}`);
+        appendDetail(
+            currentLeader.role,
+            `${currentLeader.name} · ${words.countryLeaderSinceLabel} ${leaderSince}`
+        );
     }
-    description.textContent = details.filter(Boolean).join(" ");
     renderCountrySymbols(country, symbols);
 
     countrySectionEntries.forEach((entry) => {
@@ -2388,11 +2518,13 @@ function renderDossier() {
         flag.tabIndex = 0;
     }
     let biography = localize(character.bio);
+    if (character.appearanceNote) biography = `${biography} ${localize(character.appearanceNote)}`;
     if (character.id === "pataka") biography = `${biography} ${words.patakaAppearance}`;
     renderBiography(
         document.querySelector("#dossier-description"),
         biography,
-        localize(character.awards) || []
+        localize(character.awards) || [],
+        character.modelLink ? [{ href: character.modelLink, label: words.modelLinkLabel }] : []
     );
     setCharacterTheme(character);
 
@@ -2465,7 +2597,7 @@ function renderPortraitPlaceholder(container) {
     container.replaceChildren(mark, label);
 }
 
-function renderBiography(container, text, highlights = []) {
+function renderBiography(container, text, highlights = [], links = []) {
     const fragment = document.createDocumentFragment();
     let cursor = 0;
 
@@ -2486,6 +2618,21 @@ function renderBiography(container, text, highlights = []) {
         fragment.append(strong);
         cursor = nextHighlight.index + nextHighlight.highlight.length;
     }
+
+    links.forEach((link) => {
+        fragment.append(document.createElement("br"));
+        const anchor = document.createElement("a");
+        anchor.className = "dossier-model-link";
+        anchor.href = link.href;
+        anchor.target = "_blank";
+        anchor.rel = "noopener noreferrer";
+        anchor.append(document.createTextNode(link.label));
+        const arrow = document.createElement("span");
+        arrow.setAttribute("aria-hidden", "true");
+        arrow.textContent = "↗";
+        anchor.append(arrow);
+        fragment.append(anchor);
+    });
 
     container.replaceChildren(fragment);
 }

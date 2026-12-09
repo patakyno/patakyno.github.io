@@ -677,5 +677,113 @@
     "themeTint": true,
     "title": { "en": "Pataka Vector Face", "ru": "Векторный портрет Патаки", "es": "Rostro vectorial de Pataka", "uk": "Векторний портрет Патаки", "he": "פנים וקטוריות של Pataka" },
     "alt": { "en": "Pataka vector face artwork tinted with the current character accent", "ru": "Векторное изображение лица Патаки, окрашенное в текущий акцентный цвет персонажа", "es": "Ilustración vectorial del rostro de Pataka teñida con el color de acento actual", "uk": "Векторне зображення обличчя Патаки, забарвлене в поточний акцентний колір персонажа", "he": "איור וקטורי של פניה של Pataka בגוון צבע ההדגשה של הדמות הנוכחית" }
+  },
+  {
+    "id": "patakusin-shuba-3d",
+    "category": "characters",
+    "src": "media/characters/PatakusinShuba3D.png",
+    "title": {
+      "en": "Patakusin Shuba · 3D sprite",
+      "ru": "Патакусин Шуба · 3D-спрайт",
+      "es": "Patakusin Shuba · sprite 3D",
+      "uk": "Патакусін Шуба · 3D-спрайт",
+      "he": "Patakusin Shuba · ספרייט תלת־ממדי"
+    },
+    "alt": {
+      "en": "Patakusin Shuba 3D character sprite",
+      "ru": "3D-спрайт персонажа Патакусина Шубы",
+      "es": "Sprite 3D del personaje Patakusin Shuba",
+      "uk": "3D-спрайт персонажа Патакусіна Шуби",
+      "he": "ספרייט תלת־ממדי של הדמות Patakusin Shuba"
+    }
+  },
+  {
+    "id": "memes-patakakleb",
+    "category": "memes",
+    "src": "media/memes/патокахлеб.png",
+    "title": {
+      "en": "Bread with Pataka",
+      "ru": "Патокахлеб",
+      "es": "Pan con Pataka",
+      "uk": "Хліб із Патакою",
+      "he": "לחם עם Pataka"
+    },
+    "alt": {
+      "en": "Bread with Pataka",
+      "ru": "Патокахлеб",
+      "es": "Pan con Pataka",
+      "uk": "Хліб із Патакою",
+      "he": "לחם עם Pataka"
+    }
+  },
+  {
+    "id": "memes-death-in-the-birch-grove",
+    "category": "memes",
+    "src": "media/memes/смерть в берёзовой роще.png",
+    "title": {
+      "en": "Death in the Birch Grove",
+      "ru": "Смерть в берёзовой роще",
+      "es": "Muerte en el bosque de abedules",
+      "uk": "Смерть у березовому гаю",
+      "he": "מוות בחורשת הלבנה"
+    },
+    "alt": {
+      "en": "Death in the Birch Grove",
+      "ru": "Смерть в берёзовой роще",
+      "es": "Muerte en el bosque de abedules",
+      "uk": "Смерть у березовому гаю",
+      "he": "מוות בחורשת הלבנה"
+    }
+  },
+  {
+    "id": "memes-take-a-picture-of-me",
+    "category": "memes",
+    "src": "media/memes/сфотайтемя.jpg",
+    "title": {
+      "en": "Take a picture of me",
+      "ru": "Сфотайте меня",
+      "es": "Hazme una foto",
+      "uk": "Сфотографуйте мене",
+      "he": "צלמו אותי"
+    },
+    "alt": {
+      "en": "Take a picture of me",
+      "ru": "Сфотайте меня",
+      "es": "Hazme una foto",
+      "uk": "Сфотографуйте мене",
+      "he": "צלמו אותי"
+    }
+  },
+  {
+    "id": "memes-world-domination-plan",
+    "category": "memes",
+    "src": "media/memes/схема управления миром.png",
+    "title": {
+      "en": "World domination plan",
+      "ru": "Схема управления миром",
+      "es": "Plan para dominar el mundo",
+      "uk": "План керування світом",
+      "he": "תוכנית להשתלטות על העולם"
+    },
+    "alt": {
+      "en": "World domination plan",
+      "ru": "Схема управления миром",
+      "es": "Plan para dominar el mundo",
+      "uk": "План керування світом",
+      "he": "תוכנית להשתלטות על העולם"
+    }
+  },
+  {
+    "id": "memes-do-you-feel-patachnossty",
+    "category": "memes",
+    "src": "media/memes/DO YOU FEEL PATACHNOSSTY.png",
+    "title": {
+      "en": "DO YOU FEEL PATACHNOSŞTY",
+      "ru": "ЧУВСТВУЕШЬ ПАТАЧНОСÇTY"
+    },
+    "alt": {
+      "en": "DO YOU FEEL PATACHNOSŞTY",
+      "ru": "ЧУВСТВУЕШЬ ПАТАЧНОСÇTY"
+    }
   }
 ]

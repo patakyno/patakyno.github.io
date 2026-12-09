@@ -1560,6 +1560,27 @@ html[lang="he"] .hero-title-suffix {
     line-height: 1.8;
 }
 
+.dossier-model-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.25rem;
+    color: var(--color-accent-strong);
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.dossier-model-link:hover {
+    color: var(--color-text);
+    text-decoration: underline;
+}
+
+.dossier-model-link:focus-visible {
+    border-radius: 4px;
+    outline: 2px solid var(--color-accent-strong);
+    outline-offset: 3px;
+}
+
 .section-heading-inline {
     display: flex;
     align-items: flex-end;
@@ -1825,15 +1846,23 @@ html[lang="he"] .hero-title-suffix {
     object-fit: contain;
 }
 
-.media-lightbox.is-vector-preview::before {
-    content: "";
-    display: block;
+.media-lightbox-vector {
+    display: none;
     width: min(78vw, 460px);
+    max-height: 72vh;
     height: min(72vh, 640px);
     background-color: var(--color-accent);
-    -webkit-mask: var(--media-preview-mask) center / contain no-repeat;
-    mask: var(--media-preview-mask) center / contain no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
     justify-self: center;
+}
+
+.media-lightbox.is-vector-preview .media-lightbox-vector {
+    display: block;
 }
 
 .media-lightbox.is-vector-preview img {
