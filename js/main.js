@@ -2071,6 +2071,14 @@ function getMediaMeaningRank(entry) {
     return groupIndex === -1 ? mediaMeaningGroups.length - 1 : groupIndex;
 }
 
+function getMediaMeaningSubgroupRank(entry, groupRank) {
+    if (groupRank !== 0) return 0;
+    const searchable = [entry.id, entry.src, ...Object.values(entry.title || {})]
+        .join(" ")
+        .toLowerCase();
+    return /fat[\s-]?mom/.test(searchable) ? 1 : 0;
+}
+
 function getCharacterName(character, language) {
     return localize(character.name, language);
 }
@@ -2700,6 +2708,10 @@ function renderMedia() {
         const meaningRankDifference = aMeaningRank - bMeaningRank;
         if (meaningRankDifference) return meaningRankDifference;
         if (aMeaningRank < mediaMeaningGroups.length - 1) {
+            const subgroupDifference =
+                getMediaMeaningSubgroupRank(a, aMeaningRank) -
+                getMediaMeaningSubgroupRank(b, bMeaningRank);
+            if (subgroupDifference) return subgroupDifference;
             const titleOrder = localize(a.title).localeCompare(
                 localize(b.title),
                 currentLanguage,

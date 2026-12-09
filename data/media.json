@@ -1750,12 +1750,18 @@
     "category": "memes",
     "src": "media/memes/DO YOU FEEL PATACHNOSSTY.png",
     "title": {
-      "en": "DO YOU FEEL PATACHNOSŞTY",
-      "ru": "ЧУВСТВУЕШЬ ПАТАЧНОСÇTY"
+      "en": "DO YOU FEEL? PATACHNOSŞTY",
+      "ru": "ЧУВСТВУЕШЬ? ПАТАЧНОСÇTY",
+      "es": "¿SIENTES? PATACHNOSŞTY",
+      "uk": "ВІДЧУВАЄШ? ПАТАЧНОСÇTY",
+      "he": "את/ה מרגיש/ה? PATACHNOSŞTY"
     },
     "alt": {
-      "en": "DO YOU FEEL PATACHNOSŞTY",
-      "ru": "ЧУВСТВУЕШЬ ПАТАЧНОСÇTY"
+      "en": "DO YOU FEEL? PATACHNOSŞTY",
+      "ru": "ЧУВСТВУЕШЬ? ПАТАЧНОСÇTY",
+      "es": "¿SIENTES? PATACHNOSŞTY",
+      "uk": "ВІДЧУВАЄШ? ПАТАЧНОСÇTY",
+      "he": "את/ה מרגיש/ה? PATACHNOSŞTY"
     }
   },
   {
@@ -1874,6 +1880,25 @@
     "alt": {
       "en": "P.ATACK.A.",
       "ru": "P.ATACK.A."
+    }
+  },
+  {
+    "id": "memes-patachnocctv",
+    "category": "memes",
+    "src": "media/memes/patachnoCCTV.jpeg",
+    "title": {
+      "en": "Patachno CCTV",
+      "ru": "Патачно CCTV",
+      "es": "CCTV de Patachno",
+      "uk": "Патачно CCTV",
+      "he": "מצלמת אבטחה של פטאצ'נו"
+    },
+    "alt": {
+      "en": "Patachno CCTV",
+      "ru": "Патачно CCTV",
+      "es": "CCTV de Patachno",
+      "uk": "Патачно CCTV",
+      "he": "מצלמת אבטחה של פטאצ'נו"
     }
   },
   {
