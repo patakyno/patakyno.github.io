@@ -1757,8 +1757,10 @@ html[lang="he"] .hero-title-suffix {
     border: 1px solid var(--color-line);
     border-radius: 20px;
     color: var(--color-text);
-    background: rgba(8, 10, 14, 0.96);
+    background: var(--glass-bg);
     box-shadow: var(--shadow-card);
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    backdrop-filter: blur(var(--glass-blur));
     animation: media-preview-enter 180ms ease-out both;
 }
 

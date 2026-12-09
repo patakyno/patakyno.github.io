@@ -1419,7 +1419,6 @@ const characters = [
         id: "pataka",
         name: { en: "Pataka", ru: "Патака" },
         country: "patakyno",
-        countryLabel: { en: "Patakyno", ru: "Патакино" },
         role: { en: "President of Patakyno", ru: "Президент Патакино" },
         birthDate: { en: "September 7, 2004", ru: "7 сентября 2004 года" },
         birthPlace: { en: "Las Piedras, Uruguay", ru: "Лас-Пьедрас, Уругвай" },
@@ -1481,7 +1480,6 @@ const characters = [
         id: "petus",
         name: { en: "Petus", ru: "Петус" },
         country: "patakia",
-        countryLabel: { en: "UP", ru: "ОП" },
         role: { en: "Head of United Patakia", ru: "Глава Объединения Патакия" },
         birthDate: { en: "January 12, 2006", ru: "12 января 2006 года" },
         birthPlace: { en: "New Jersey, USA", ru: "Нью-Джерси, США" },
@@ -1653,7 +1651,6 @@ const characters = [
         id: "cellophane",
         name: { en: "Cellophane", ru: "Целлофан" },
         country: "patakyno",
-        countryLabel: { en: "Patakyno", ru: "Патакино" },
         role: { en: "Press rabbit of Patakyno", ru: "Пресс-кролик Патакино" },
         birthDate: { en: "Not recorded", ru: "Не указана" },
         birthPlace: { en: "Kunitsyno, Kameshkovo District", ru: "Куницыно, Камешковский район" },
@@ -1820,8 +1817,8 @@ function getAlias(character, language) {
     return localize(character.alias, language);
 }
 
-function getCharacterCountryName(character, country, language) {
-    return localize(character.countryLabel, language) || localize(country, language);
+function getCharacterCountryName(country, language) {
+    return localize(country, language);
 }
 
 function openImagePreview(image) {
@@ -2162,7 +2159,7 @@ function renderCharacterGrid() {
         button.type = "button";
         button.dataset.characterId = character.id;
         button.setAttribute("aria-pressed", String(character.id === selectedCharacterId));
-        button.setAttribute("aria-label", `${getCharacterName(character, currentLanguage)} — ${getCharacterCountryName(character, country, currentLanguage)}`);
+        button.setAttribute("aria-label", `${getCharacterName(character, currentLanguage)} — ${getCharacterCountryName(country, currentLanguage)}`);
         if (character.id === selectedCharacterId) button.classList.add("is-selected");
 
         const portrait = document.createElement("span");
@@ -2195,7 +2192,7 @@ function renderCharacterGrid() {
         if (countryFlagImage) applyCountryFlagSizing(countryFlag, countryFlagImage);
         region.append(countryFlag);
         const regionName = document.createElement("span");
-        regionName.textContent = getCharacterCountryName(character, country, currentLanguage);
+        regionName.textContent = getCharacterCountryName(country, currentLanguage);
         region.append(regionName);
         details.append(name, region);
         button.append(portrait, details);
@@ -2223,7 +2220,7 @@ function renderDossier() {
     const alias = getAlias(character, currentLanguage);
     if (alias) name.append(document.createTextNode(` / ${alias}`));
     role.textContent = localize(character.role) || words.unknownRole;
-    countryName.textContent = getCharacterCountryName(character, country, currentLanguage);
+    countryName.textContent = getCharacterCountryName(country, currentLanguage);
     document.querySelector("#dossier-birth-date").textContent =
         localize(character.birthDate) || words.birthDateUnknown;
     document.querySelector("#dossier-birth-place").textContent =
