@@ -96,17 +96,13 @@ const snowLayer = document.querySelector("#snow-layer");
 const winterClose = document.querySelector("#winter-close");
 const winterAudio = document.querySelector("#xmasforever-audio");
 let winterClickCount = 0;
-let winterAudioStarted = false;
+let winterSnowTimer;
 let winterJoltTimer;
-const maxActiveSnowflakes = 180;
+const maxActiveSnowflakes = 260;
 
-function triggerWinterEffect() {
-    if (!winterOverlay || !snowLayer) return;
-    winterOverlay.hidden = false;
-    winterOverlay.setAttribute("aria-hidden", "false");
-    winterClickCount += 1;
-
-    const flakeBatch = Math.min(4 + winterClickCount * 2, 28);
+function addSnowflakes() {
+    if (!snowLayer) return;
+    const flakeBatch = Math.min(4 + winterClickCount * 4, 52);
     for (let index = 0; index < flakeBatch; index += 1) {
         if (snowLayer.childElementCount >= maxActiveSnowflakes) {
             snowLayer.firstElementChild?.remove();
@@ -121,22 +117,14 @@ function triggerWinterEffect() {
         flake.addEventListener("animationend", () => flake.remove(), { once: true });
         snowLayer.append(flake);
     }
+}
 
-    if (winterAudio && !winterAudioStarted) {
-        winterAudioStarted = true;
-        winterAudio.loop = true;
-        winterAudio.volume = 0.42;
-        try {
-            const playback = winterAudio.play();
-            playback?.catch((error) => {
-                winterAudioStarted = false;
-                console.error("The winter ambient audio could not be played.", error);
-            });
-        } catch (error) {
-            winterAudioStarted = false;
-            console.error("The winter ambient audio could not be played.", error);
-        }
-    }
+function triggerWinterEffect() {
+    if (!winterOverlay || !snowLayer) return;
+    winterOverlay.hidden = false;
+    winterOverlay.setAttribute("aria-hidden", "false");
+    winterClickCount += 1;
+    addSnowflakes();
 
     window.clearTimeout(winterJoltTimer);
     document.body.classList.remove("winter-jolt");
@@ -145,6 +133,23 @@ function triggerWinterEffect() {
     winterJoltTimer = window.setTimeout(() => {
         document.body.classList.remove("winter-jolt");
     }, 420);
+
+    if (!winterSnowTimer) {
+        winterSnowTimer = window.setInterval(addSnowflakes, 900);
+    }
+
+    if (winterAudio && winterAudio.paused) {
+        winterAudio.loop = true;
+        winterAudio.volume = 0.42;
+        try {
+            const playback = winterAudio.play();
+            playback?.catch((error) => {
+                console.error("The winter ambient audio could not be played.", error);
+            });
+        } catch (error) {
+            console.error("The winter ambient audio could not be played.", error);
+        }
+    }
 }
 
 let winterLongPressTimer;
@@ -197,6 +202,12 @@ document.addEventListener("click", (event) => {
     suppressWinterClick = false;
 }, true);
 
+document.addEventListener("click", (event) => {
+    if (winterOverlay?.hidden || !(event.target instanceof Element) ||
+        !event.target.closest("[data-winter-trigger]")) return;
+    triggerWinterEffect();
+});
+
 document.addEventListener("contextmenu", (event) => {
     if (!(event.target instanceof Element) || !event.target.closest("[data-winter-trigger]")) return;
     event.preventDefault();
@@ -215,11 +226,12 @@ winterClose?.addEventListener("click", () => {
     }
     snowLayer?.replaceChildren();
     winterClickCount = 0;
-    winterAudio?.pause();
-    if (winterAudio) winterAudio.currentTime = 0;
-    winterAudioStarted = false;
+    window.clearInterval(winterSnowTimer);
+    winterSnowTimer = undefined;
     window.clearTimeout(winterJoltTimer);
     document.body.classList.remove("winter-jolt");
+    winterAudio?.pause();
+    if (winterAudio) winterAudio.currentTime = 0;
 });
 
 const dossierFlag = document.querySelector("#dossier-flag");

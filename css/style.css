@@ -2509,7 +2509,7 @@ td {
     backdrop-filter: blur(10px);
 }
 
-body.winter-jolt main {
+.winter-jolt main {
     animation: winter-jolt 380ms ease-out;
     transform-origin: center top;
 }
@@ -2520,6 +2520,8 @@ body.winter-jolt main {
     56% { transform: scale(1.008) translateX(-4px); }
     78% { transform: scale(1.004) translateX(2px); }
 }
+
+
 
 .breach-reveal {
     position: fixed;
