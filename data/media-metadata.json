@@ -567,23 +567,115 @@
   },
   {
     "id": "other-rabbit-grove-screenshot",
-    "category": "other",
-    "src": "media/other/RabbitGrove.png",
+    "category": "branding",
+    "src": "media/branding/RabbitGrove.png",
     "title": { "en": "Rabbit Grove · Roblox", "ru": "Rabbit Grove · Roblox", "es": "Rabbit Grove · Roblox", "uk": "Rabbit Grove · Roblox", "he": "Rabbit Grove · Roblox" },
     "alt": { "en": "Rabbit Grove game environment in Roblox", "ru": "Игровая локация Rabbit Grove в Roblox", "es": "Entorno del juego Rabbit Grove en Roblox", "uk": "Ігрова локація Rabbit Grove у Roblox", "he": "סביבת המשחק Rabbit Grove ב־Roblox" }
   },
   {
     "id": "other-rabbit-grove-logo",
-    "category": "other",
-    "src": "media/other/rabbitgrovelogo.png",
+    "category": "branding",
+    "src": "media/branding/rabbitgrovelogo.png",
     "title": { "en": "Rabbit Grove logo", "ru": "Логотип Rabbit Grove", "es": "Logotipo de Rabbit Grove", "uk": "Логотип Rabbit Grove", "he": "הלוגו של Rabbit Grove" },
     "alt": { "en": "Rabbit Grove project logo", "ru": "Логотип проекта Rabbit Grove", "es": "Logotipo del proyecto Rabbit Grove", "uk": "Логотип проєкту Rabbit Grove", "he": "לוגו פרויקט Rabbit Grove" }
   },
   {
     "id": "other-patakyno-troll-tower-logo",
-    "category": "other",
-    "src": "media/other/patakynotrolltowerlogo.png",
+    "category": "branding",
+    "src": "media/branding/patakynotrolltowerlogo.png",
     "title": { "en": "Patakyno Troll Tower logo", "ru": "Логотип Patakyno Troll Tower", "es": "Logotipo de Patakyno Troll Tower", "uk": "Логотип Patakyno Troll Tower", "he": "הלוגו של Patakyno Troll Tower" },
     "alt": { "en": "Patakyno Troll Tower project logo", "ru": "Логотип проекта Patakyno Troll Tower", "es": "Logotipo del proyecto Patakyno Troll Tower", "uk": "Логотип проєкту Patakyno Troll Tower", "he": "לוגו פרויקט Patakyno Troll Tower" }
+  },
+  {
+    "id": "other-patakyno-troll-tower",
+    "category": "branding",
+    "src": "media/branding/PatakynoTrollTower.png",
+    "title": { "en": "Patakyno Troll Tower", "ru": "Башня троллей Патакино", "es": "Patakyno Troll Tower", "uk": "Patakyno Troll Tower", "he": "Patakyno Troll Tower" },
+    "alt": { "en": "Patakyno Troll Tower game artwork", "ru": "Иллюстрация игры Patakyno Troll Tower", "es": "Ilustración del juego Patakyno Troll Tower", "uk": "Ілюстрація гри Patakyno Troll Tower", "he": "איור של המשחק Patakyno Troll Tower" }
+  },
+  {
+    "id": "other-pataka-v1-vector",
+    "category": "branding",
+    "src": "media/branding/PatakaV1Vector.svg",
+    "themeTint": true,
+    "title": { "en": "Pataka V1 Vector", "ru": "Вектор Патаки V1", "es": "Vector de Pataka V1", "uk": "Вектор Патаки V1", "he": "וקטור Pataka V1" },
+    "alt": { "en": "Pataka V1 vector artwork tinted with the current character accent", "ru": "Векторная иллюстрация Патаки V1, окрашенная в текущий акцентный цвет персонажа", "es": "Ilustración vectorial de Pataka V1 teñida con el color de acento actual", "uk": "Векторна ілюстрація Патаки V1, забарвлена в поточний акцентний колір персонажа", "he": "איור וקטורי של Pataka V1 בגוון צבע ההדגשה של הדמות הנוכחית" }
+  },
+  {
+    "id": "other-pataka-v2-vector",
+    "category": "branding",
+    "src": "media/branding/PatakaV2Vector.svg",
+    "themeTint": true,
+    "title": { "en": "Pataka V2 Vector", "ru": "Вектор Патаки V2", "es": "Vector de Pataka V2", "uk": "Вектор Патаки V2", "he": "וקטור Pataka V2" },
+    "alt": { "en": "Pataka V2 vector artwork tinted with the current character accent", "ru": "Векторная иллюстрация Патаки V2, окрашенная в текущий акцентный цвет персонажа", "es": "Ilustración vectorial de Pataka V2 teñida con el color de acento actual", "uk": "Векторна ілюстрація Патаки V2, забарвлена в поточний акцентний колір персонажа", "he": "איור וקטורי של Pataka V2 בגוון צבע ההדגשה של הדמות הנוכחית" }
+  },
+  {
+    "id": "other-patakyno-tg2",
+    "category": "branding",
+    "src": "media/branding/PatakynoTG2.png",
+    "title": { "en": "Patakyno TG2", "ru": "Patakyno TG2", "es": "Patakyno TG2", "uk": "Patakyno TG2", "he": "Patakyno TG2" },
+    "alt": { "en": "Patakyno Telegram logo, version 2", "ru": "Логотип Telegram-канала Патакино, версия 2", "es": "Logotipo de Telegram de Patakyno, versión 2", "uk": "Логотип Telegram-каналу Патакино, версія 2", "he": "לוגו הטלגרם של Patakyno, גרסה 2" }
+  },
+  {
+    "id": "other-patakyno-tg3",
+    "category": "branding",
+    "src": "media/branding/PatakynoTG3.png",
+    "title": { "en": "Patakyno TG3", "ru": "Patakyno TG3", "es": "Patakyno TG3", "uk": "Patakyno TG3", "he": "Patakyno TG3" },
+    "alt": { "en": "Patakyno Telegram logo, version 3", "ru": "Логотип Telegram-канала Патакино, версия 3", "es": "Logotipo de Telegram de Patakyno, versión 3", "uk": "Логотип Telegram-каналу Патакино, версія 3", "he": "לוגו הטלגרם של Patakyno, גרסה 3" }
+  },
+  {
+    "id": "other-the-patakyno-times-bot",
+    "category": "branding",
+    "src": "media/branding/ThePatakynoTimesBot.jpg",
+    "title": { "en": "The Patakyno Times Bot", "ru": "Бот The Patakyno Times", "es": "Bot de The Patakyno Times", "uk": "Бот The Patakyno Times", "he": "הבוט של The Patakyno Times" },
+    "alt": { "en": "The Patakyno Times Bot branding image", "ru": "Фирменное изображение бота The Patakyno Times", "es": "Imagen de marca del bot de The Patakyno Times", "uk": "Фірмове зображення бота The Patakyno Times", "he": "תמונת מיתוג של הבוט The Patakyno Times" }
+  },
+  {
+    "id": "other-the-patakyno-times-logo",
+    "category": "branding",
+    "src": "media/branding/ThePatakynoTimesLogo.png",
+    "title": { "en": "The Patakyno Times Logo", "ru": "Логотип The Patakyno Times", "es": "Logotipo de The Patakyno Times", "uk": "Логотип The Patakyno Times", "he": "הלוגו של The Patakyno Times" },
+    "alt": { "en": "The Patakyno Times logo", "ru": "Логотип The Patakyno Times", "es": "Logotipo de The Patakyno Times", "uk": "Логотип The Patakyno Times", "he": "הלוגו של The Patakyno Times" }
+  },
+  {
+    "id": "other-tptbot-thumbnail",
+    "category": "branding",
+    "src": "media/branding/TPTBotThumbnail.png",
+    "title": { "en": "TPT Bot Thumbnail", "ru": "Миниатюра бота TPT", "es": "Miniatura del bot TPT", "uk": "Мініатюра бота TPT", "he": "תמונה ממוזערת של בוט TPT" },
+    "alt": { "en": "The Patakyno Times bot thumbnail", "ru": "Миниатюра бота The Patakyno Times", "es": "Miniatura del bot de The Patakyno Times", "uk": "Мініатюра бота The Patakyno Times", "he": "תמונה ממוזערת של הבוט The Patakyno Times" }
+  },
+  {
+    "id": "other-tptchat",
+    "category": "branding",
+    "src": "media/branding/TPTChat.png",
+    "title": { "en": "TPT Chat", "ru": "Чат TPT", "es": "Chat de TPT", "uk": "Чат TPT", "he": "צ'אט TPT" },
+    "alt": { "en": "The Patakyno Times chat branding image", "ru": "Фирменное изображение чата The Patakyno Times", "es": "Imagen de marca del chat de The Patakyno Times", "uk": "Фірмове зображення чату The Patakyno Times", "he": "תמונת מיתוג של הצ'אט The Patakyno Times" }
+  },
+  {
+    "id": "other-2025-site-background",
+    "category": "other",
+    "src": "media/other/2025SiteBackground.png",
+    "title": {
+      "en": "January 2025 attempt to recreate Pataka's October 2024 angle · old site concept background",
+      "ru": "Попытка января 2025 года воссоздать ракурс Патаки из октября 2024 года · фон старого концепта сайта",
+      "es": "Intento de enero de 2025 de recrear el ángulo de Pataka de octubre de 2024 · fondo del antiguo concepto del sitio",
+      "uk": "Спроба січня 2025 року відтворити ракурс Патаки з жовтня 2024 року · тло старого концепту сайту",
+      "he": "ניסיון מינואר 2025 לשחזר את הזווית של Pataka מאוקטובר 2024 · רקע לקונספט האתר הישן"
+    },
+    "alt": {
+      "en": "January 2025 attempt to recreate Pataka's October 2024 angle, shown with the old site concept background",
+      "ru": "Попытка января 2025 года воссоздать ракурс Патаки из октября 2024 года на фоне старого концепта сайта",
+      "es": "Intento de enero de 2025 de recrear el ángulo de Pataka de octubre de 2024 con el fondo del antiguo concepto del sitio",
+      "uk": "Спроба січня 2025 року відтворити ракурс Патаки з жовтня 2024 року на тлі старого концепту сайту",
+      "he": "ניסיון מינואר 2025 לשחזר את הזווית של Pataka מאוקטובר 2024, עם רקע קונספט האתר הישן"
+    }
+  },
+  {
+    "id": "branding-pataka-vector-face",
+    "category": "branding",
+    "src": "media/branding/PatakaVectorFace.svg",
+    "themeTint": true,
+    "title": { "en": "Pataka Vector Face", "ru": "Векторный портрет Патаки", "es": "Rostro vectorial de Pataka", "uk": "Векторний портрет Патаки", "he": "פנים וקטוריות של Pataka" },
+    "alt": { "en": "Pataka vector face artwork tinted with the current character accent", "ru": "Векторное изображение лица Патаки, окрашенное в текущий акцентный цвет персонажа", "es": "Ilustración vectorial del rostro de Pataka teñida con el color de acento actual", "uk": "Векторне зображення обличчя Патаки, забарвлене в поточний акцентний колір персонажа", "he": "איור וקטורי של פניה של Pataka בגוון צבע ההדגשה של הדמות הנוכחית" }
   }
 ]

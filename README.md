@@ -30,7 +30,7 @@ GitHub Actions builds the media manifest and deploys the site to GitHub Pages wh
 
 ### Images and media
 
-Images are organized by category under `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/`, and `other/`. Project and brand artwork is stored in `media/projects/` and `media/branding/`.
+Images are organized by category under `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/`, `branding/`, and `other/`. Project and brand artwork is stored in `media/projects/` and `media/branding/`.
 
 Add a supported image (`.avif`, `.gif`, `.jpeg`, `.jpg`, `.png`, `.svg`, or `.webp`) to a `media/<category>/` folder. The workflow runs `scripts/build_media_manifest.py` to generate `data/media.json` from the files and `data/media-metadata.json`. Add metadata for an exact file path to provide custom English and Russian titles and alt text. The gallery loads images for the selected category and uses native lazy loading.
 
@@ -58,7 +58,7 @@ GitHub Actions genera el manifiesto multimedia y publica el sitio en GitHub Page
 
 ### Imágenes y medios
 
-Las imágenes están organizadas por categorías en `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/` y `other/`. El material gráfico de proyectos y marca se guarda en `media/projects/` y `media/branding/`.
+Las imágenes están organizadas por categorías en `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/`, `branding/` y `other/`. El material gráfico de proyectos y marca se guarda en `media/projects/` y `media/branding/`.
 
 Añade una imagen compatible (`.avif`, `.gif`, `.jpeg`, `.jpg`, `.png`, `.svg` o `.webp`) a una carpeta `media/<category>/`. El workflow ejecuta `scripts/build_media_manifest.py` para generar `data/media.json` a partir de los archivos y `data/media-metadata.json`. Añade metadatos para la ruta exacta del archivo para personalizar los títulos y textos alternativos en inglés y ruso. La galería carga de forma diferida las imágenes de la categoría seleccionada.
 
@@ -86,7 +86,7 @@ GitHub Actions збирає маніфест медіафайлів і публ�
 
 ### Зображення та медіа
 
-Зображення розміщені за категоріями в `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/` і `other/`. Графіка проєктів і бренду зберігається в `media/projects/` та `media/branding/`.
+Зображення розміщені за категоріями в `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/`, `branding/` і `other/`. Графіка проєктів і бренду зберігається в `media/projects/` та `media/branding/`.
 
 Додайте зображення підтримуваного формату (`.avif`, `.gif`, `.jpeg`, `.jpg`, `.png`, `.svg` або `.webp`) до папки `media/<category>/`. Workflow запускає `scripts/build_media_manifest.py`, який створює `data/media.json` на основі файлів і `data/media-metadata.json`. Щоб задати власні англійські та російські назви й альтернативний текст, додайте метадані для точного шляху до файла. Галерея завантажує зображення вибраної категорії з відкладеним завантаженням браузера.
 
@@ -114,7 +114,7 @@ GitHub Actions собирает манифест медиафайлов и пу�
 
 ### Изображения и медиа
 
-Изображения распределены по категориям в `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/` и `other/`. Графика проектов и бренда хранится в `media/projects/` и `media/branding/`.
+Изображения распределены по категориям в `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/`, `branding/` и `other/`. Графика проектов и бренда хранится в `media/projects/` и `media/branding/`.
 
 Добавьте изображение поддерживаемого формата (`.avif`, `.gif`, `.jpeg`, `.jpg`, `.png`, `.svg` или `.webp`) в папку `media/<category>/`. Workflow запускает `scripts/build_media_manifest.py`, который создаёт `data/media.json` на основе файлов и `data/media-metadata.json`. Чтобы задать собственные английские и русские названия и альтернативный текст, добавьте метаданные для точного пути к файлу. Галерея загружает изображения выбранной категории с отложенной загрузкой браузера.
 
@@ -142,7 +142,7 @@ GitHub Actions בונה את מניפסט המדיה ומפרסם את האתר 
 
 ### תמונות ומדיה
 
-התמונות מאורגנות לפי קטגוריות תחת `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/` ו־`other/`. חומרי גרפיקה של פרויקטים ומותג נשמרים ב־`media/projects/` וב־`media/branding/`.
+התמונות מאורגנות לפי קטגוריות תחת `media/`: `characters/`, `memes/`, `screenshots/`, `places/`, `flags/`, `branding/` ו־`other/`. חומרי גרפיקה של פרויקטים ומותג נשמרים ב־`media/projects/` וב־`media/branding/`.
 
 הוסיפו תמונה בפורמט נתמך (`.avif`, `.gif`, `.jpeg`, `.jpg`, `.png`, `.svg` או `.webp`) לתיקייה `media/<category>/`. ה־workflow מפעיל את `scripts/build_media_manifest.py` כדי ליצור את `data/media.json` מהקבצים ומ־`data/media-metadata.json`. כדי להגדיר כותרות וטקסט חלופי מותאמים באנגלית וברוסית, הוסיפו מטא־נתונים עבור הנתיב המדויק של הקובץ. הגלריה טוענת את תמונות הקטגוריה שנבחרה בטעינה מושהית.
 

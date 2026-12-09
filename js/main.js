@@ -81,6 +81,7 @@ const translations = {
         mediaCategoryScreenshots: "Screenshots",
         mediaCategoryPlaces: "Places",
         mediaCategoryFlags: "Flags",
+        mediaCategoryBranding: "Branding",
         mediaCategoryOther: "Other",
         mediaSortLabel: "Media sorting",
         mediaSortAlphabetical: "Sort alphabetically",
@@ -222,6 +223,7 @@ const translations = {
         mediaCategoryScreenshots: "Скриншоты",
         mediaCategoryPlaces: "Места",
         mediaCategoryFlags: "Флаги",
+        mediaCategoryBranding: "Брендинг",
         mediaCategoryOther: "Другое",
         mediaSortLabel: "Сортировка медиа",
         mediaSortAlphabetical: "Сортировать по алфавиту",
@@ -363,6 +365,7 @@ const translations = {
         mediaCategoryScreenshots: "Capturas",
         mediaCategoryPlaces: "Lugares",
         mediaCategoryFlags: "Banderas",
+        mediaCategoryBranding: "Marca",
         mediaCategoryOther: "Otros",
         mediaSortLabel: "Orden del archivo",
         mediaSortAlphabetical: "Ordenar alfabéticamente",
@@ -504,6 +507,7 @@ const translations = {
         mediaCategoryScreenshots: "Знімки екрана",
         mediaCategoryPlaces: "Місця",
         mediaCategoryFlags: "Прапори",
+        mediaCategoryBranding: "Брендинг",
         mediaCategoryOther: "Інше",
         mediaSortLabel: "Сортування медіа",
         mediaSortAlphabetical: "Сортувати за абеткою",
@@ -645,6 +649,7 @@ const translations = {
         mediaCategoryScreenshots: "צילומי מסך",
         mediaCategoryPlaces: "מקומות",
         mediaCategoryFlags: "דגלים",
+        mediaCategoryBranding: "מיתוג",
         mediaCategoryOther: "אחר",
         mediaSortLabel: "מיון מדיה",
         mediaSortAlphabetical: "מיון לפי האלפבית",
@@ -1237,7 +1242,7 @@ const chronicleEntries = [
             ru: "Создаётся телеграм-канал Патакино."
         },
         images: [{
-            src: "media/other/PatakynoTG3.png",
+            src: "media/branding/PatakynoTG3.png",
             label: { en: "Patakyno Telegram channel avatar", ru: "Аватарка Telegram-канала Патакино", es: "Avatar del canal de Telegram de Patakyno", uk: "Аватарка Telegram-каналу Патакіно", he: "תמונת ערוץ הטלגרם של Patakyno" },
             alt: { en: "Patakyno Telegram channel avatar", ru: "Аватарка Telegram-канала Патакино", es: "Avatar del canal de Telegram de Patakyno", uk: "Аватарка Telegram-каналу Патакіно", he: "תמונת ערוץ הטלגרם של Patakyno" },
             fit: "contain"
@@ -1332,7 +1337,7 @@ const chronicleEntries = [
             ru: "В Roblox выходит плейс Patakyno Troll Tower."
         },
         images: [{
-            src: "media/other/PatakynoTrollTower.png",
+            src: "media/branding/PatakynoTrollTower.png",
             label: { en: "Patakyno Troll Tower", ru: "Patakyno Troll Tower" },
             alt: { en: "Patakyno Troll Tower image", ru: "Изображение Patakyno Troll Tower" },
             fit: "contain"
@@ -1350,7 +1355,7 @@ const chronicleEntries = [
             ru: "Создаётся телеграм-канал The Patakyno Times."
         },
         images: [{
-            src: "media/other/ThePatakynoTimesLogo.png",
+            src: "media/branding/ThePatakynoTimesLogo.png",
             label: { en: "The Patakyno Times logo", ru: "Логотип The Patakyno Times" },
             alt: { en: "The Patakyno Times logo", ru: "Логотип The Patakyno Times" },
             fit: "contain"
@@ -1437,7 +1442,7 @@ const chronicleEntries = [
             he: "הפיתוח החל ב־7–8 בדצמבר 2025, ו־Rabbit Grove יצא לאור ב־Roblox ב־8 בפברואר 2026."
         },
         images: [{
-            src: "media/other/RabbitGrove.png",
+            src: "media/branding/RabbitGrove.png",
             label: {
                 en: "Rabbit Grove",
                 ru: "Rabbit Grove",
@@ -1933,6 +1938,7 @@ const mediaCategoryOrder = new Map([
     "characters",
     "flags",
     "other",
+    "branding",
     "memes",
     "screenshots",
     "places"
@@ -1962,8 +1968,16 @@ function getCharacterCountryName(country, language) {
 function openImagePreview(image) {
     if (!mediaLightbox || !mediaLightboxImage || !mediaLightboxCaption) return;
     const caption = image.closest("figure")?.querySelector("figcaption");
-    mediaLightboxImage.src = image.currentSrc || image.src;
-    mediaLightboxImage.alt = image.alt;
+    const previewSource = image.dataset.previewSrc || image.currentSrc || image.src;
+    const isVectorTint = image.classList.contains("media-vector-tint");
+    mediaLightbox.classList.toggle("is-vector-preview", isVectorTint);
+    if (isVectorTint) {
+        mediaLightbox.style.setProperty("--media-preview-mask", `url("${previewSource}")`);
+    } else {
+        mediaLightbox.style.removeProperty("--media-preview-mask");
+    }
+    mediaLightboxImage.src = previewSource;
+    mediaLightboxImage.alt = image.dataset.previewAlt || image.alt;
     mediaLightboxCaption.textContent =
         caption?.querySelector("span")?.textContent || caption?.textContent || "";
     if (!mediaLightbox.open) mediaLightbox.showModal();
@@ -1971,14 +1985,15 @@ function openImagePreview(image) {
 
 function handleImagePreviewClick(event) {
     const target = event.target;
-    const image = target instanceof HTMLImageElement
+    const previewTarget = target instanceof HTMLImageElement
         ? target
         : target instanceof Element
-            ? target.closest(".chronicle-winter-image-trigger")?.querySelector("img")
+            ? target.closest(".media-vector-tint") ||
+                target.closest(".chronicle-winter-image-trigger")?.querySelector("img")
             : null;
-    if (!image) return;
+    if (!previewTarget) return;
     event.preventDefault();
-    openImagePreview(image);
+    openImagePreview(previewTarget);
 }
 
 function createCountryFlag(country, language, flag = document.createElement("span"), imageSource = country.image) {
@@ -2478,7 +2493,7 @@ function renderBiography(container, text, highlights = []) {
 function renderMediaFilters() {
     if (!mediaFilters) return;
     const words = translations[currentLanguage];
-    const categoryKeys = ["characters", "memes", "screenshots", "places", "flags", "other"];
+    const categoryKeys = ["characters", "memes", "screenshots", "places", "flags", "branding", "other"];
     const filters = [["all", words.mediaAllCategory], ...categoryKeys.map((category) => [
         category,
         words[`mediaCategory${category[0].toUpperCase()}${category.slice(1)}`] || category
@@ -2558,27 +2573,41 @@ function renderMedia() {
             imageTarget = link;
         }
 
-        const image = document.createElement("img");
-        image.src = entry.src;
         const mediaTitle = localize(entry.title);
         const mediaAlt = localize(entry.alt);
-        image.alt = currentLanguage !== "en" && mediaAlt === entry.alt.en
+        const previewAlt = currentLanguage !== "en" && mediaAlt === entry.alt.en
             ? `${words.mediaPreviewLabel}: ${mediaTitle}`
             : mediaAlt;
-        image.loading = "lazy";
-        image.decoding = "async";
-        image.tabIndex = 0;
-        image.setAttribute("role", "button");
-        image.setAttribute("aria-label", `${words.mediaPreviewLabel}: ${image.alt}`);
-        imageTarget.append(image);
+        if (entry.themeTint) {
+            const vector = document.createElement("span");
+            vector.className = "media-vector-tint";
+            vector.style.maskImage = `url("${entry.src}")`;
+            vector.style.webkitMaskImage = `url("${entry.src}")`;
+            vector.dataset.previewSrc = entry.src;
+            vector.dataset.previewAlt = previewAlt;
+            vector.tabIndex = 0;
+            vector.setAttribute("role", "button");
+            vector.setAttribute("aria-label", `${words.mediaPreviewLabel}: ${previewAlt}`);
+            imageTarget.append(vector);
+        } else {
+            const image = document.createElement("img");
+            image.src = entry.src;
+            image.alt = previewAlt;
+            image.loading = "lazy";
+            image.decoding = "async";
+            image.tabIndex = 0;
+            image.setAttribute("role", "button");
+            image.setAttribute("aria-label", `${words.mediaPreviewLabel}: ${image.alt}`);
+            imageTarget.append(image);
 
-        image.addEventListener("error", () => {
-            image.hidden = true;
-            const fallback = document.createElement("span");
-            fallback.className = "media-fallback";
-            fallback.textContent = translations[currentLanguage].mediaUnavailable;
-            imageTarget.append(fallback);
-        }, { once: true });
+            image.addEventListener("error", () => {
+                image.hidden = true;
+                const fallback = document.createElement("span");
+                fallback.className = "media-fallback";
+                fallback.textContent = translations[currentLanguage].mediaUnavailable;
+                imageTarget.append(fallback);
+            }, { once: true });
+        }
 
         const caption = document.createElement("figcaption");
         const title = document.createElement("span");
@@ -2767,7 +2796,8 @@ languageButtons.forEach((button) => {
 mediaGrid?.addEventListener("click", handleImagePreviewClick);
 chronicleTimeline?.addEventListener("click", handleImagePreviewClick);
 const handleImagePreviewKeydown = (event) => {
-    if (!(event.target instanceof HTMLImageElement) || event.target.tabIndex !== 0 ||
+    if (!(event.target instanceof HTMLElement) || event.target.tabIndex !== 0 ||
+        (!(event.target instanceof HTMLImageElement) && !event.target.classList.contains("media-vector-tint")) ||
         (event.key !== "Enter" && event.key !== " ")) return;
     event.preventDefault();
     openImagePreview(event.target);
