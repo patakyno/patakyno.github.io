@@ -2855,5 +2855,26 @@
     "src": "media/other/PatakynoTrollTower.png",
     "title": { "en": "Patakyno Troll Tower", "ru": "Башня троллей Патакино" },
     "alt": { "en": "Patakyno Troll Tower", "ru": "Башня троллей Патакино" }
+  },
+  {
+    "id": "other-rabbit-grove-screenshot",
+    "category": "other",
+    "src": "media/other/RabbitGrove.png",
+    "title": { "en": "Rabbit Grove · Roblox", "ru": "Rabbit Grove · Roblox", "es": "Rabbit Grove · Roblox", "uk": "Rabbit Grove · Roblox", "he": "Rabbit Grove · Roblox" },
+    "alt": { "en": "Rabbit Grove game environment in Roblox", "ru": "Игровая локация Rabbit Grove в Roblox", "es": "Entorno del juego Rabbit Grove en Roblox", "uk": "Ігрова локація Rabbit Grove у Roblox", "he": "סביבת המשחק Rabbit Grove ב־Roblox" }
+  },
+  {
+    "id": "other-rabbit-grove-logo",
+    "category": "other",
+    "src": "media/other/rabbitgrovelogo.png",
+    "title": { "en": "Rabbit Grove logo", "ru": "Логотип Rabbit Grove", "es": "Logotipo de Rabbit Grove", "uk": "Логотип Rabbit Grove", "he": "הלוגו של Rabbit Grove" },
+    "alt": { "en": "Rabbit Grove project logo", "ru": "Логотип проекта Rabbit Grove", "es": "Logotipo del proyecto Rabbit Grove", "uk": "Логотип проєкту Rabbit Grove", "he": "לוגו פרויקט Rabbit Grove" }
+  },
+  {
+    "id": "other-patakyno-troll-tower-logo",
+    "category": "other",
+    "src": "media/other/patakynotrolltowerlogo.png",
+    "title": { "en": "Patakyno Troll Tower logo", "ru": "Логотип Patakyno Troll Tower", "es": "Logotipo de Patakyno Troll Tower", "uk": "Логотип Patakyno Troll Tower", "he": "הלוגו של Patakyno Troll Tower" },
+    "alt": { "en": "Patakyno Troll Tower project logo", "ru": "Логотип проекта Patakyno Troll Tower", "es": "Logotipo del proyecto Patakyno Troll Tower", "uk": "Логотип проєкту Patakyno Troll Tower", "he": "לוגו פרויקט Patakyno Troll Tower" }
   }
 ]

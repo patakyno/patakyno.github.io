@@ -104,8 +104,11 @@ const translations = {
         timesDescription: "Automatically generated AI news from the Patakyno Universe.",
         gameDescription: "A game project in the Patakyno Universe.",
         jeraldAcDescription: "Jerald's auto clicker project.",
+        trollTowerProjectDescription: "Explore Patakyno Troll Tower on Roblox.",
+        rabbitGroveProjectDescription: "Explore Rabbit Grove on Roblox.",
         followTelegram: "Follow on Telegram",
         openRepository: "Open repository",
+        openRoblox: "Play on Roblox",
         contactEyebrow: "06 / CONTACT",
         contactTitle: "Stay in touch.",
         socialLinksLabel: "Social media links",
@@ -242,8 +245,11 @@ const translations = {
         timesDescription: "Автоматически генерируемые нейроновости Патакино.",
         gameDescription: "Игровой проект во вселенной Патакино.",
         jeraldAcDescription: "Проект автокликера Джеральда.",
+        trollTowerProjectDescription: "Исследуйте Patakyno Troll Tower в Roblox.",
+        rabbitGroveProjectDescription: "Исследуйте Rabbit Grove в Roblox.",
         followTelegram: "Канал в Telegram",
         openRepository: "Открыть репозиторий",
+        openRoblox: "Играть в Roblox",
         contactEyebrow: "06 / СВЯЗЬ",
         contactTitle: "Остаёмся на связи.",
         socialLinksLabel: "Ссылки на соцсети",
@@ -380,8 +386,11 @@ const translations = {
         timesDescription: "Noticias de IA generadas automáticamente sobre el universo de Patakyno.",
         gameDescription: "Un proyecto de juego del universo de Patakyno.",
         jeraldAcDescription: "Proyecto de autoclicker de Jerald.",
+        trollTowerProjectDescription: "Explora Patakyno Troll Tower en Roblox.",
+        rabbitGroveProjectDescription: "Explora Rabbit Grove en Roblox.",
         followTelegram: "Seguir en Telegram",
         openRepository: "Abrir repositorio",
+        openRoblox: "Jugar en Roblox",
         contactEyebrow: "06 / CONTACTO",
         contactTitle: "Sigamos en contacto.",
         socialLinksLabel: "Enlaces a redes sociales",
@@ -518,8 +527,11 @@ const translations = {
         timesDescription: "Автоматично створені ШІ-новини про всесвіт Патакіно.",
         gameDescription: "Ігровий проєкт у всесвіті Патакіно.",
         jeraldAcDescription: "Проєкт автоклікера Джеральда.",
+        trollTowerProjectDescription: "Досліджуйте Patakyno Troll Tower у Roblox.",
+        rabbitGroveProjectDescription: "Досліджуйте Rabbit Grove у Roblox.",
         followTelegram: "Стежити в Telegram",
         openRepository: "Відкрити репозиторій",
+        openRoblox: "Грати в Roblox",
         contactEyebrow: "06 / КОНТАКТИ",
         contactTitle: "Будьмо на зв'язку.",
         socialLinksLabel: "Посилання на соціальні мережі",
@@ -656,8 +668,11 @@ const translations = {
         timesDescription: "חדשות AI שנוצרות אוטומטית על היקום של פטאקינו.",
         gameDescription: "פרויקט משחק ביקום של פטאקינו.",
         jeraldAcDescription: "פרויקט autoclicker של ג'רלד.",
+        trollTowerProjectDescription: "גלו את Patakyno Troll Tower ב־Roblox.",
+        rabbitGroveProjectDescription: "גלו את Rabbit Grove ב־Roblox.",
         followTelegram: "מעקב ב-Telegram",
         openRepository: "פתיחת המאגר",
+        openRoblox: "משחק ב־Roblox",
         contactEyebrow: "06 / יצירת קשר",
         contactTitle: "נשארים בקשר.",
         socialLinksLabel: "קישורים לרשתות חברתיות",
@@ -1370,6 +1385,57 @@ const chronicleEntries = [
             en: "Pedro's father appears in the lore only.",
             ru: "Отец Педро появляется только в лоре."
         }
+    },
+    {
+        date: {
+            en: "February 8, 2026",
+            ru: "8 февраля 2026",
+            es: "8 de febrero de 2026",
+            uk: "8 лютого 2026",
+            he: "8 בפברואר 2026"
+        },
+        title: {
+            en: "Rabbit Grove launches",
+            ru: "Выходит Rabbit Grove",
+            es: "Se lanza Rabbit Grove",
+            uk: "Виходить Rabbit Grove",
+            he: "Rabbit Grove יוצא לאור"
+        },
+        description: {
+            en: "Development began on December 7–8, 2025, and Rabbit Grove was released on Roblox on February 8, 2026.",
+            ru: "Разработка началась 7–8 декабря 2025 года, а 8 февраля 2026 года Rabbit Grove вышла в Roblox.",
+            es: "El desarrollo comenzó el 7 y 8 de diciembre de 2025, y Rabbit Grove se lanzó en Roblox el 8 de febrero de 2026.",
+            uk: "Розробка почалася 7–8 грудня 2025 року, а 8 лютого 2026 року Rabbit Grove вийшла в Roblox.",
+            he: "הפיתוח החל ב־7–8 בדצמבר 2025, ו־Rabbit Grove יצא לאור ב־Roblox ב־8 בפברואר 2026."
+        },
+        images: [{
+            src: "media/other/RabbitGrove.png",
+            label: {
+                en: "Rabbit Grove",
+                ru: "Rabbit Grove",
+                es: "Rabbit Grove",
+                uk: "Rabbit Grove",
+                he: "Rabbit Grove"
+            },
+            alt: {
+                en: "Rabbit Grove in Roblox",
+                ru: "Rabbit Grove в Roblox",
+                es: "Rabbit Grove en Roblox",
+                uk: "Rabbit Grove у Roblox",
+                he: "Rabbit Grove ב־Roblox"
+            },
+            fit: "contain"
+        }],
+        links: [{
+            href: "https://www.roblox.com/games/81738708489779",
+            label: {
+                en: "Play Rabbit Grove on Roblox",
+                ru: "Играть в Rabbit Grove в Roblox",
+                es: "Jugar a Rabbit Grove en Roblox",
+                uk: "Грати в Rabbit Grove у Roblox",
+                he: "משחק ב־Rabbit Grove ב־Roblox"
+            }
+        }]
     },
     {
         date: { en: "May 29, 2026", ru: "29 мая 2026" },
