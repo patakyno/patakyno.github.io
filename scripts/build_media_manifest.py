@@ -57,40 +57,44 @@ def main():
 
     generated_entries = []
     seen_ids = {entry.get("id") for entry in external_entries}
-    for image_path in sorted(MEDIA_ROOT.glob("*/*")):
-        if not image_path.is_file() or image_path.suffix.lower() not in IMAGE_EXTENSIONS:
+    for category_path in sorted(MEDIA_ROOT.iterdir()):
+        if not category_path.is_dir():
             continue
 
-        source = image_path.relative_to(ROOT).as_posix()
-        category = image_path.parent.name
-        entry = custom_entries.get(source)
-        if entry:
-            generated = dict(entry)
-        else:
-            label = humanize(image_path.name)
-            slug = slugify(image_path.name)
-            fallback_slug = hashlib.sha1(source.encode("utf-8")).hexdigest()[:8]
-            identifier = f"{category}-{slug or fallback_slug}"
-            if identifier in seen_ids:
-                raise ValueError(f"Duplicate media id generated for {source}: {identifier}")
-            generated = {
-                "id": identifier,
-                "category": category,
-                "src": source,
-                "title": {"en": label, "ru": label},
-                "alt": {"en": label, "ru": label},
-            }
+        for image_path in sorted(category_path.iterdir()):
+            if not image_path.is_file() or not image_path.name.lower().endswith(tuple(IMAGE_EXTENSIONS)):
+                continue
 
-        identifier = generated.get("id")
-        if not identifier or identifier in seen_ids:
-            raise ValueError(f"Missing or duplicate media id for {source}: {identifier}")
-        if generated.get("category") != category or generated.get("src") != source:
-            raise ValueError(f"Metadata category/source must match the folder for {source}")
-        if not all(generated.get(key, {}).get(language) for key in ("title", "alt") for language in ("en", "ru")):
-            raise ValueError(f"English and Russian title/alt are required for {source}")
+            source = image_path.relative_to(ROOT).as_posix()
+            category = image_path.parent.name
+            entry = custom_entries.get(source)
+            if entry:
+                generated = dict(entry)
+            else:
+                label = humanize(image_path.name)
+                slug = slugify(image_path.name)
+                fallback_slug = hashlib.sha1(source.encode("utf-8")).hexdigest()[:8]
+                identifier = f"{category}-{slug or fallback_slug}"
+                if identifier in seen_ids:
+                    raise ValueError(f"Duplicate media id generated for {source}: {identifier}")
+                generated = {
+                    "id": identifier,
+                    "category": category,
+                    "src": source,
+                    "title": {"en": label, "ru": label},
+                    "alt": {"en": label, "ru": label},
+                }
 
-        seen_ids.add(identifier)
-        generated_entries.append(generated)
+            identifier = generated.get("id")
+            if not identifier or identifier in seen_ids:
+                raise ValueError(f"Missing or duplicate media id for {source}: {identifier}")
+            if generated.get("category") != category or generated.get("src") != source:
+                raise ValueError(f"Metadata category/source must match the folder for {source}")
+            if not all(generated.get(key, {}).get(language) for key in ("title", "alt") for language in ("en", "ru")):
+                raise ValueError(f"English and Russian title/alt are required for {source}")
+
+            seen_ids.add(identifier)
+            generated_entries.append(generated)
 
     OUTPUT_PATH.write_text(
         json.dumps(external_entries + generated_entries, ensure_ascii=False, indent=2) + "\n",

@@ -114,11 +114,23 @@
     "alt": { "en": "Earlier portrait of Pataka", "ru": "Прежний портрет Патаки" }
   },
   {
-    "id": "character-black-rabbit-green-scarf",
+    "id": "characters-pedro-green-scarf",
     "category": "characters",
     "src": "media/characters/....png",
-    "title": { "en": "Black rabbit with a green scarf", "ru": "Чёрный кролик в зелёном шарфе" },
-    "alt": { "en": "Black rabbit character sprite wearing a green scarf", "ru": "Спрайт чёрного персонажа-кролика в зелёном шарфе" }
+    "title": {
+      "en": "Pedro · green scarf sprite",
+      "ru": "Педро · спрайт с зелёным шарфом",
+      "es": "Pedro · sprite con bufanda verde",
+      "uk": "Педро · спрайт із зеленим шарфом",
+      "he": "Pedro · ספרייט עם צעיף ירוק"
+    },
+    "alt": {
+      "en": "Pedro character sprite wearing a green scarf",
+      "ru": "Спрайт Педро в зелёном шарфе",
+      "es": "Sprite del personaje Pedro con bufanda verde",
+      "uk": "Спрайт персонажа Педро із зеленим шарфом",
+      "he": "ספרייט של Pedro עם צעיף ירוק"
+    }
   },
   {
     "id": "patakyno-flag",
@@ -714,6 +726,25 @@
       "es": "Pan con Pataka",
       "uk": "Хліб із Патакою",
       "he": "לחם עם Pataka"
+    }
+  },
+  {
+    "id": "other-patakusin-hookah",
+    "category": "memes",
+    "src": "media/memes/PatakusinHookah.jpg",
+    "title": {
+      "en": "Patakusin Shuba with a hookah",
+      "ru": "Патакусин Шуба с кальяном",
+      "es": "Patakusin Shuba con una cachimba",
+      "uk": "Патакусін Шуба з кальяном",
+      "he": "Patakusin Shuba עם נרגילה"
+    },
+    "alt": {
+      "en": "Patakusin Shuba smoking a hookah",
+      "ru": "Патакусин Шуба курит кальян",
+      "es": "Patakusin Shuba fumando una cachimba",
+      "uk": "Патакусін Шуба курить кальян",
+      "he": "Patakusin Shuba מעשן נרגילה"
     }
   },
   {

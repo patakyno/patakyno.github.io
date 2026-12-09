@@ -250,6 +250,25 @@
     }
   },
   {
+    "id": "characters-pedro-green-scarf",
+    "category": "characters",
+    "src": "media/characters/....png",
+    "title": {
+      "en": "Pedro · green scarf sprite",
+      "ru": "Педро · спрайт с зелёным шарфом",
+      "es": "Pedro · sprite con bufanda verde",
+      "uk": "Педро · спрайт із зеленим шарфом",
+      "he": "Pedro · ספרייט עם צעיף ירוק"
+    },
+    "alt": {
+      "en": "Pedro character sprite wearing a green scarf",
+      "ru": "Спрайт Педро в зелёном шарфе",
+      "es": "Sprite del personaje Pedro con bufanda verde",
+      "uk": "Спрайт персонажа Педро із зеленим шарфом",
+      "he": "ספרייט של Pedro עם צעיף ירוק"
+    }
+  },
+  {
     "id": "cellophane",
     "category": "characters",
     "src": "media/characters/Cellophane.png",
@@ -1962,6 +1981,25 @@
     }
   },
   {
+    "id": "other-patakusin-hookah",
+    "category": "memes",
+    "src": "media/memes/PatakusinHookah.jpg",
+    "title": {
+      "en": "Patakusin Shuba with a hookah",
+      "ru": "Патакусин Шуба с кальяном",
+      "es": "Patakusin Shuba con una cachimba",
+      "uk": "Патакусін Шуба з кальяном",
+      "he": "Patakusin Shuba עם נרגילה"
+    },
+    "alt": {
+      "en": "Patakusin Shuba smoking a hookah",
+      "ru": "Патакусин Шуба курит кальян",
+      "es": "Patakusin Shuba fumando una cachimba",
+      "uk": "Патакусін Шуба курить кальян",
+      "he": "Patakusin Shuba מעשן נרגילה"
+    }
+  },
+  {
     "id": "memes-patakusin-salad",
     "category": "memes",
     "src": "media/memes/PatakusinSalad.jpg",
@@ -2615,6 +2653,45 @@
     "alt": {
       "en": "Pataka In Birch Roscha",
       "ru": "Pataka In Birch Roscha"
+    }
+  },
+  {
+    "id": "other-patakusin-drawing1",
+    "category": "other",
+    "src": "media/other/PatakusinDrawing1.png",
+    "title": {
+      "en": "Patakusin Drawing 1",
+      "ru": "Patakusin Drawing 1"
+    },
+    "alt": {
+      "en": "Patakusin Drawing 1",
+      "ru": "Patakusin Drawing 1"
+    }
+  },
+  {
+    "id": "other-patakusin-drawing2",
+    "category": "other",
+    "src": "media/other/PatakusinDrawing2.png",
+    "title": {
+      "en": "Patakusin Drawing 2",
+      "ru": "Patakusin Drawing 2"
+    },
+    "alt": {
+      "en": "Patakusin Drawing 2",
+      "ru": "Patakusin Drawing 2"
+    }
+  },
+  {
+    "id": "other-patakusin-drawing3",
+    "category": "other",
+    "src": "media/other/PatakusinDrawing3.png",
+    "title": {
+      "en": "Patakusin Drawing 3",
+      "ru": "Patakusin Drawing 3"
+    },
+    "alt": {
+      "en": "Patakusin Drawing 3",
+      "ru": "Patakusin Drawing 3"
     }
   },
   {

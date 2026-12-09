@@ -2059,7 +2059,12 @@ const mediaCategoryOrder = new Map([
 ].map((category, index) => [category, index]));
 
 function getMediaMeaningRank(entry) {
-    const searchable = `${entry.id} ${entry.src}`.toLowerCase();
+    const searchable = [
+        entry.id,
+        entry.src,
+        ...Object.values(entry.title || {}),
+        ...Object.values(entry.alt || {})
+    ].join(" ").toLowerCase();
     const groupIndex = mediaMeaningGroups.findIndex(([, terms]) =>
         terms.some((term) => searchable.includes(term))
     );
@@ -2363,9 +2368,12 @@ function renderChronicle() {
                 caption.textContent = localize(imageEntry.label);
                 if (imageEntry.themeIcon) {
                     const icon = document.createElement("span");
-                    icon.className = "chronicle-theme-icon";
-                    icon.setAttribute("role", "img");
-                    icon.setAttribute("aria-label", localize(imageEntry.alt));
+                    icon.className = "chronicle-theme-icon media-vector-tint";
+                    icon.dataset.previewSrc = imageEntry.src;
+                    icon.dataset.previewAlt = localize(imageEntry.alt);
+                    icon.tabIndex = 0;
+                    icon.setAttribute("role", "button");
+                    icon.setAttribute("aria-label", `${words.mediaPreviewLabel}: ${icon.dataset.previewAlt}`);
                     figure.append(icon, caption);
                 } else {
                     const image = document.createElement("img");
@@ -2687,6 +2695,18 @@ function renderMedia() {
             );
         }
 
+        const aMeaningRank = getMediaMeaningRank(a);
+        const bMeaningRank = getMediaMeaningRank(b);
+        const meaningRankDifference = aMeaningRank - bMeaningRank;
+        if (meaningRankDifference) return meaningRankDifference;
+        if (aMeaningRank < mediaMeaningGroups.length - 1) {
+            const titleOrder = localize(a.title).localeCompare(
+                localize(b.title),
+                currentLanguage,
+                { sensitivity: "base", numeric: true }
+            );
+            if (titleOrder) return titleOrder;
+        }
         const categoryOrder = (mediaCategoryOrder.get(a.category) ?? 99) -
             (mediaCategoryOrder.get(b.category) ?? 99);
         if (categoryOrder) return categoryOrder;
@@ -2697,7 +2717,7 @@ function renderMedia() {
             if (aFlagOrder !== undefined) return -1;
             if (bFlagOrder !== undefined) return 1;
         }
-        return getMediaMeaningRank(a) - getMediaMeaningRank(b) || archiveOrderDifference;
+        return archiveOrderDifference;
     });
 
     mediaGrid.replaceChildren();
