@@ -1005,6 +1005,24 @@ const chronicleEntries = [
         },
         images: [
             {
+                src: "media/characters/Pedro_the_bunny.png",
+                label: {
+                    en: "Pedro's A Long Road-era sprite: close to the modern design, without ear and nose size adjustments",
+                    ru: "Спрайт Педро времён A Long Road: почти как современный, но без настроек размера ушей и носа",
+                    es: "Sprite de Pedro de la época de A Long Road: casi igual al actual, pero sin ajustes de tamaño de las orejas y la nariz",
+                    uk: "Спрайт Педро часів A Long Road: майже як сучасний, але без налаштувань розміру вух і носа",
+                    he: "הספרייט של פדרו מתקופת A Long Road: כמעט כמו העיצוב הנוכחי, אך ללא התאמת גודל האוזניים והאף"
+                },
+                alt: {
+                    en: "Pedro's sprite from the A Long Road era. It is close to the modern sprite, but has no ear or nose size adjustments.",
+                    ru: "Спрайт Педро времён A Long Road. Он почти как современный спрайт, но без настроек размера ушей и носа.",
+                    es: "Sprite de Pedro de la época de A Long Road. Es casi igual al actual, pero no permite ajustar el tamaño de las orejas ni de la nariz.",
+                    uk: "Спрайт Педро часів A Long Road. Він майже як сучасний, але без налаштувань розміру вух і носа.",
+                    he: "הספרייט של פדרו מתקופת A Long Road. הוא כמעט זהה לספרייט הנוכחי, אך ללא התאמת גודל האוזניים והאף."
+                },
+                fit: "sprite"
+            },
+            {
                 src: "media/screenshots/PedroinALR2024.png",
                 label: { en: "Pedro in A Long Road", ru: "Педро в A Long Road" },
                 alt: { en: "Pedro in the Roblox game A Long Road, 2024", ru: "Педро в игре Roblox A Long Road, 2024 год" }
