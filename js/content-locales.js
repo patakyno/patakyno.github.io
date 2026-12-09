@@ -802,3 +802,15 @@ Object.assign(contentTranslations.he, {
     "Petus character sprite with a white scarf": "ספרייט של פטוס עם צעיף לבן",
     "Petus character sprite with a black scarf": "ספרייט של פטוס עם צעיף שחור"
 });
+
+Object.assign(contentTranslations.uk, {
+    "On October 20, as a joke, someone asked, “What if Pedro had no nose?” By October 23, the idea had led to a separate character, Pataka, while Pedro kept his nose.": "20 жовтня хтось жартома запитав: «А що, якби в Педро не було носа?» До 23 жовтня ця ідея призвела до появи окремого персонажа — Патаки, а Педро залишився з носом.",
+    "Replying to a photo of Pedro without a nose, Vercedius writes “Pataka” — a name a friend had previously used for Vercedius. On October 29, the character is formally named Pataka.": "У відповідь на фото Педро без носа Vercedius пише «Патака» — ім’я, яким його раніше називав один із друзів. 29 жовтня персонажа офіційно називають Патакою.",
+    "Edward and Pedro's grandfather appear.": "З’являються Едвард і дідусь Педро."
+});
+
+Object.assign(contentTranslations.he, {
+    "On October 20, as a joke, someone asked, “What if Pedro had no nose?” By October 23, the idea had led to a separate character, Pataka, while Pedro kept his nose.": "ב־20 באוקטובר מישהו שאל בצחוק: „מה אם לפדרו לא היה אף?” עד 23 באוקטובר הרעיון הוביל לדמות נפרדת, פטאקה, בעוד שפדרו שמר על אפו.",
+    "Replying to a photo of Pedro without a nose, Vercedius writes “Pataka” — a name a friend had previously used for Vercedius. On October 29, the character is formally named Pataka.": "בתגובה לתמונה של פדרו בלי אף, Vercedius כותב „Pataka” — שם שחבר השתמש בו בעבר עבורו. ב־29 באוקטובר הדמות מקבלת רשמית את השם פטאקה.",
+    "Edward and Pedro's grandfather appear.": "אדוארד וסבו של פדרו מופיעים."
+});
