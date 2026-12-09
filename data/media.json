@@ -443,6 +443,19 @@
     }
   },
   {
+    "id": "character-black-rabbit-green-scarf",
+    "category": "characters",
+    "src": "media/characters/....png",
+    "title": {
+      "en": "Black rabbit with a green scarf",
+      "ru": "Чёрный кролик в зелёном шарфе"
+    },
+    "alt": {
+      "en": "Black rabbit character sprite wearing a green scarf",
+      "ru": "Спрайт чёрного персонажа-кролика в зелёном шарфе"
+    }
+  },
+  {
     "id": "characters-pataka-canon",
     "category": "characters",
     "src": "media/characters/PatakaCanon.png",
@@ -2190,8 +2203,8 @@
   },
   {
     "id": "pedro-in-alr-2024",
-    "category": "other",
-    "src": "media/other/PedroinALR2024.png",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroinALR2024.png",
     "title": {
       "en": "Pedro in A Long Road",
       "ru": "Педро в A Long Road"
@@ -2733,43 +2746,43 @@
   },
   {
     "id": "chronicle-2024-characters-test-1",
-    "category": "other",
-    "src": "media/other/2024CharactersTest1.jpg",
-    "title": { "en": "Petus in 2024", "ru": "Петус в 2024 году" },
-    "alt": { "en": "Petus in a 2024 character test", "ru": "Петус в тесте персонажей 2024 года" }
+    "category": "screenshots",
+    "src": "media/screenshots/2024CharactersTest1.jpg",
+    "title": { "en": "2024 Characters Test · 1 (Petus)", "ru": "Тест персонажей 2024 · 1 (Петус)" },
+    "alt": { "en": "First 2024 character test image featuring Petus", "ru": "Первое тестовое изображение персонажей 2024 года с Петусом" }
   },
   {
     "id": "chronicle-2024-characters-test-2",
-    "category": "other",
-    "src": "media/other/2024CharactersTest2.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/2024CharactersTest2.jpg",
     "title": { "en": "2024 Characters Test · 2", "ru": "Тест персонажей 2024 · 2" },
     "alt": { "en": "Character test image from 2024, number 2", "ru": "Изображение теста персонажей 2024 года, номер 2" }
   },
   {
     "id": "chronicle-2024-characters-test-3",
-    "category": "other",
-    "src": "media/other/2024CharactersTest3.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/2024CharactersTest3.jpg",
     "title": { "en": "2024 Characters Test · 3", "ru": "Тест персонажей 2024 · 3" },
     "alt": { "en": "Character test image from 2024, number 3", "ru": "Изображение теста персонажей 2024 года, номер 3" }
   },
   {
     "id": "chronicle-2024-characters-test-4",
-    "category": "other",
-    "src": "media/other/2024CharactersTest4.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/2024CharactersTest4.jpg",
     "title": { "en": "2024 Characters Test · 4", "ru": "Тест персонажей 2024 · 4" },
     "alt": { "en": "Character test image from 2024, number 4", "ru": "Изображение теста персонажей 2024 года, номер 4" }
   },
   {
     "id": "chronicle-2024-characters-test-5",
-    "category": "other",
-    "src": "media/other/2024CharactersTest5.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/2024CharactersTest5.jpg",
     "title": { "en": "2024 Characters Test · 5", "ru": "Тест персонажей 2024 · 5" },
     "alt": { "en": "Character test image from 2024, number 5", "ru": "Изображение теста персонажей 2024 года, номер 5" }
   },
   {
     "id": "chronicle-2024-characters-test-6",
-    "category": "other",
-    "src": "media/other/2024CharactersTest6.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/2024CharactersTest6.jpg",
     "title": { "en": "2024 Characters Test · 6", "ru": "Тест персонажей 2024 · 6" },
     "alt": { "en": "Character test image from 2024, number 6", "ru": "Изображение теста персонажей 2024 года, номер 6" }
   },
@@ -2789,24 +2802,52 @@
   },
   {
     "id": "chronicle-pedro-in-a-long-road-1",
-    "category": "other",
-    "src": "media/other/PedroInAlr2024_1.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroInAlr2024_1.jpg",
     "title": { "en": "Pedro in A Long Road · 1", "ru": "Педро в A Long Road · 1" },
     "alt": { "en": "Pedro in A Long Road, image 1", "ru": "Педро в A Long Road, изображение 1" }
   },
   {
     "id": "chronicle-pedro-in-a-long-road-2",
-    "category": "other",
-    "src": "media/other/PedroInAlr2024_2.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroInAlr2024_2.jpg",
     "title": { "en": "Pedro in A Long Road · 2", "ru": "Педро в A Long Road · 2" },
     "alt": { "en": "Pedro in A Long Road, image 2", "ru": "Педро в A Long Road, изображение 2" }
   },
   {
     "id": "chronicle-pedro-in-a-long-road-3",
-    "category": "other",
-    "src": "media/other/PedroInAlr2024_3.jpg",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroInAlr2024_3.jpg",
     "title": { "en": "Pedro in A Long Road · 3", "ru": "Педро в A Long Road · 3" },
     "alt": { "en": "Pedro in A Long Road, image 3", "ru": "Педро в A Long Road, изображение 3" }
+  },
+  {
+    "id": "chronicle-pedro-in-a-long-road-4",
+    "category": "screenshots",
+    "src": "media/screenshots/PedroinALR2024_4.jpg",
+    "title": { "en": "Pedro in A Long Road · 4", "ru": "Педро в A Long Road · 4" },
+    "alt": { "en": "Pedro in A Long Road, image 4", "ru": "Педро в A Long Road, изображение 4" }
+  },
+  {
+    "id": "chronicle-edward-in-2024",
+    "category": "screenshots",
+    "src": "media/screenshots/EdwardIn2024.jpg",
+    "title": { "en": "Edward in 2024", "ru": "Эдвард в 2024 году" },
+    "alt": { "en": "Edward in 2024", "ru": "Эдвард в 2024 году" }
+  },
+  {
+    "id": "pataka-legendary-screenshot",
+    "category": "screenshots",
+    "src": "media/screenshots/PatakaLegendaryScreenshot.jpg",
+    "title": { "en": "Pataka · original screenshot", "ru": "Патака · оригинальный скриншот" },
+    "alt": { "en": "Legendary screenshot related to Pataka's creation", "ru": "Легендарный скриншот, связанный с появлением Патаки" }
+  },
+  {
+    "id": "lataka-first-version",
+    "category": "screenshots",
+    "src": "media/screenshots/LatakaFirstVersion.jpg",
+    "title": { "en": "Lataka · first version", "ru": "Латака · первая версия" },
+    "alt": { "en": "Lataka's first character version", "ru": "Первая версия персонажа Латаки" }
   },
   {
     "id": "other-patakyno-troll-tower",

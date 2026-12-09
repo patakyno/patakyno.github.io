@@ -65,6 +65,7 @@ const translations = {
         birthPlaceLabel: "BIRTHPLACE",
         birthDateUnknown: "Not recorded",
         birthPlaceUnknown: "Not recorded",
+        patakaAppearance: "Like Pedro, she has lips instead of a nose, and her ears are smaller.",
         chronicleEyebrow: "03 / TIMELINE",
         chronicleTitle: "Timeline",
         chronicleIntro: "From the first Roblox avatars to the formation of the Patakyno Universe.",
@@ -202,6 +203,7 @@ const translations = {
         birthPlaceLabel: "МЕСТО РОЖДЕНИЯ",
         birthDateUnknown: "Не указана",
         birthPlaceUnknown: "Не указано",
+        patakaAppearance: "Она похожа на Педро, но вместо носа у неё губы, а уши меньше.",
         chronicleEyebrow: "03 / ХРОНОЛОГИЯ",
         chronicleTitle: "Хронология",
         chronicleIntro: "От первых аватаров Roblox до становления вселенной Патакино.",
@@ -339,6 +341,7 @@ const translations = {
         birthPlaceLabel: "LUGAR DE NACIMIENTO",
         birthDateUnknown: "Sin registrar",
         birthPlaceUnknown: "Sin registrar",
+        patakaAppearance: "Se parece a Pedro, pero en lugar de nariz tiene labios y sus orejas son más pequeñas.",
         chronicleEyebrow: "03 / CRONOLOGÍA",
         chronicleTitle: "Cronología",
         chronicleIntro: "De los primeros avatares de Roblox a la formación del universo de Patakyno.",
@@ -476,6 +479,7 @@ const translations = {
         birthPlaceLabel: "МІСЦЕ НАРОДЖЕННЯ",
         birthDateUnknown: "Не вказана",
         birthPlaceUnknown: "Не вказане",
+        patakaAppearance: "Вона схожа на Педро, але замість носа має губи, а її вуха менші.",
         chronicleEyebrow: "03 / ХРОНОЛОГІЯ",
         chronicleTitle: "Хронологія",
         chronicleIntro: "Від перших аватарів Roblox до становлення всесвіту Патакіно.",
@@ -613,6 +617,7 @@ const translations = {
         birthPlaceLabel: "מקום לידה",
         birthDateUnknown: "לא תועד",
         birthPlaceUnknown: "לא תועד",
+        patakaAppearance: "היא דומה לפדרו, אך במקום אף יש לה שפתיים והאוזניים שלה קטנות יותר.",
         chronicleEyebrow: "03 / ציר הזמן",
         chronicleTitle: "ציר הזמן",
         chronicleIntro: "מהאווטרים הראשונים ב-Roblox ועד להיווצרות היקום של פטאקינו.",
@@ -971,7 +976,7 @@ const chronicleEntries = [
             ru: "Петус становится частью растущей группы персонажей Roblox."
         },
         images: [{
-            src: "media/other/2024CharactersTest1.jpg",
+            src: "media/screenshots/2024CharactersTest1.jpg",
             label: { en: "Petus in 2024", ru: "Петус в 2024 году" },
             alt: { en: "Petus in a 2024 character test", ru: "Петус на тестовом изображении персонажей 2024 года" }
         }]
@@ -985,24 +990,29 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "media/other/PedroinALR2024.png",
+                src: "media/screenshots/PedroinALR2024.png",
                 label: { en: "Pedro in A Long Road", ru: "Педро в A Long Road" },
                 alt: { en: "Pedro in the Roblox game A Long Road, 2024", ru: "Педро в игре Roblox A Long Road, 2024 год" }
             },
             {
-                src: "media/other/PedroInAlr2024_1.jpg",
+                src: "media/screenshots/PedroInAlr2024_1.jpg",
                 label: { en: "Pedro in A Long Road · 1", ru: "Педро в A Long Road · 1" },
                 alt: { en: "Pedro in A Long Road, image 1", ru: "Педро в A Long Road, изображение 1" }
             },
             {
-                src: "media/other/PedroInAlr2024_2.jpg",
+                src: "media/screenshots/PedroInAlr2024_2.jpg",
                 label: { en: "Pedro in A Long Road · 2", ru: "Педро в A Long Road · 2" },
                 alt: { en: "Pedro in A Long Road, image 2", ru: "Педро в A Long Road, изображение 2" }
             },
             {
-                src: "media/other/PedroInAlr2024_3.jpg",
+                src: "media/screenshots/PedroInAlr2024_3.jpg",
                 label: { en: "Pedro in A Long Road · 3", ru: "Педро в A Long Road · 3" },
                 alt: { en: "Pedro in A Long Road, image 3", ru: "Педро в A Long Road, изображение 3" }
+            },
+            {
+                src: "media/screenshots/PedroinALR2024_4.jpg",
+                label: { en: "Pedro in A Long Road · 4", ru: "Педро в A Long Road · 4" },
+                alt: { en: "Pedro in A Long Road, image 4", ru: "Педро в A Long Road, изображение 4" }
             }
         ]
     },
@@ -1041,6 +1051,23 @@ const chronicleEntries = [
                 src: "media/other/Withoutnose.jpg",
                 label: { en: "Pedro without his nose", ru: "Педро без носа" },
                 alt: { en: "Pedro after his nose is removed", ru: "Педро после удаления носа" }
+            },
+            {
+                src: "media/screenshots/PatakaLegendaryScreenshot.jpg",
+                label: {
+                    en: "Pataka · original screenshot",
+                    ru: "Патака · оригинальный скриншот",
+                    es: "Pataka · captura de pantalla original",
+                    uk: "Патака · оригінальний знімок екрана",
+                    he: "פטאקה · צילום מסך מקורי"
+                },
+                alt: {
+                    en: "Legendary screenshot related to Pataka's creation",
+                    ru: "Легендарный скриншот, связанный с появлением Патаки",
+                    es: "Captura de pantalla legendaria relacionada con la creación de Pataka",
+                    uk: "Легендарний знімок екрана, пов'язаний зі створенням Патаки",
+                    he: "צילום מסך אגדי הקשור ליצירת פטאקה"
+                }
             }
         ]
     },
@@ -1101,7 +1128,7 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "media/other/EdwardIn2024.jpg",
+                src: "media/screenshots/EdwardIn2024.jpg",
                 label: { en: "Edward in 2024", ru: "Эдвард в 2024 году", es: "Edward en 2024", uk: "Едвард у 2024 році", he: "אדוארד בשנת 2024" },
                 alt: { en: "Edward in 2024", ru: "Эдвард в 2024 году", es: "Edward en 2024", uk: "Едвард у 2024 році", he: "אדוארד בשנת 2024" }
             },
@@ -1234,7 +1261,24 @@ const chronicleEntries = [
         description: {
             en: "Lataka joins the character archive.",
             ru: "Латака появляется в архиве персонажей."
-        }
+        },
+        images: [{
+            src: "media/screenshots/LatakaFirstVersion.jpg",
+            label: {
+                en: "Lataka · first version",
+                ru: "Латака · первая версия",
+                es: "Lataka · primera versión",
+                uk: "Латака · перша версія",
+                he: "לטאקה · הגרסה הראשונה"
+            },
+            alt: {
+                en: "Lataka's first character version",
+                ru: "Первая версия персонажа Латаки",
+                es: "Primera versión del personaje Lataka",
+                uk: "Перша версія персонажа Латаки",
+                he: "הגרסה הראשונה של דמותה של לטאקה"
+            }
+        }]
     },
     {
         date: { en: "December 1, 2025", ru: "1 декабря 2025" },
@@ -2234,9 +2278,11 @@ function renderDossier() {
         flag.setAttribute("aria-label", words.keshaFlagEasterEgg);
         flag.tabIndex = 0;
     }
+    let biography = localize(character.bio);
+    if (character.id === "pataka") biography = `${biography} ${words.patakaAppearance}`;
     renderBiography(
         document.querySelector("#dossier-description"),
-        localize(character.bio),
+        biography,
         localize(character.awards) || []
     );
     setCharacterTheme(character);
