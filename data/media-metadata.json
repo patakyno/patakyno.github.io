@@ -65,13 +65,6 @@
     "alt": { "en": "Tony Louie character portrait", "ru": "Портрет персонажа Тони Луи" }
   },
   {
-    "id": "fat-mom",
-    "category": "characters",
-    "src": "media/characters/FatMom.png",
-    "title": { "en": "Pedro's Fat Mom", "ru": "Жирная мамаша Педро" },
-    "alt": { "en": "Pedro's Fat Mom character sprite", "ru": "Спрайт Жирной мамаши Педро" }
-  },
-  {
     "id": "fat-mom-unhappy",
     "category": "characters",
     "src": "media/characters/FatMom4Unhappy.png",
@@ -255,7 +248,7 @@
     "id": "patakyno-times-art",
     "category": "characters",
     "src": "media/characters/FatMom2.png",
-    "title": { "en": "Fat Mom2", "ru": "Fat Mom2" },
+    "title": { "en": "Fat Mom 2", "ru": "Fat Mom 2" },
     "alt": { "en": "Pedro's Fat Mom · form 2", "ru": "Жирная мамаша Педро · форма 2" }
   },
   {

@@ -1221,6 +1221,11 @@ const chronicleEntries = [
                 alt: { en: "Pedro's Fat Mom · form 5", ru: "Жирная мамаша Педро · форма 5", es: "Fat Mom de Pedro · forma 5", uk: "Товста мама Педро · форма 5", he: "אמו השמנה של פדרו · צורה 5" }
             },
             {
+                src: "media/characters/FatMom5Alt.png",
+                label: { en: "Fat Mom 5 Alt", ru: "Жирная мамаша 5 (альт.)", es: "Fat Mom 5 Alt", uk: "Товста мама 5 (альт.)", he: "אמא שמנה 5 חלופית" },
+                alt: { en: "Pedro's Fat Mom · form 5 (alt)", ru: "Жирная мамаша Педро · форма 5 (альт.)", es: "Fat Mom de Pedro · forma 5 (alt)", uk: "Товста мама Педро · форма 5 (альт.)", he: "אמו השמנה של פדרו · צורה 5 (חלופית)" }
+            },
+            {
                 src: "media/characters/PatakaFace.png",
                 label: { en: "PATAKAFACE", ru: "PATAKAFACE", es: "PATAKAFACE", uk: "PATAKAFACE", he: "PATAKAFACE" },
                 alt: { en: "Pedro's Fat Mom as PATAKAFACE", ru: "Жирная мамаша Педро в форме PATAKAFACE", es: "Fat Mom de Pedro como PATAKAFACE", uk: "Товста мама Педро у формі PATAKAFACE", he: "אמו השמנה של פדרו בצורת PATAKAFACE" }
@@ -1817,9 +1822,9 @@ const characters = [
         role: { en: "Cartel associate", ru: "Связана с картелями" },
         birthDate: { en: "August 19, 1975", ru: "19 августа 1975 года" },
         birthPlace: { en: "Mexico City, Mexico", ru: "Мехико, Мексика" },
-        image: "media/characters/FatMom.png",
+        image: "media/characters/FatMom5.png",
         spriteOptions: [
-            { id: "pedro-fat-mom-5", image: "media/characters/FatMom.png", label: "pedroFatMomSprite" },
+            { id: "pedro-fat-mom-5", image: "media/characters/FatMom5.png", label: "pedroFatMomSprite" },
             { id: "patakaface", image: "media/characters/PatakaFace.png", label: "patakafaceSprite" }
         ],
         accent: "#70272d",

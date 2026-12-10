@@ -360,19 +360,6 @@
     }
   },
   {
-    "id": "fat-mom",
-    "category": "characters",
-    "src": "media/characters/FatMom.png",
-    "title": {
-      "en": "Pedro's Fat Mom",
-      "ru": "Жирная мамаша Педро"
-    },
-    "alt": {
-      "en": "Pedro's Fat Mom character sprite",
-      "ru": "Спрайт Жирной мамаши Педро"
-    }
-  },
-  {
     "id": "characters-fat-mom1",
     "category": "characters",
     "src": "media/characters/FatMom1.png",
@@ -390,8 +377,8 @@
     "category": "characters",
     "src": "media/characters/FatMom2.png",
     "title": {
-      "en": "Fat Mom2",
-      "ru": "Fat Mom2"
+      "en": "Fat Mom 2",
+      "ru": "Fat Mom 2"
     },
     "alt": {
       "en": "Pedro's Fat Mom · form 2",
