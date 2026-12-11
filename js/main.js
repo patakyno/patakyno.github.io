@@ -1019,39 +1019,6 @@ const chronicleEntries = [
         ]
     },
     {
-        date: { en: "2022–2023", ru: "2022–2023" },
-        title: { en: "Early Pedro and Early Kesha", ru: "Ранние Педро и Кеша" },
-        description: {
-            en: "Pedro and an early version of Kesha join the developing cast.",
-            ru: "В развивающемся составе персонажей появляются Педро и ранний Кеша."
-        },
-        images: [
-            {
-                src: "media/other/OldPedro.jpg",
-                label: { en: "Early Pedro", ru: "Ранний Педро" },
-                alt: { en: "An early image of Pedro", ru: "Раннее изображение Педро" }
-            },
-            {
-                src: "media/other/OldKesha.jpg",
-                label: { en: "Old Kesha · formation stage", ru: "Старый Кеша · стадия формирования" },
-                alt: { en: "Early formation stage of Kesha", ru: "Ранняя стадия формирования Кеши" }
-            }
-        ]
-    },
-    {
-        date: { en: "2023", ru: "2023" },
-        title: { en: "Kesha reaches his full form", ru: "Кеша принимает полноценную форму" },
-        description: {
-            en: "Kesha reaches a full character form.",
-            ru: "Кеша принимает полноценную форму."
-        },
-        images: [{
-            src: "media/characters/KeshaIn2023.png",
-            label: { en: "Kesha in 2023", ru: "Кеша в 2023 году" },
-            alt: { en: "Kesha's 2023 character form", ru: "Образ Кеши в 2023 году" }
-        }]
-    },
-    {
         date: {
             en: "August 26, 2023",
             ru: "26 августа 2023",
@@ -1092,16 +1059,142 @@ const chronicleEntries = [
         }]
     },
     {
-        date: { en: "Summer 2024", ru: "Лето 2024 года" },
-        title: { en: "Petus appears", ru: "Появляется Петус" },
+        date: {
+            en: "Spring–Summer 2024",
+            ru: "Весна–лето 2024",
+            es: "Primavera–verano de 2024",
+            uk: "Весна–літо 2024",
+            he: "אביב–קיץ 2024"
+        },
+        title: {
+            en: "Early Pedro and Early Kesha",
+            ru: "Ранние Педро и Кеша",
+            es: "Pedro y Kesha en sus primeras versiones",
+            uk: "Ранні Педро та Кеша",
+            he: "פדרו וקשא בגרסאות מוקדמות"
+        },
+        description: {
+            en: "Pedro and an early version of Kesha join the developing cast. The exact formation date of roughly modern Pedro is May 19, 2024, while Early Pedro likely appeared about a month or two earlier.",
+            ru: "В развивающемся составе персонажей появляются Педро и ранний Кеша. Точная дата формирования более-менее современного Педро — 19 мая 2024 года, а Early Pedro появился примерно на месяц-два раньше.",
+            es: "Pedro y una versión temprana de Kesha se unen al elenco en desarrollo. La fecha exacta de formación del Pedro aproximadamente actual es el 19 de mayo de 2024, mientras que Early Pedro probablemente apareció uno o dos meses antes.",
+            uk: "У складі персонажів, що розвивається, з'являються Педро та ранній Кеша. Точна дата формування більш-менш сучасного Педро — 19 травня 2024 року, а Early Pedro з'явився приблизно на місяць-два раніше.",
+            he: "פדרו וגרסה מוקדמת של קשא מצטרפים לצוות הדמויות המתפתח. התאריך המדויק של התגבשות פדרו בגרסתו הקרובה למודרנית הוא 19 במאי 2024, בעוד ש־Early Pedro הופיע ככל הנראה כחודש או חודשיים קודם לכן."
+        },
+        images: [
+            {
+                src: "media/other/OldPedro.jpg",
+                label: {
+                    en: "Early Pedro",
+                    ru: "Ранний Педро",
+                    es: "Pedro temprano",
+                    uk: "Ранній Педро",
+                    he: "פדרו מוקדם"
+                },
+                alt: {
+                    en: "An early image of Pedro",
+                    ru: "Раннее изображение Педро",
+                    es: "Una imagen temprana de Pedro",
+                    uk: "Раннє зображення Педро",
+                    he: "תמונה מוקדמת של פדרו"
+                }
+            },
+            {
+                src: "media/other/OldKesha.jpg",
+                label: {
+                    en: "Old Kesha · formation stage",
+                    ru: "Старый Кеша · стадия формирования",
+                    es: "Kesha antiguo · etapa de formación",
+                    uk: "Старий Кеша · стадія формування",
+                    he: "קשא הישן · שלב ההתגבשות"
+                },
+                alt: {
+                    en: "Early formation stage of Kesha",
+                    ru: "Ранняя стадия формирования Кеши",
+                    es: "Etapa temprana de formación de Kesha",
+                    uk: "Рання стадія формування Кеші",
+                    he: "שלב ההתגבשות המוקדם של קשא"
+                }
+            }
+        ]
+    },
+    {
+        date: {
+            en: "Early Autumn 2024",
+            ru: "Начало осени 2024",
+            es: "Principios de otoño de 2024",
+            uk: "Початок осені 2024",
+            he: "תחילת סתיו 2024"
+        },
+        title: {
+            en: "Petus appears",
+            ru: "Появляется Петус",
+            es: "Aparece Petus",
+            uk: "З'являється Петус",
+            he: "פטוס מופיע"
+        },
         description: {
             en: "Petus becomes part of the growing group of Roblox characters.",
-            ru: "Петус становится частью растущей группы персонажей Roblox."
+            ru: "Петус становится частью растущей группы персонажей Roblox.",
+            es: "Petus pasa a formar parte del creciente grupo de personajes de Roblox.",
+            uk: "Петус стає частиною зростаючої групи персонажів Roblox.",
+            he: "פטוס מצטרף לקבוצת הדמויות הגדלה של Roblox."
         },
         images: [{
             src: "media/screenshots/2024CharactersTest1.jpg",
-            label: { en: "Petus in 2024", ru: "Петус в 2024 году" },
-            alt: { en: "Petus in a 2024 character test", ru: "Петус на тестовом изображении персонажей 2024 года" }
+            label: {
+                en: "Petus in 2024",
+                ru: "Петус в 2024 году",
+                es: "Petus en 2024",
+                uk: "Петус у 2024 році",
+                he: "פטוס ב־2024"
+            },
+            alt: {
+                en: "Petus in a 2024 character test",
+                ru: "Петус на тестовом изображении персонажей 2024 года",
+                es: "Petus en una prueba de personajes de 2024",
+                uk: "Петус на тестовому зображенні персонажів 2024 року",
+                he: "פטוס בבדיקת דמויות משנת 2024"
+            }
+        }]
+    },
+    {
+        date: {
+            en: "Summer–Autumn 2024",
+            ru: "Лето–осень 2024",
+            es: "Verano–otoño de 2024",
+            uk: "Літо–осінь 2024",
+            he: "קיץ–סתיו 2024"
+        },
+        title: {
+            en: "Kesha reaches his full form",
+            ru: "Кеша принимает полноценную форму",
+            es: "Kesha alcanza su forma completa",
+            uk: "Кеша набуває повної форми",
+            he: "קשא מגיע לצורתו המלאה"
+        },
+        description: {
+            en: "Kesha reaches a full character form.",
+            ru: "Кеша принимает полноценную форму.",
+            es: "Kesha alcanza una forma completa de personaje.",
+            uk: "Кеша набуває повноцінної форми.",
+            he: "קשא מגיע לצורת דמות מלאה."
+        },
+        images: [{
+            src: "media/characters/KeshaIn2024.png",
+            label: {
+                en: "Kesha in 2024",
+                ru: "Кеша в 2024 году",
+                es: "Kesha en 2024",
+                uk: "Кеша у 2024 році",
+                he: "קשא ב־2024"
+            },
+            alt: {
+                en: "Kesha's 2024 character form",
+                ru: "Образ Кеши в 2024 году",
+                es: "Forma de Kesha en 2024",
+                uk: "Образ Кеші у 2024 році",
+                he: "הדמות של קשא ב־2024"
+            }
         }]
     },
     {
