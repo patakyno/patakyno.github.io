@@ -916,7 +916,7 @@ const countrySectionEntries = [
 
 const chronicleEntries = [
     {
-        date: { en: "2019–2022", ru: "2019–2022" },
+        date: { en: "2019–2021", ru: "2019–2021" },
         title: { en: "The first Roblox rabbits", ru: "Первые кролики в Roblox" },
         description: {
             en: "Vercedius created rabbits in Roblox. They emerged by accident as avatar skins; the first was essentially a prototype of Jerald.",
@@ -927,6 +927,65 @@ const chronicleEntries = [
             { src: "media/other/Jerald2020.jpg", label: "2020", alt: { en: "Early Jerald from 2020", ru: "Ранний Джеральд, 2020 год" } },
             { src: "media/other/Jerald2021.jpg", label: { en: "Early 2021", ru: "Начало 2021 года" }, alt: { en: "Early Jerald prototype from 2021", ru: "Ранний прототип Джеральда, 2021 год" } },
             { src: "media/other/Jerald2021_2.jpg", label: { en: "Mid-2021", ru: "Середина 2021 года" }, alt: { en: "Jerald prototype from mid-2021", ru: "Прототип Джеральда середины 2021 года" } },
+        ]
+    },
+    {
+        date: {
+            en: "November 9, 2021",
+            ru: "9 ноября 2021",
+            es: "9 de noviembre de 2021",
+            uk: "9 листопада 2021",
+            he: "9 בנובמבר 2021"
+        },
+        title: {
+            en: "New stage of Jerald's formation",
+            ru: "Новая стадия формирования Джеральда",
+            es: "Nueva etapa de formación de Jerald",
+            uk: "Нова стадія формування Джеральда",
+            he: "שלב חדש בהתגבשות של ג'ראלד"
+        },
+        description: {
+            en: "A new stage in the formation of Jerald's look.",
+            ru: "Новая стадия формирования образа Джеральда.",
+            es: "Una nueva etapa en la formación de la apariencia de Jerald.",
+            uk: "Нова стадія формування образу Джеральда.",
+            he: "שלב חדש בהתגבשות המראה של ג'ראלד."
+        },
+        images: [
+            {
+                src: "media/other/EarlyJerald2021November.jpg",
+                label: {
+                    en: "November 9, 2021 · stage 1",
+                    ru: "9 ноября 2021 · этап 1",
+                    es: "9 de noviembre de 2021 · etapa 1",
+                    uk: "9 листопада 2021 · етап 1",
+                    he: "9 בנובמבר 2021 · שלב 1"
+                },
+                alt: {
+                    en: "New stage of Jerald's formation from November 9, 2021 (1)",
+                    ru: "Новая стадия формирования Джеральда, 9 ноября 2021 года (1)",
+                    es: "Nueva etapa de formación de Jerald del 9 de noviembre de 2021 (1)",
+                    uk: "Нова стадія формування Джеральда, 9 листопада 2021 року (1)",
+                    he: "שלב חדש בהתגבשות של ג'ראלד מ־9 בנובמבר 2021 (1)"
+                }
+            },
+            {
+                src: "media/other/EarlyJerald2021November2.jpg",
+                label: {
+                    en: "November 9, 2021 · stage 2",
+                    ru: "9 ноября 2021 · этап 2",
+                    es: "9 de noviembre de 2021 · etapa 2",
+                    uk: "9 листопада 2021 · етап 2",
+                    he: "9 בנובמבר 2021 · שלב 2"
+                },
+                alt: {
+                    en: "New stage of Jerald's formation from November 9, 2021 (2)",
+                    ru: "Новая стадия формирования Джеральда, 9 ноября 2021 года (2)",
+                    es: "Nueva etapa de formación de Jerald del 9 de noviembre de 2021 (2)",
+                    uk: "Нова стадія формування Джеральда, 9 листопада 2021 року (2)",
+                    he: "שלב חדש בהתגבשות של ג'ראלד מ־9 בנובמבר 2021 (2)"
+                }
+            }
         ]
     },
     {
@@ -952,11 +1011,10 @@ const chronicleEntries = [
         date: { en: "June 5, 2022", ru: "5 июня 2022" },
         title: { en: "The first recognizable Patakyno rabbits", ru: "Появляются первые узнаваемые кролики Патакино" },
         description: {
-            en: "Considered the date Patakyno first appeared—not yet as a universe, but with rabbits that were already becoming recognizable. Jerald's early embryo form came first in spring 2022.",
-            ru: "Считается датой появления Патакино — ещё не как вселенной, но уже с более узнаваемыми кроликами. Весной 2022 года сначала появился зародыш Jerald."
+            en: "Considered the date Patakyno first appeared—not yet as a universe, but with rabbits that were already becoming recognizable.",
+            ru: "Считается датой появления Патакино — ещё не как вселенной, но уже с более узнаваемыми кроликами."
         },
         images: [
-            { src: "media/other/JeraldSpring2022.jpg", label: { en: "Spring 2022", ru: "Весна 2022 года" }, alt: { en: "Early embryo form of Jerald from spring 2022", ru: "Зародыш Jerald, весна 2022 года" } },
             { src: "media/other/JeraldJune2022.jpg", label: { en: "June 5, 2022", ru: "5 июня 2022 года" }, alt: { en: "Recognizable Patakyno rabbit from June 5, 2022", ru: "Узнаваемый кролик Патакино, 5 июня 2022 года" } }
         ]
     },
@@ -991,6 +1049,46 @@ const chronicleEntries = [
             src: "media/characters/KeshaIn2023.png",
             label: { en: "Kesha in 2023", ru: "Кеша в 2023 году" },
             alt: { en: "Kesha's 2023 character form", ru: "Образ Кеши в 2023 году" }
+        }]
+    },
+    {
+        date: {
+            en: "August 26, 2023",
+            ru: "26 августа 2023",
+            es: "26 de agosto de 2023",
+            uk: "26 серпня 2023",
+            he: "26 באוגוסט 2023"
+        },
+        title: {
+            en: "New form of Jerald",
+            ru: "Новая форма Джеральда",
+            es: "Nueva forma de Jerald",
+            uk: "Нова форма Джеральда",
+            he: "צורה חדשה של ג'ראלד"
+        },
+        description: {
+            en: "Jerald gets a new form, though still far from the modern one. It is already made from Bundles added to Roblox in 2023.",
+            ru: "Новая форма Джеральда, но ещё далёкая от современной. Она уже сделана из Bundle'ов, добавленных в Roblox в 2023 году.",
+            es: "Jerald obtiene una nueva forma, aunque todavía lejos de la actual. Ya está hecha con Bundles añadidos a Roblox en 2023.",
+            uk: "Нова форма Джеральда, але ще далека від сучасної. Вона вже зроблена з Bundle'ів, доданих у Roblox у 2023 році.",
+            he: "ג'ראלד מקבל צורה חדשה, אך עדיין רחוקה מהצורה המודרנית. היא כבר עשויה מ־Bundles שנוספו ל־Roblox ב־2023."
+        },
+        images: [{
+            src: "media/other/Jerald2023.jpg",
+            label: {
+                en: "August 26, 2023",
+                ru: "26 августа 2023 года",
+                es: "26 de agosto de 2023",
+                uk: "26 серпня 2023 року",
+                he: "26 באוגוסט 2023"
+            },
+            alt: {
+                en: "Jerald's form from August 26, 2023, still far from the modern one",
+                ru: "Форма Джеральда от 26 августа 2023 года, ещё далёкая от современной",
+                es: "Forma de Jerald del 26 de agosto de 2023, aún lejos de la actual",
+                uk: "Форма Джеральда від 26 серпня 2023 року, ще далека від сучасної",
+                he: "הצורה של ג'ראלד מ־26 באוגוסט 2023, עדיין רחוקה מהצורה המודרנית"
+            }
         }]
     },
     {
