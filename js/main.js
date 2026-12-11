@@ -1015,7 +1015,24 @@ const chronicleEntries = [
             ru: "Считается датой появления Патакино — ещё не как вселенной, но уже с более узнаваемыми кроликами."
         },
         images: [
-            { src: "media/other/JeraldJune2022.jpg", label: { en: "June 5, 2022", ru: "5 июня 2022 года" }, alt: { en: "Recognizable Patakyno rabbit from June 5, 2022", ru: "Узнаваемый кролик Патакино, 5 июня 2022 года" } }
+            { src: "media/other/JeraldJune2022.jpg", label: { en: "June 5, 2022", ru: "5 июня 2022 года" }, alt: { en: "Recognizable Patakyno rabbit from June 5, 2022", ru: "Узнаваемый кролик Патакино, 5 июня 2022 года" } },
+            {
+                src: "media/other/JeraldSummer2022.jpg",
+                label: {
+                    en: "Summer 2022 (higher quality)",
+                    ru: "Лето 2022 года (в более хорошем качестве)",
+                    es: "Verano de 2022 (mayor calidad)",
+                    uk: "Літо 2022 року (у кращій якості)",
+                    he: "קיץ 2022 (באיכות טובה יותר)"
+                },
+                alt: {
+                    en: "Recognizable Patakyno rabbit from summer 2022 in higher quality",
+                    ru: "Узнаваемый кролик Патакино лета 2022 года в более хорошем качестве",
+                    es: "Conejo reconocible de Patakyno del verano de 2022 en mayor calidad",
+                    uk: "Впізнаваний кролик Патакіно літа 2022 року у кращій якості",
+                    he: "ארנב פטאקינו מזוהה מקיץ 2022 באיכות טובה יותר"
+                }
+            }
         ]
     },
     {
@@ -1067,35 +1084,52 @@ const chronicleEntries = [
             he: "אביב–קיץ 2024"
         },
         title: {
-            en: "Early Pedro and Early Kesha",
-            ru: "Ранние Педро и Кеша",
-            es: "Pedro y Kesha en sus primeras versiones",
-            uk: "Ранні Педро та Кеша",
-            he: "פדרו וקשא בגרסאות מוקדמות"
+            en: "Pedro's formation and Early Kesha",
+            ru: "Формирование Педро и ранний Кеша",
+            es: "Formación de Pedro y Kesha temprano",
+            uk: "Формування Педро та ранній Кеша",
+            he: "התגבשות פדרו וקשא מוקדם"
         },
         description: {
-            en: "Pedro and an early version of Kesha join the developing cast. The exact formation date of roughly modern Pedro is May 19, 2024, while Early Pedro likely appeared about a month or two earlier.",
-            ru: "В развивающемся составе персонажей появляются Педро и ранний Кеша. Точная дата формирования более-менее современного Педро — 19 мая 2024 года, а Early Pedro появился примерно на месяц-два раньше.",
-            es: "Pedro y una versión temprana de Kesha se unen al elenco en desarrollo. La fecha exacta de formación del Pedro aproximadamente actual es el 19 de mayo de 2024, mientras que Early Pedro probablemente apareció uno o dos meses antes.",
-            uk: "У складі персонажів, що розвивається, з'являються Педро та ранній Кеша. Точна дата формування більш-менш сучасного Педро — 19 травня 2024 року, а Early Pedro з'явився приблизно на місяць-два раніше.",
-            he: "פדרו וגרסה מוקדמת של קשא מצטרפים לצוות הדמויות המתפתח. התאריך המדויק של התגבשות פדרו בגרסתו הקרובה למודרנית הוא 19 במאי 2024, בעוד ש־Early Pedro הופיע ככל הנראה כחודש או חודשיים קודם לכן."
+            en: "Pedro and an early version of Kesha join the developing cast. At first, Pedro and Jerald were used in Zaibatsu RP, and Pedro originally wore a red scarf. Old Pedro is v1.0, Red Scarf Pedro in Zaibatsu RP is v1.1, v2 already had modern limbs while still keeping the red scarf (no sprite survives), and Pedro_the_bunny is v2.1. The exact formation date of roughly modern Pedro is May 19, 2024, while Early Pedro likely appeared about a month or two earlier.",
+            ru: "В развивающемся составе персонажей появляются Педро и ранний Кеша. Сначала Педро и Джеральд использовались в Zaibatsu RP, а изначально у Педро был красный шарф. Старый Педро — это версия 1.0, Педро с красным шарфом в Zaibatsu RP — версия 1.1, у версии 2.0 уже были современные конечности, но всё ещё красный шарф (спрайт не сохранился), а Pedro_the_bunny — это уже версия 2.1. Точная дата формирования более-менее современного Педро — 19 мая 2024 года, а Early Pedro появился примерно на месяц-два раньше.",
+            es: "Pedro y una versión temprana de Kesha se unen al elenco en desarrollo. Al principio, Pedro y Jerald se usaban en Zaibatsu RP, y Pedro llevaba originalmente una bufanda roja. Old Pedro es la versión 1.0, Pedro con bufanda roja en Zaibatsu RP es la versión 1.1, la versión 2.0 ya tenía extremidades modernas pero aún conservaba la bufanda roja (no se conserva sprite), y Pedro_the_bunny ya es la versión 2.1. La fecha exacta de formación del Pedro aproximadamente actual es el 19 de mayo de 2024, mientras que Early Pedro probablemente apareció uno o dos meses antes.",
+            uk: "У складі персонажів, що розвивається, з'являються Педро та ранній Кеша. Спочатку Педро та Джеральд використовувалися в Zaibatsu RP, а відпочатку Педро мав червоний шарф. Старий Педро — це версія 1.0, Педро з червоним шарфом у Zaibatsu RP — версія 1.1, у версії 2.0 вже були сучасні кінцівки, але все ще червоний шарф (спрайт не зберігся), а Pedro_the_bunny — це вже версія 2.1. Точна дата формування більш-менш сучасного Педро — 19 травня 2024 року, а Early Pedro з'явився приблизно на місяць-два раніше.",
+            he: "פדרו וגרסה מוקדמת של קשא מצטרפים לצוות הדמויות המתפתח. בתחילה פדרו וג'ראלד שימשו ב־Zaibatsu RP, ולפדרו היה במקור צעיף אדום. פדרו הישן הוא גרסה 1.0, פדרו עם הצעיף האדום ב־Zaibatsu RP הוא גרסה 1.1, לגרסה 2.0 כבר היו גפיים מודרניות אך עדיין עם הצעיף האדום (לא שרד ספרייט), ו־Pedro_the_bunny הוא כבר גרסה 2.1. התאריך המדויק של התגבשות פדרו בגרסתו הקרובה למודרנית הוא 19 במאי 2024, בעוד ש־Early Pedro הופיע ככל הנראה כחודש או חודשיים קודם לכן."
         },
         images: [
             {
                 src: "media/other/OldPedro.jpg",
                 label: {
-                    en: "Early Pedro",
-                    ru: "Ранний Педро",
-                    es: "Pedro temprano",
-                    uk: "Ранній Педро",
-                    he: "פדרו מוקדם"
+                    en: "Early Pedro (v1.0)",
+                    ru: "Ранний Педро (v1.0)",
+                    es: "Pedro temprano (v1.0)",
+                    uk: "Ранній Педро (v1.0)",
+                    he: "פדרו מוקדם (v1.0)"
                 },
                 alt: {
-                    en: "An early image of Pedro",
-                    ru: "Раннее изображение Педро",
-                    es: "Una imagen temprana de Pedro",
-                    uk: "Раннє зображення Педро",
-                    he: "תמונה מוקדמת של פדרו"
+                    en: "An early image of Pedro (v1.0)",
+                    ru: "Раннее изображение Педро (v1.0)",
+                    es: "Una imagen temprana de Pedro (v1.0)",
+                    uk: "Раннє зображення Педро (v1.0)",
+                    he: "תמונה מוקדמת של פדרו (v1.0)"
+                }
+            },
+            {
+                src: "media/other/RedScarfPedro.jpg",
+                label: {
+                    en: "Pedro with red scarf in Zaibatsu RP (v1.1)",
+                    ru: "Педро с красным шарфом в Zaibatsu RP (v1.1)",
+                    es: "Pedro con bufanda roja en Zaibatsu RP (v1.1)",
+                    uk: "Педро з червоним шарфом у Zaibatsu RP (v1.1)",
+                    he: "פדרו עם צעיף אדום ב־Zaibatsu RP (v1.1)"
+                },
+                alt: {
+                    en: "Pedro v1.1 wearing a red scarf in Zaibatsu RP",
+                    ru: "Педро версии 1.1 с красным шарфом в Zaibatsu RP",
+                    es: "Pedro v1.1 con bufanda roja en Zaibatsu RP",
+                    uk: "Педро версії 1.1 з червоним шарфом у Zaibatsu RP",
+                    he: "פדרו גרסה 1.1 עם צעיף אדום ב־Zaibatsu RP"
                 }
             },
             {
@@ -1114,6 +1148,24 @@ const chronicleEntries = [
                     uk: "Рання стадія формування Кеші",
                     he: "שלב ההתגבשות המוקדם של קשא"
                 }
+            },
+            {
+                src: "media/characters/Pedro_the_bunny.png",
+                label: {
+                    en: "Pedro v2.1 (A Long Road-era sprite): close to the modern design, without ear and nose size adjustments",
+                    ru: "Педро v2.1 (спрайт времён A Long Road): почти как современный, но без настроек размера ушей и носа",
+                    es: "Pedro v2.1 (sprite de la época de A Long Road): casi igual al actual, pero sin ajustes de tamaño de las orejas y la nariz",
+                    uk: "Педро v2.1 (спрайт часів A Long Road): майже як сучасний, але без налаштувань розміру вух і носа",
+                    he: "פדרו v2.1 (הספרייט מתקופת A Long Road): כמעט כמו העיצוב הנוכחי, אך ללא התאמת גודל האוזניים והאף"
+                },
+                alt: {
+                    en: "Pedro's sprite from the A Long Road era. It is close to the modern sprite, but has no ear or nose size adjustments.",
+                    ru: "Спрайт Педро времён A Long Road. Он почти как современный спрайт, но без настроек размера ушей и носа.",
+                    es: "Sprite de Pedro de la época de A Long Road. Es casi igual al actual, pero no permite ajustar el tamaño de las orejas ni de la nariz.",
+                    uk: "Спрайт Педро часів A Long Road. Він майже як сучасний, але без налаштувань розміру вух і носа.",
+                    he: "הספרייט של פדרו מתקופת A Long Road. הוא כמעט זהה לספרייט הנוכחי, אך ללא התאמת גודל האוזניים והאף."
+                },
+                fit: "sprite"
             }
         ]
     },
@@ -1205,24 +1257,6 @@ const chronicleEntries = [
             ru: "Педро появляется в игре Roblox A Long Road. В октябре персонажа удаляют."
         },
         images: [
-            {
-                src: "media/characters/Pedro_the_bunny.png",
-                label: {
-                    en: "Pedro's A Long Road-era sprite: close to the modern design, without ear and nose size adjustments",
-                    ru: "Спрайт Педро времён A Long Road: почти как современный, но без настроек размера ушей и носа",
-                    es: "Sprite de Pedro de la época de A Long Road: casi igual al actual, pero sin ajustes de tamaño de las orejas y la nariz",
-                    uk: "Спрайт Педро часів A Long Road: майже як сучасний, але без налаштувань розміру вух і носа",
-                    he: "הספרייט של פדרו מתקופת A Long Road: כמעט כמו העיצוב הנוכחי, אך ללא התאמת גודל האוזניים והאף"
-                },
-                alt: {
-                    en: "Pedro's sprite from the A Long Road era. It is close to the modern sprite, but has no ear or nose size adjustments.",
-                    ru: "Спрайт Педро времён A Long Road. Он почти как современный спрайт, но без настроек размера ушей и носа.",
-                    es: "Sprite de Pedro de la época de A Long Road. Es casi igual al actual, pero no permite ajustar el tamaño de las orejas ni de la nariz.",
-                    uk: "Спрайт Педро часів A Long Road. Він майже як сучасний, але без налаштувань розміру вух і носа.",
-                    he: "הספרייט של פדרו מתקופת A Long Road. הוא כמעט זהה לספרייט הנוכחי, אך ללא התאמת גודל האוזניים והאף."
-                },
-                fit: "sprite"
-            },
             {
                 src: "media/screenshots/PedroinALR2024.png",
                 label: { en: "Pedro in A Long Road", ru: "Педро в A Long Road" },
