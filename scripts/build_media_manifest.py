@@ -78,7 +78,7 @@ def main():
                 fallback_slug = hashlib.sha1(source.encode("utf-8")).hexdigest()[:8]
                 identifier = f"{category}-{slug or fallback_slug}"
                 if identifier in seen_ids:
-                    raise ValueError(f"Duplicate media id generated for {source}: {identifier}")
+                    identifier = f"{identifier}-{fallback_slug[:6]}"
                 generated = {
                     "id": identifier,
                     "category": category,

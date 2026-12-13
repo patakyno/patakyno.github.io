@@ -1681,6 +1681,19 @@
                 }
     },
     {
+        "id":  "memes-aaaa-grizha",
+        "category":  "memes",
+        "src":  "media/memes/AAAA_GRIZHA.jpg",
+        "title":  {
+                      "en":  "AAAA GRIZHA",
+                      "ru":  "AAAA GRIZHA"
+                  },
+        "alt":  {
+                    "en":  "AAAA GRIZHA",
+                    "ru":  "AAAA GRIZHA"
+                }
+    },
+    {
         "id":  "memes-alotofpatakas",
         "category":  "memes",
         "src":  "media/memes/ALOTOFPATAKAS.png",
@@ -3137,19 +3150,6 @@
                 }
     },
     {
-        "id":  "screenshots-aaaa-grizha",
-        "category":  "screenshots",
-        "src":  "media/screenshots/AAAA_GRIZHA.jpg",
-        "title":  {
-                      "en":  "AAAA GRIZHA",
-                      "ru":  "AAAA GRIZHA"
-                  },
-        "alt":  {
-                    "en":  "AAAA GRIZHA",
-                    "ru":  "AAAA GRIZHA"
-                }
-    },
-    {
         "id":  "screenshots-arab-jerald",
         "category":  "screenshots",
         "src":  "media/screenshots/ArabJerald.jpg",
@@ -3238,6 +3238,58 @@
         "alt":  {
                     "en":  "broccolijerald",
                     "ru":  "broccolijerald"
+                }
+    },
+    {
+        "id":  "screenshots-brocol",
+        "category":  "screenshots",
+        "src":  "media/screenshots/brocol.png",
+        "title":  {
+                      "en":  "brocol",
+                      "ru":  "brocol"
+                  },
+        "alt":  {
+                    "en":  "brocol",
+                    "ru":  "brocol"
+                }
+    },
+    {
+        "id":  "screenshots-brocol2",
+        "category":  "screenshots",
+        "src":  "media/screenshots/brocol2.png",
+        "title":  {
+                      "en":  "brocol 2",
+                      "ru":  "brocol 2"
+                  },
+        "alt":  {
+                    "en":  "brocol 2",
+                    "ru":  "brocol 2"
+                }
+    },
+    {
+        "id":  "screenshots-brocol3",
+        "category":  "screenshots",
+        "src":  "media/screenshots/brocol3.png",
+        "title":  {
+                      "en":  "brocol 3",
+                      "ru":  "brocol 3"
+                  },
+        "alt":  {
+                    "en":  "brocol 3",
+                    "ru":  "brocol 3"
+                }
+    },
+    {
+        "id":  "screenshots-brocol4",
+        "category":  "screenshots",
+        "src":  "media/screenshots/brocol4.png",
+        "title":  {
+                      "en":  "brocol 4",
+                      "ru":  "brocol 4"
+                  },
+        "alt":  {
+                    "en":  "brocol 4",
+                    "ru":  "brocol 4"
                 }
     },
     {
@@ -3433,58 +3485,6 @@
         "alt":  {
                     "en":  "image 2025 10 26 13 30 08",
                     "ru":  "image 2025 10 26 13 30 08"
-                }
-    },
-    {
-        "id":  "screenshots-image-2",
-        "category":  "screenshots",
-        "src":  "media/screenshots/image-2.png",
-        "title":  {
-                      "en":  "image 2",
-                      "ru":  "image 2"
-                  },
-        "alt":  {
-                    "en":  "image 2",
-                    "ru":  "image 2"
-                }
-    },
-    {
-        "id":  "screenshots-image-4",
-        "category":  "screenshots",
-        "src":  "media/screenshots/image-4.png",
-        "title":  {
-                      "en":  "image 4",
-                      "ru":  "image 4"
-                  },
-        "alt":  {
-                    "en":  "image 4",
-                    "ru":  "image 4"
-                }
-    },
-    {
-        "id":  "screenshots-image-5",
-        "category":  "screenshots",
-        "src":  "media/screenshots/image-5.png",
-        "title":  {
-                      "en":  "image 5",
-                      "ru":  "image 5"
-                  },
-        "alt":  {
-                    "en":  "image 5",
-                    "ru":  "image 5"
-                }
-    },
-    {
-        "id":  "screenshots-image-6",
-        "category":  "screenshots",
-        "src":  "media/screenshots/image-6.png",
-        "title":  {
-                      "en":  "image 6",
-                      "ru":  "image 6"
-                  },
-        "alt":  {
-                    "en":  "image 6",
-                    "ru":  "image 6"
                 }
     },
     {
