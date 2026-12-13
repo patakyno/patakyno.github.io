@@ -1090,7 +1090,8 @@ const chronicleEntries = [
                     es: "JEPEG antiguo con sombrero, 23 de agosto de 2023",
                     uk: "Старий ЖЕПЕГ у капелюсі, 23 серпня 2023 року",
                     he: "JEPEG ישן בכובע, 23 באוגוסט 2023"
-                }
+                },
+                fit: "contain"
             },
             {
                 src: "media/screenshots/Screenshot_20230823_222539_Roblox_EALRYJEPEG2.jpg",
@@ -1107,7 +1108,8 @@ const chronicleEntries = [
                     es: "JEPEG antiguo cocinero, 23 de agosto de 2023",
                     uk: "Старий ЖЕПЕГ-кухар, 23 серпня 2023 року",
                     he: "JEPEG ישן טבח, 23 באוגוסט 2023"
-                }
+                },
+                fit: "contain"
             }
         ]
     },

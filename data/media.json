@@ -3241,6 +3241,45 @@
                 }
     },
     {
+        "id":  "screenshots-broccoljerlaldo",
+        "category":  "screenshots",
+        "src":  "media/screenshots/broccoljerlaldo.png",
+        "title":  {
+                      "en":  "broccoljerlaldo",
+                      "ru":  "broccoljerlaldo"
+                  },
+        "alt":  {
+                    "en":  "broccoljerlaldo",
+                    "ru":  "broccoljerlaldo"
+                }
+    },
+    {
+        "id":  "screenshots-broccolll",
+        "category":  "screenshots",
+        "src":  "media/screenshots/broccolll.png",
+        "title":  {
+                      "en":  "broccolll",
+                      "ru":  "broccolll"
+                  },
+        "alt":  {
+                    "en":  "broccolll",
+                    "ru":  "broccolll"
+                }
+    },
+    {
+        "id":  "screenshots-broccolll2",
+        "category":  "screenshots",
+        "src":  "media/screenshots/broccolll2.png",
+        "title":  {
+                      "en":  "broccolll 2",
+                      "ru":  "broccolll 2"
+                  },
+        "alt":  {
+                    "en":  "broccolll 2",
+                    "ru":  "broccolll 2"
+                }
+    },
+    {
         "id":  "screenshots-brocol",
         "category":  "screenshots",
         "src":  "media/screenshots/brocol.png",
@@ -3501,6 +3540,19 @@
                 }
     },
     {
+        "id":  "screenshots-jerald-what",
+        "category":  "screenshots",
+        "src":  "media/screenshots/Jerald...what.mp4",
+        "title":  {
+                      "en":  "Jerald...what",
+                      "ru":  "Jerald...what"
+                  },
+        "alt":  {
+                    "en":  "Jerald...what",
+                    "ru":  "Jerald...what"
+                }
+    },
+    {
         "id":  "screenshots-jeraldgarrysmodgif",
         "category":  "screenshots",
         "src":  "media/screenshots/jeraldgarrysmodgif.mp4",
@@ -3514,6 +3566,32 @@
                 }
     },
     {
+        "id":  "screenshots-jerald-king",
+        "category":  "screenshots",
+        "src":  "media/screenshots/JeraldKing.mp4",
+        "title":  {
+                      "en":  "Jerald King",
+                      "ru":  "Jerald King"
+                  },
+        "alt":  {
+                    "en":  "Jerald King",
+                    "ru":  "Jerald King"
+                }
+    },
+    {
+        "id":  "screenshots-jerald-old-new",
+        "category":  "screenshots",
+        "src":  "media/screenshots/JeraldOldNew.mp4",
+        "title":  {
+                      "en":  "Jerald Old New",
+                      "ru":  "Jerald Old New"
+                  },
+        "alt":  {
+                    "en":  "Jerald Old New",
+                    "ru":  "Jerald Old New"
+                }
+    },
+    {
         "id":  "screenshots-jeraldspinner",
         "category":  "screenshots",
         "src":  "media/screenshots/jeraldspinner.png",
@@ -3524,19 +3602,6 @@
         "alt":  {
                     "en":  "jeraldspinner",
                     "ru":  "jeraldspinner"
-                }
-    },
-    {
-        "id":  "screenshots-jerlaldo",
-        "category":  "screenshots",
-        "src":  "media/screenshots/jerlaldo.png",
-        "title":  {
-                      "en":  "jerlaldo",
-                      "ru":  "jerlaldo"
-                  },
-        "alt":  {
-                    "en":  "jerlaldo",
-                    "ru":  "jerlaldo"
                 }
     },
     {
@@ -3852,32 +3917,6 @@
                 }
     },
     {
-        "id":  "screenshots-rgreh-2",
-        "category":  "screenshots",
-        "src":  "media/screenshots/rgreh (2).png",
-        "title":  {
-                      "en":  "rgreh (2)",
-                      "ru":  "rgreh (2)"
-                  },
-        "alt":  {
-                    "en":  "rgreh (2)",
-                    "ru":  "rgreh (2)"
-                }
-    },
-    {
-        "id":  "screenshots-rgreh",
-        "category":  "screenshots",
-        "src":  "media/screenshots/rgreh.png",
-        "title":  {
-                      "en":  "rgreh",
-                      "ru":  "rgreh"
-                  },
-        "alt":  {
-                    "en":  "rgreh",
-                    "ru":  "rgreh"
-                }
-    },
-    {
         "id":  "screenshots-roblox-05-10-2022-22-07-14",
         "category":  "screenshots",
         "src":  "media/screenshots/Roblox 05.10.2022 22_07_14.png",
@@ -4047,45 +4086,6 @@
                 }
     },
     {
-        "id":  "screenshots-roblox-2023-05-20-19-48-52-trim",
-        "category":  "screenshots",
-        "src":  "media/screenshots/Roblox_2023-05-20_19-48-52_Trim.mp4",
-        "title":  {
-                      "en":  "Roblox 2023 05 20 19 48 52 Trim",
-                      "ru":  "Roblox 2023 05 20 19 48 52 Trim"
-                  },
-        "alt":  {
-                    "en":  "Roblox 2023 05 20 19 48 52 Trim",
-                    "ru":  "Roblox 2023 05 20 19 48 52 Trim"
-                }
-    },
-    {
-        "id":  "screenshots-roblox-2023-05-20-19-52-31-trim",
-        "category":  "screenshots",
-        "src":  "media/screenshots/Roblox_2023-05-20_19-52-31_Trim.mp4",
-        "title":  {
-                      "en":  "Roblox 2023 05 20 19 52 31 Trim",
-                      "ru":  "Roblox 2023 05 20 19 52 31 Trim"
-                  },
-        "alt":  {
-                    "en":  "Roblox 2023 05 20 19 52 31 Trim",
-                    "ru":  "Roblox 2023 05 20 19 52 31 Trim"
-                }
-    },
-    {
-        "id":  "screenshots-roblox-2023-05-20-19-57-08-trim",
-        "category":  "screenshots",
-        "src":  "media/screenshots/Roblox_2023-05-20_19-57-08_Trim.mp4",
-        "title":  {
-                      "en":  "Roblox 2023 05 20 19 57 08 Trim",
-                      "ru":  "Roblox 2023 05 20 19 57 08 Trim"
-                  },
-        "alt":  {
-                    "en":  "Roblox 2023 05 20 19 57 08 Trim",
-                    "ru":  "Roblox 2023 05 20 19 57 08 Trim"
-                }
-    },
-    {
         "id":  "screenshots-roblox-2023-05-20-20-05-33",
         "category":  "screenshots",
         "src":  "media/screenshots/Roblox_2023-05-20_20-05-33.mp4",
@@ -4138,35 +4138,35 @@
                 }
     },
     {
-        "id":  "screenshots-rose-pedro-in-countrol-europe",
+        "id":  "screenshots-rose-pedro-in-control-europe",
         "category":  "screenshots",
-        "src":  "media/screenshots/RosePedroInCountrolEurope.png",
+        "src":  "media/screenshots/RosePedroInControlEurope.png",
         "title":  {
-                      "en":  "Rose Pedro in Countrol Europe · 2025",
-                      "ru":  "Rose Pedro в Countrol Europe · 2025"
+                      "en":  "Rose Pedro In Control Europe",
+                      "ru":  "Rose Pedro In Control Europe"
                   },
         "alt":  {
-                    "en":  "Rose Pedro in Countrol Europe screenshot from 2025",
-                    "ru":  "Скриншот Rose Pedro в Countrol Europe, 2025 год"
+                    "en":  "Rose Pedro In Control Europe",
+                    "ru":  "Rose Pedro In Control Europe"
                 }
     },
     {
-        "id":  "screenshots-rose-pedro-in-countrol-europe-2",
+        "id":  "screenshots-rose-pedro-in-control-europe-2",
         "category":  "screenshots",
-        "src":  "media/screenshots/RosePedroInCountrolEurope_2.png",
+        "src":  "media/screenshots/RosePedroInControlEurope_2.png",
         "title":  {
-                      "en":  "Rose Pedro in Countrol Europe · 2025 (2)",
-                      "ru":  "Rose Pedro в Countrol Europe · 2025 (2)"
+                      "en":  "Rose Pedro In Control Europe 2",
+                      "ru":  "Rose Pedro In Control Europe 2"
                   },
         "alt":  {
-                    "en":  "Second Rose Pedro in Countrol Europe screenshot from 2025",
-                    "ru":  "Второй скриншот Rose Pedro в Countrol Europe, 2025 год"
+                    "en":  "Rose Pedro In Control Europe 2",
+                    "ru":  "Rose Pedro In Control Europe 2"
                 }
     },
     {
-        "id":  "screenshots-rth",
+        "id":  "screenshots-gclub",
         "category":  "screenshots",
-        "src":  "media/screenshots/rth.png",
+        "src":  "media/screenshots/gclub.png",
         "title":  {
                       "en":  "rth",
                       "ru":  "rth"
