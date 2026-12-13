@@ -1785,7 +1785,8 @@ html[lang="he"] .hero-title-suffix {
     place-items: center;
 }
 
-.media-image-frame img {
+.media-image-frame img,
+.media-image-frame video {
     display: block;
     box-sizing: border-box;
     min-width: 0;

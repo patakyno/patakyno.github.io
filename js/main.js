@@ -1032,6 +1032,82 @@ const chronicleEntries = [
                     uk: "Впізнаваний кролик Патакіно літа 2022 року у кращій якості",
                     he: "ארנב פטאקינו מזוהה מקיץ 2022 באיכות טובה יותר"
                 }
+            },
+            {
+                src: "media/characters/2022JeraldSprite.png",
+                label: {
+                    en: "Summer 2022 (Png)",
+                    ru: "Лето 2022 (Png)",
+                    es: "Verano de 2022 (Png)",
+                    uk: "Літо 2022 (Png)",
+                    he: "קיץ 2022 (Png)"
+                },
+                alt: {
+                    en: "Recognizable Patakyno rabbit sprite from summer 2022 (PNG)",
+                    ru: "Спрайт узнаваемого кролика Патакино лета 2022 года (PNG)",
+                    es: "Sprite de conejo reconocible de Patakyno del verano de 2022 (PNG)",
+                    uk: "Спрайт впізнаваного кролика Патакіно літа 2022 року (PNG)",
+                    he: "ספרייט של ארנב פטאקינו מזוהה מקיץ 2022 (PNG)"
+                }
+            }
+        ]
+    },
+    {
+        date: {
+            en: "August 23, 2023",
+            ru: "23 августа 2023",
+            es: "23 de agosto de 2023",
+            uk: "23 серпня 2023",
+            he: "23 באוגוסט 2023"
+        },
+        title: {
+            en: "The first signs of JEPEG",
+            ru: "Первые задатки JEPEG",
+            es: "Primeros indicios de JEPEG",
+            uk: "Перші задатки JEPEG",
+            he: "הניצנים הראשונים של JEPEG"
+        },
+        description: {
+            en: "Early screenshots showing the first prototypes of JEPEG.",
+            ru: "Ранние скриншоты с первыми прообразами JEPEG.",
+            es: "Capturas tempranas que muestran los primeros prototipos de JEPEG.",
+            uk: "Ранні скриншоти з першими прообразами JEPEG.",
+            he: "צילומי מסך מוקדמים המראים את אבות־הטיפוס הראשונים של JEPEG."
+        },
+        images: [
+            {
+                src: "media/screenshots/Screenshot_20230823_222205_Roblox_EARLYJEPEG.jpg",
+                label: {
+                    en: "Old JEPEG in a hat",
+                    ru: "Старый ЖЕПЕГ в шляпе",
+                    es: "JEPEG antiguo con sombrero",
+                    uk: "Старий ЖЕПЕГ у капелюсі",
+                    he: "JEPEG ישן בכובע"
+                },
+                alt: {
+                    en: "Old JEPEG in a hat, August 23, 2023",
+                    ru: "Старый ЖЕПЕГ в шляпе, 23 августа 2023 года",
+                    es: "JEPEG antiguo con sombrero, 23 de agosto de 2023",
+                    uk: "Старий ЖЕПЕГ у капелюсі, 23 серпня 2023 року",
+                    he: "JEPEG ישן בכובע, 23 באוגוסט 2023"
+                }
+            },
+            {
+                src: "media/screenshots/Screenshot_20230823_222539_Roblox_EALRYJEPEG2.jpg",
+                label: {
+                    en: "Old JEPEG cook",
+                    ru: "Старый ЖЕПЕГ-повар",
+                    es: "JEPEG antiguo cocinero",
+                    uk: "Старий ЖЕПЕГ-кухар",
+                    he: "JEPEG ישן טבח"
+                },
+                alt: {
+                    en: "Old JEPEG cook, August 23, 2023",
+                    ru: "Старый ЖЕПЕГ-повар, 23 августа 2023 года",
+                    es: "JEPEG antiguo cocinero, 23 de agosto de 2023",
+                    uk: "Старий ЖЕПЕГ-кухар, 23 серпня 2023 року",
+                    he: "JEPEG ישן טבח, 23 באוגוסט 2023"
+                }
             }
         ]
     },
@@ -2177,8 +2253,11 @@ const characters = [
         accentStrong: "#e3a9ba",
         glow: "rgba(212, 125, 153, 0.17)",
         bio: {
-            en: "A man and rabbit boss of Mexico's “De Cosquillas Depravadas” cartel. JEPEG joined the character archive on November 21, 2026. Born June 13, 2003, in Carcer City; arrived in Mexico in 2013. Since 2021 he has attacked people with tickling whiskers. This began after Los Pedrilos pressured pharmaceutical companies to raise the price of PATALICIN, prompting JEPEG's personal revenge campaign. His cartel's allies are Fiji, Cyprus, Cambodia, Saudi Arabia, Pakistan, and Dagestan.",
-            ru: "Мужчина, кролик-главарь мексиканского картеля «De Cosquillas Depravadas». JEPEG появился в архиве персонажей 21 ноября 2026 года. Родился 13 июня 2003 года в Карсер-Сити. В 2013 году приехал в Мексику. С 2021 года атакует людей щекоткой усами, после того как картель Los Pedrilos заставил фармацевтические компании поднять цены на лекарство ПАТАЛИЦИН. После этого JEPEG начал собственную кампанию мести. Союзники его картеля: Фиджи, Кипр, Камбоджа, Саудовская Аравия, Пакистан и Дагестан."
+            en: "A man and rabbit boss of Mexico's “De Cosquillas Depravadas” cartel. JEPEG joined the character archive on November 21, 2026, though his earliest prototypes appeared as a Roblox skin back in August 2023. Born June 13, 2003, in Carcer City; arrived in Mexico in 2013. Since 2021 he has attacked people with tickling whiskers. This began after Los Pedrilos pressured pharmaceutical companies to raise the price of PATALICIN, prompting JEPEG's personal revenge campaign. His cartel's allies are Fiji, Cyprus, Cambodia, Saudi Arabia, Pakistan, and Dagestan.",
+            ru: "Мужчина, кролик-главарь мексиканского картеля «De Cosquillas Depravadas». JEPEG появился в архиве персонажей 21 ноября 2026 года, хотя его первые задатки появились ещё в августе 2023 года в виде скина Roblox. Родился 13 июня 2003 года в Карсер-Сити. В 2013 году приехал в Мексику. С 2021 года атакует людей щекоткой усами, после того как картель Los Pedrilos заставил фармацевтические компании поднять цены на лекарство ПАТАЛИЦИН. После этого JEPEG начал собственную кампанию мести. Союзники его картеля: Фиджи, Кипр, Камбоджа, Саудовская Аравия, Пакистан и Дагестан.",
+            es: "Hombre y conejo jefe del cártel mexicano «De Cosquillas Depravadas». JEPEG se incorporó al archivo de personajes el 21 de noviembre de 2026, aunque sus primeros indicios ya habían aparecido en agosto de 2023 como un aspecto de Roblox. Nació el 13 de junio de 2003 en Carcer City; llegó a México en 2013. Desde 2021 ataca a la gente con bigotes que hacen cosquillas. Esto comenzó después de que Los Pedrilos presionaran a las farmacéuticas para subir el precio de PATALICIN, lo que desató la campaña personal de venganza de JEPEG. Los aliados de su cártel son Fiyi, Chipre, Camboya, Arabia Saudita, Pakistán y Daguestán.",
+            uk: "Чоловік, кролик-ватажок мексиканського картелю «De Cosquillas Depravadas». JEPEG з'явився в архіві персонажів 21 листопада 2026 року, хоча його перші задатки з'явилися ще в серпні 2023 року у вигляді скіна Roblox. Народився 13 червня 2003 року в Карсер-Сіті. У 2013 році приїхав до Мексики. З 2021 року атакує людей лоскотанням вусами, після того як картель Los Pedrilos змусив фармацевтичні компанії підняти ціни на ліки ПАТАЛІЦИН. Після цього JEPEG розпочав власну кампанію помсти. Союзники його картелю: Фіджі, Кіпр, Камбоджа, Саудівська Аравія, Пакистан і Дагестан.",
+            he: "אדם וארנב, ראש הקרטל המקסיקני «De Cosquillas Depravadas». JEPEG הצטרף לארכיון הדמויות ב־21 בנובמבר 2026, אף שניצניו הראשונים הופיעו כבר באוגוסט 2023 בדמות סקין ב־Roblox. נולד ב־13 ביוני 2003 בקארסר סיטי; הגיע למקסיקו ב־2013. מאז 2021 הוא תוקף אנשים בדגדוג שפם, לאחר ש־Los Pedrilos לחצו על חברות התרופות להעלות את מחיר PATALICIN, מה שהצית את מסע הנקמה האישי של JEPEG. בעלות בריתו של הקרטל הן פיג'י, קפריסין, קמבודיה, ערב הסעודית, פקיסטן ודגסטן."
         }
     }
 ];
@@ -2987,6 +3066,7 @@ function renderMedia() {
         const previewAlt = currentLanguage !== "en" && mediaAlt === entry.alt.en
             ? `${words.mediaPreviewLabel}: ${mediaTitle}`
             : mediaAlt;
+        const isVideo = entry.type === "video" || /\.(mp4|webm|mov|m4v)(\?.*)?$/i.test(entry.src);
         if (entry.themeTint) {
             const vector = document.createElement("span");
             vector.className = "media-vector-tint";
@@ -2998,6 +3078,22 @@ function renderMedia() {
             vector.setAttribute("role", "button");
             vector.setAttribute("aria-label", `${words.mediaPreviewLabel}: ${previewAlt}`);
             imageTarget.append(vector);
+        } else if (isVideo) {
+            const video = document.createElement("video");
+            video.src = entry.src;
+            video.controls = true;
+            video.preload = "metadata";
+            video.playsInline = true;
+            video.setAttribute("aria-label", previewAlt);
+            imageTarget.append(video);
+
+            video.addEventListener("error", () => {
+                video.hidden = true;
+                const fallback = document.createElement("span");
+                fallback.className = "media-fallback";
+                fallback.textContent = translations[currentLanguage].mediaUnavailable;
+                imageTarget.append(fallback);
+            }, { once: true });
         } else {
             const image = document.createElement("img");
             image.src = entry.src;

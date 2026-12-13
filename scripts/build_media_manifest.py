@@ -10,6 +10,8 @@ MEDIA_ROOT = ROOT / "media"
 METADATA_PATH = ROOT / "data" / "media-metadata.json"
 OUTPUT_PATH = ROOT / "data" / "media.json"
 IMAGE_EXTENSIONS = {".avif", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"}
+VIDEO_EXTENSIONS = {".m4v", ".mov", ".mp4", ".webm"}
+MEDIA_EXTENSIONS = IMAGE_EXTENSIONS | VIDEO_EXTENSIONS
 
 
 def humanize(filename):
@@ -62,7 +64,7 @@ def main():
             continue
 
         for image_path in sorted(category_path.iterdir()):
-            if not image_path.is_file() or not image_path.name.lower().endswith(tuple(IMAGE_EXTENSIONS)):
+            if not image_path.is_file() or not image_path.name.lower().endswith(tuple(MEDIA_EXTENSIONS)):
                 continue
 
             source = image_path.relative_to(ROOT).as_posix()
