@@ -3514,19 +3514,6 @@
                 }
     },
     {
-        "id":  "screenshots-image-2025-10-26-13-30-08",
-        "category":  "screenshots",
-        "src":  "media/screenshots/image_2025-10-26_13-30-08.png",
-        "title":  {
-                      "en":  "image 2025 10 26 13 30 08",
-                      "ru":  "image 2025 10 26 13 30 08"
-                  },
-        "alt":  {
-                    "en":  "image 2025 10 26 13 30 08",
-                    "ru":  "image 2025 10 26 13 30 08"
-                }
-    },
-    {
         "id":  "screenshots-img-2846",
         "category":  "screenshots",
         "src":  "media/screenshots/IMG_2846.jpg",
@@ -3696,16 +3683,16 @@
                 }
     },
     {
-        "id":  "screenshots-pe-jerald-cooking",
+        "id":  "screenshots-jerald-cooking",
         "category":  "screenshots",
-        "src":  "media/screenshots/Pe_jerald_cooking.png",
+        "src":  "media/screenshots/jerald_cooking.png",
         "title":  {
-                      "en":  "Pe jerald cooking",
-                      "ru":  "Pe jerald cooking"
+                      "en":  "jerald cooking",
+                      "ru":  "jerald cooking"
                   },
         "alt":  {
-                    "en":  "Pe jerald cooking",
-                    "ru":  "Pe jerald cooking"
+                    "en":  "jerald cooking",
+                    "ru":  "jerald cooking"
                 }
     },
     {
