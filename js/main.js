@@ -141,8 +141,8 @@ const translations = {
         pinkScarfSprite: "Pink scarf",
         blackScarfSprite: "Black scarf",
         whiteScarfSprite: "White scarf",
-        janeDefaultSprite: "Jane",
-        janeAltSprite: "Alt",
+        jennieDefaultSprite: "Jennie",
+        jennieAltSprite: "Alt",
         aboutPageEyebrow: "ABOUT THE UNIVERSE",
         backHome: "Back to home"
     },
@@ -286,8 +286,8 @@ const translations = {
         pinkScarfSprite: "Розовый шарф",
         blackScarfSprite: "Чёрный шарф",
         whiteScarfSprite: "Белый шарф",
-        janeDefaultSprite: "Джейн",
-        janeAltSprite: "Альт",
+        jennieDefaultSprite: "Джейн",
+        jennieAltSprite: "Альт",
         aboutPageEyebrow: "О ВСЕЛЕННОЙ",
         backHome: "На главную"
     },
@@ -431,8 +431,8 @@ const translations = {
         pinkScarfSprite: "Bufanda rosa",
         blackScarfSprite: "Bufanda negra",
         whiteScarfSprite: "Bufanda blanca",
-        janeDefaultSprite: "Jane",
-        janeAltSprite: "Alt",
+        jennieDefaultSprite: "Jennie",
+        jennieAltSprite: "Alt",
         aboutPageEyebrow: "SOBRE EL UNIVERSO",
         backHome: "Volver al inicio"
     },
@@ -576,8 +576,8 @@ const translations = {
         pinkScarfSprite: "Рожевий шарф",
         blackScarfSprite: "Чорний шарф",
         whiteScarfSprite: "Білий шарф",
-        janeDefaultSprite: "Джейн",
-        janeAltSprite: "Альт",
+        jennieDefaultSprite: "Джейн",
+        jennieAltSprite: "Альт",
         aboutPageEyebrow: "ПРО ВСЕСВІТ",
         backHome: "На головну"
     },
@@ -721,8 +721,8 @@ const translations = {
         pinkScarfSprite: "צעיף ורוד",
         blackScarfSprite: "צעיף שחור",
         whiteScarfSprite: "צעיף לבן",
-        janeDefaultSprite: "ג'יין",
-        janeAltSprite: "חלופי",
+        jennieDefaultSprite: "ג'יין",
+        jennieAltSprite: "חלופי",
         aboutPageEyebrow: "על היקום",
         backHome: "חזרה לדף הבית"
     }
@@ -1941,51 +1941,51 @@ const chronicleEntries = [
             he: "2025–2026"
         },
         title: {
-            en: "Jane appears",
+            en: "Jennie appears",
             ru: "Появляется Джейн",
-            es: "Aparece Jane",
+            es: "Aparece Jennie",
             uk: "З'являється Джейн",
             he: "ג'יין מופיעה"
         },
         description: {
-            en: "Jane's photo in her modern look appeared around January 13, 2025, and she entered the story on September 28, 2026. Even earlier, Jerald had a face like hers (Pataka's face), meaning Jane has Pataka's face.",
+            en: "Jennie's photo in her modern look appeared around January 13, 2025, and she entered the story on September 28, 2026. Even earlier, Jerald had a face like hers (Pataka's face), meaning Jennie has Pataka's face.",
             ru: "Её фото в современном виде появилось примерно 13 января 2025 года, а в сюжет она вошла 28 сентября 2026 года. Ещё раньше у Джеральда было лицо как у неё (Pataka's face), то есть у Джейн лицо как у Патаки.",
-            es: "Su foto con su aspecto moderno apareció alrededor del 13 de enero de 2025, y entró en la historia el 28 de septiembre de 2026. Incluso antes, Jerald tenía un rostro como el suyo (Pataka's face), es decir, Jane tiene el rostro de Pataka.",
+            es: "Su foto con su aspecto moderno apareció alrededor del 13 de enero de 2025, y entró en la historia el 28 de septiembre de 2026. Incluso antes, Jerald tenía un rostro como el suyo (Pataka's face), es decir, Jennie tiene el rostro de Pataka.",
             uk: "Її фото в сучасному вигляді з'явилося приблизно 13 січня 2025 року, а в сюжет вона увійшла 28 вересня 2026 року. Ще раніше у Джеральда було обличчя як у неї (Pataka's face), тобто у Джейн обличчя як у Патаки.",
             he: "תמונתה במראה המודרני הופיעה בערך ב־13 בינואר 2025, והיא נכנסה לעלילה ב־28 בספטמבר 2026. עוד קודם לכן היה לג'ראלד פנים כמו שלה (Pataka's face), כלומר לג'יין יש פנים כמו של פטאקה."
         },
         images: [
             {
-                src: "media/characters/Jane.png",
+                src: "media/characters/Jennie.png",
                 label: {
-                    en: "Jane",
+                    en: "Jennie",
                     ru: "Джейн",
-                    es: "Jane",
+                    es: "Jennie",
                     uk: "Джейн",
                     he: "ג'יין"
                 },
                 alt: {
-                    en: "Jane character sprite (Pataka's face)",
+                    en: "Jennie character sprite (Pataka's face)",
                     ru: "Спрайт Джейн (лицо Патаки)",
-                    es: "Sprite de Jane (rostro de Pataka)",
+                    es: "Sprite de Jennie (rostro de Pataka)",
                     uk: "Спрайт Джейн (обличчя Патаки)",
                     he: "הספרייט של ג'יין (פני פטאקה)"
                 },
                 fit: "sprite"
             },
             {
-                src: "media/characters/AltJane.png",
+                src: "media/characters/AltJennie.png",
                 label: {
-                    en: "Alt Jane (different face)",
+                    en: "Alt Jennie (different face)",
                     ru: "Alt Джейн (другое лицо)",
-                    es: "Alt Jane (otro rostro)",
+                    es: "Alt Jennie (otro rostro)",
                     uk: "Alt Джейн (інше обличчя)",
                     he: "Alt ג'יין (פנים אחרות)"
                 },
                 alt: {
-                    en: "Alternate Jane character sprite with a different face, no longer Pataka's face",
+                    en: "Alternate Jennie character sprite with a different face, no longer Pataka's face",
                     ru: "Альтернативный спрайт Джейн с другим лицом, уже не Pataka's face",
-                    es: "Sprite alternativo de Jane con otro rostro, ya no el de Pataka",
+                    es: "Sprite alternativo de Jennie con otro rostro, ya no el de Pataka",
                     uk: "Альтернативний спрайт Джейн з іншим обличчям, уже не Pataka's face",
                     he: "ספרייט חלופי של ג'יין עם פנים אחרות, כבר לא פני פטאקה"
                 },
@@ -2069,7 +2069,7 @@ const characters = [
         }
     },
     {
-        id: "gerald",
+        id: "jerald",
         name: { en: "Jerald", ru: "Джеральд" },
         country: "venezuela",
         role: { en: "Leader of Venezuela", ru: "Лидер Венесуэлы" },
@@ -2084,9 +2084,9 @@ const characters = [
         accentStrong: "#f1eee5",
         glow: "rgba(227, 224, 212, 0.14)",
         bio: {
-            en: "Leader of Venezuela. A man with a good sense of humour and a slightly crazy streak. His older sister is Jane, and his cousin is Edward. The first Roblox rabbit avatars included an early Jerald prototype; his embryo form appeared in spring 2022, followed by a recognizable rabbit on June 5. Came to power on October 31, 2023. Born November 29, 2005, in Ottawa, Canada.",
+            en: "Leader of Venezuela. A man with a good sense of humour and a slightly crazy streak. His older sister is Jennie, and his cousin is Edward. The first Roblox rabbit avatars included an early Jerald prototype; his embryo form appeared in spring 2022, followed by a recognizable rabbit on June 5. Came to power on October 31, 2023. Born November 29, 2005, in Ottawa, Canada.",
             ru: "Лидер Венесуэлы. Мужчина, довольно юморной и слегка сумасшедший. Его старшая сестра — Джейн, а двоюродный брат — Эдвард. Среди первых кроликов-аватаров Roblox был ранний прототип Джеральда; его зародышевая форма появилась весной 2022 года, а узнаваемый кролик — 5 июня. Пришёл к власти 31 октября 2023 года. Родился 29 ноября 2005 года в Оттаве, Канада.",
-            es: "Líder de Venezuela. Un hombre con buen sentido del humor y un toque algo loco. Su hermana mayor es Jane y su primo es Edward. Los primeros avatares de conejos en Roblox incluían un prototipo temprano de Jerald; su forma embrionaria apareció en la primavera de 2022, seguida de un conejo reconocible el 5 de junio. Llegó al poder el 31 de octubre de 2023. Nació el 29 de noviembre de 2005 en Ottawa, Canadá.",
+            es: "Líder de Venezuela. Un hombre con buen sentido del humor y un toque algo loco. Su hermana mayor es Jennie y su primo es Edward. Los primeros avatares de conejos en Roblox incluían un prototipo temprano de Jerald; su forma embrionaria apareció en la primavera de 2022, seguida de un conejo reconocible el 5 de junio. Llegó al poder el 31 de octubre de 2023. Nació el 29 de noviembre de 2005 en Ottawa, Canadá.",
             uk: "Лідер Венесуели. Чоловік із гарним почуттям гумору та трохи божевільною жилкою. Його старша сестра — Джейн, а двоюрідний брат — Едвард. Серед перших кроликів-аватарів Roblox був ранній прототип Джеральда; його зародкова форма з'явилася навесні 2022 року, а впізнаваний кролик — 5 червня. Прийшов до влади 31 жовтня 2023 року. Народився 29 листопада 2005 року в Оттаві, Канада.",
             he: "מנהיג ונצואלה. אדם עם חוש הומור טוב וקצת טירוף. אחותו הגדולה היא ג'יין, ובן דודו הוא אדוארד. בין אווטארי הארנבים הראשונים ב־Roblox היה אב־טיפוס מוקדם של ג'ראלד; צורתו העוברית הופיעה באביב 2022, ואחריה ארנב מזוהה ב־5 ביוני. עלה לשלטון ב־31 באוקטובר 2023. נולד ב־29 בנובמבר 2005 באוטווה, קנדה."
         }
@@ -2328,8 +2328,8 @@ const characters = [
         }
     },
     {
-        id: "jane",
-        name: { en: "Jane", ru: "Джейн", es: "Jane", uk: "Джейн", he: "ג'יין" },
+        id: "jennie",
+        name: { en: "Jennie", ru: "Джейн", es: "Jennie", uk: "Джейн", he: "ג'יין" },
         country: "venezuela",
         role: {
             en: "Jerald's advisor",
@@ -2352,18 +2352,18 @@ const characters = [
             uk: "Венесуела",
             he: "ונצואלה"
         },
-        image: "media/characters/Jane.png",
+        image: "media/characters/Jennie.png",
         spriteOptions: [
-            { id: "jane-default", image: "media/characters/Jane.png", label: "janeDefaultSprite" },
-            { id: "jane-alt", image: "media/characters/AltJane.png", label: "janeAltSprite" }
+            { id: "jennie-default", image: "media/characters/Jennie.png", label: "jennieDefaultSprite" },
+            { id: "jennie-alt", image: "media/characters/AltJennie.png", label: "jennieAltSprite" }
         ],
         accent: "#b56982",
         accentStrong: "#d68da5",
         glow: "rgba(181, 105, 130, 0.18)",
         bio: {
-            en: "Jerald's older sister and advisor, living in Venezuela. Jane resembles an early prototype of Jerald and wears a bow instead of Jerald's scarf. Born March 9, 2002.",
+            en: "Jerald's older sister and advisor, living in Venezuela. Jennie resembles an early prototype of Jerald and wears a bow instead of Jerald's scarf. Born March 9, 2002.",
             ru: "Старшая сестра и советник Джеральда, живёт в Венесуэле. Джейн похожа на ранний прототип Джеральда и носит бант вместо шарфа Джеральда. Родилась 9 марта 2002 года.",
-            es: "Hermana mayor y consejera de Jerald, vive en Venezuela. Jane se parece a un prototipo temprano de Jerald y lleva un lazo en lugar de la bufanda de Jerald. Nació el 9 de marzo de 2002.",
+            es: "Hermana mayor y consejera de Jerald, vive en Venezuela. Jennie se parece a un prototipo temprano de Jerald y lleva un lazo en lugar de la bufanda de Jerald. Nació el 9 de marzo de 2002.",
             uk: "Старша сестра та радниця Джеральда, живе у Венесуелі. Джейн схожа на ранній прототип Джеральда і носить бант замість шарфа Джеральда. Народилася 9 березня 2002 року.",
             he: "אחותו הגדולה ויועצתו של ג'ראלד, מתגוררת בוונצואלה. ג'יין דומה לאב־טיפוס מוקדם של ג'ראלד ועונדת פפיון במקום הצעיף של ג'ראלד. נולדה ב־9 במרץ 2002."
         }
@@ -2483,7 +2483,7 @@ const mediaMeaningGroups = [
     ["tony-louie", ["tony", "louie"]],
     ["ratman", ["ratman", "boshmak"]],
     ["cellophane", ["cellophane"]],
-    ["jane", ["jane", "jennie"]],
+    ["jennie", ["jennie", "jennie"]],
     ["jepeg", ["jepeg"]],
     ["other", []]
 ];

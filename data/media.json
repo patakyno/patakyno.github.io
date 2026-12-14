@@ -282,15 +282,15 @@
     }
   },
   {
-    "id": "alt-jane",
+    "id": "alt-jennie",
     "category": "characters",
-    "src": "media/characters/AltJane.png",
+    "src": "media/characters/AltJennie.png",
     "title": {
-      "en": "Alt Jane",
+      "en": "Alt Jennie",
       "ru": "Альт Джейн"
     },
     "alt": {
-      "en": "Alt Jane character portrait",
+      "en": "Alt Jennie character portrait",
       "ru": "Портрет альтернативной Джейн"
     }
   },
@@ -568,20 +568,20 @@
     }
   },
   {
-    "id": "jane",
+    "id": "jennie",
     "category": "characters",
-    "src": "media/characters/Jane.png",
+    "src": "media/characters/Jennie.png",
     "title": {
-      "en": "Jane",
+      "en": "Jennie",
       "ru": "Джейн"
     },
     "alt": {
-      "en": "Jane character portrait",
+      "en": "Jennie character portrait",
       "ru": "Портрет персонажа Джейн"
     }
   },
   {
-    "id": "gerald",
+    "id": "jerald",
     "category": "characters",
     "src": "media/characters/Jerald.png",
     "title": {
@@ -2980,15 +2980,15 @@
     }
   },
   {
-    "id": "ummm-jane",
+    "id": "ummm-jennie",
     "category": "other",
-    "src": "media/other/UmmmJane.jpg",
+    "src": "media/other/UmmmJennie.jpg",
     "title": {
-      "en": "Ummm Jane",
+      "en": "Ummm Jennie",
       "ru": "Ummm Джейн"
     },
     "alt": {
-      "en": "Ummm Jane",
+      "en": "Ummm Jennie",
       "ru": "Ummm Джейн"
     }
   },
