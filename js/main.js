@@ -1563,6 +1563,67 @@ const chronicleEntries = [
         }]
     },
     {
+        date: {
+            en: "January 13, 2025 – September 29, 2026",
+            ru: "13 января 2025 — 29 сентября 2026",
+            es: "13 de enero de 2025 – 29 de septiembre de 2026",
+            uk: "13 січня 2025 — 29 вересня 2026",
+            he: "13 בינואר 2025 – 29 בספטמבר 2026"
+        },
+        title: {
+            en: "Jennie appears",
+            ru: "Появляется Джейн",
+            es: "Aparece Jennie",
+            uk: "З'являється Джейн",
+            he: "ג'יין מופיעה"
+        },
+        description: {
+            en: "Jennie's photo in her modern look appeared around January 13, 2025, and she entered the story on September 29, 2026. Even earlier, Jerald had a face like hers (Pataka's face), meaning Jennie has Pataka's face.",
+            ru: "Её фото в современном виде появилось примерно 13 января 2025 года, а в сюжет она вошла 29 сентября 2026 года. Ещё раньше у Джеральда было лицо как у неё (Pataka's face), то есть у Джейн лицо как у Патаки.",
+            es: "Su foto con su aspecto moderno apareció alrededor del 13 de enero de 2025, y entró en la historia el 29 de septiembre de 2026. Incluso antes, Jerald tenía un rostro como el suyo (Pataka's face), es decir, Jennie tiene el rostro de Pataka.",
+            uk: "Її фото в сучасному вигляді з'явилося приблизно 13 січня 2025 року, а в сюжет вона увійшла 29 вересня 2026 року. Ще раніше у Джеральда було обличчя як у неї (Pataka's face), тобто у Джейн обличчя як у Патаки.",
+            he: "תמונתה במראה המודרני הופיעה בערך ב־13 בינואר 2025, והיא נכנסה לעלילה ב־29 בספטמבר 2026. עוד קודם לכן היה לג'ראלד פנים כמו שלה (Pataka's face), כלומר לג'יין יש פנים כמו של פטאקה."
+        },
+        images: [
+            {
+                src: "media/characters/Jennie.png",
+                label: {
+                    en: "Jennie",
+                    ru: "Джейн",
+                    es: "Jennie",
+                    uk: "Джейн",
+                    he: "ג'יין"
+                },
+                alt: {
+                    en: "Jennie character sprite (Pataka's face)",
+                    ru: "Спрайт Джейн (лицо Патаки)",
+                    es: "Sprite de Jennie (rostro de Pataka)",
+                    uk: "Спрайт Джейн (обличчя Патаки)",
+                    he: "הספרייט של ג'יין (פני פטאקה)"
+                },
+                fit: "sprite"
+            },
+            {
+                src: "media/characters/AltJennie.png",
+                label: {
+                    en: "Alt Jennie (different face)",
+                    ru: "Alt Джейн (другое лицо)",
+                    es: "Alt Jennie (otro rostro)",
+                    uk: "Alt Джейн (інше обличчя)",
+                    he: "Alt ג'יין (פנים אחרות)"
+                },
+                alt: {
+                    en: "Alternate Jennie character sprite with a different face, no longer Pataka's face",
+                    ru: "Альтернативный спрайт Джейн с другим лицом, уже не Pataka's face",
+                    es: "Sprite alternativo de Jennie con otro rostro, ya no el de Pataka",
+                    uk: "Альтернативний спрайт Джейн з іншим обличчям, уже не Pataka's face",
+                    he: "ספרייט חלופי של ג'יין с פנים אחרות, כבר לא פני פטאקה"
+                },
+                fit: "sprite"
+            }
+        ]
+    },
+    {
         type: "era",
         title: { en: "Patakyno and the formation of the universe", ru: "Патакино и становление вселенной" }
     },
@@ -1931,67 +1992,6 @@ const chronicleEntries = [
             en: "From August 14 to December 9, 2026, flags, coats of arms, and presidential standards were created for the countries of Patakia.",
             ru: "С 14 августа по 9 декабря 2026 года для стран Патакии были созданы флаги, гербы и президентские штандарты."
         }
-    },
-    {
-        date: {
-            en: "2025–2026",
-            ru: "2025–2026",
-            es: "2025–2026",
-            uk: "2025–2026",
-            he: "2025–2026"
-        },
-        title: {
-            en: "Jennie appears",
-            ru: "Появляется Джейн",
-            es: "Aparece Jennie",
-            uk: "З'являється Джейн",
-            he: "ג'יין מופיעה"
-        },
-        description: {
-            en: "Jennie's photo in her modern look appeared around January 13, 2025, and she entered the story on September 28, 2026. Even earlier, Jerald had a face like hers (Pataka's face), meaning Jennie has Pataka's face.",
-            ru: "Её фото в современном виде появилось примерно 13 января 2025 года, а в сюжет она вошла 28 сентября 2026 года. Ещё раньше у Джеральда было лицо как у неё (Pataka's face), то есть у Джейн лицо как у Патаки.",
-            es: "Su foto con su aspecto moderno apareció alrededor del 13 de enero de 2025, y entró en la historia el 28 de septiembre de 2026. Incluso antes, Jerald tenía un rostro como el suyo (Pataka's face), es decir, Jennie tiene el rostro de Pataka.",
-            uk: "Її фото в сучасному вигляді з'явилося приблизно 13 січня 2025 року, а в сюжет вона увійшла 28 вересня 2026 року. Ще раніше у Джеральда було обличчя як у неї (Pataka's face), тобто у Джейн обличчя як у Патаки.",
-            he: "תמונתה במראה המודרני הופיעה בערך ב־13 בינואר 2025, והיא נכנסה לעלילה ב־28 בספטמבר 2026. עוד קודם לכן היה לג'ראלד פנים כמו שלה (Pataka's face), כלומר לג'יין יש פנים כמו של פטאקה."
-        },
-        images: [
-            {
-                src: "media/characters/Jennie.png",
-                label: {
-                    en: "Jennie",
-                    ru: "Джейн",
-                    es: "Jennie",
-                    uk: "Джейн",
-                    he: "ג'יין"
-                },
-                alt: {
-                    en: "Jennie character sprite (Pataka's face)",
-                    ru: "Спрайт Джейн (лицо Патаки)",
-                    es: "Sprite de Jennie (rostro de Pataka)",
-                    uk: "Спрайт Джейн (обличчя Патаки)",
-                    he: "הספרייט של ג'יין (פני פטאקה)"
-                },
-                fit: "sprite"
-            },
-            {
-                src: "media/characters/AltJennie.png",
-                label: {
-                    en: "Alt Jennie (different face)",
-                    ru: "Alt Джейн (другое лицо)",
-                    es: "Alt Jennie (otro rostro)",
-                    uk: "Alt Джейн (інше обличчя)",
-                    he: "Alt ג'יין (פנים אחרות)"
-                },
-                alt: {
-                    en: "Alternate Jennie character sprite with a different face, no longer Pataka's face",
-                    ru: "Альтернативный спрайт Джейн с другим лицом, уже не Pataka's face",
-                    es: "Sprite alternativo de Jennie con otro rostro, ya no el de Pataka",
-                    uk: "Альтернативний спрайт Джейн з іншим обличчям, уже не Pataka's face",
-                    he: "ספרייט חלופי של ג'יין עם פנים אחרות, כבר לא פני פטאקה"
-                },
-                fit: "sprite"
-            }
-        ]
     },
     {
         date: { en: "November 21, 2026", ru: "21 ноября 2026" },
