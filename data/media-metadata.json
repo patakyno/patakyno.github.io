@@ -827,5 +827,40 @@
       "uk": "ВІДЧУВАЄШ? ПАТАЧНОСÇTY",
       "he": "את/ה מרגיש/ה? PATACHNOSŞTY"
     }
+  },
+  {
+    "id": "jane",
+    "category": "characters",
+    "src": "media/characters/Jane.png",
+    "title": { "en": "Jane", "ru": "Джейн" },
+    "alt": { "en": "Jane character portrait", "ru": "Портрет персонажа Джейн" }
+  },
+  {
+    "id": "alt-jane",
+    "category": "characters",
+    "src": "media/characters/AltJane.png",
+    "title": { "en": "Alt Jane", "ru": "Альт Джейн" },
+    "alt": { "en": "Alt Jane character portrait", "ru": "Портрет альтернативной Джейн" }
+  },
+  {
+    "id": "ummm-jane",
+    "category": "other",
+    "src": "media/other/UmmmJane.jpg",
+    "title": { "en": "Ummm Jane", "ru": "Ummm Джейн" },
+    "alt": { "en": "Ummm Jane", "ru": "Ummm Джейн" }
+  },
+  {
+    "id": "brazil-flag",
+    "category": "flags",
+    "src": "media/flags/Flag_of_Brazil.svg",
+    "title": { "en": "Flag of Brazil", "ru": "Флаг Бразилии" },
+    "alt": { "en": "Flag of Brazil", "ru": "Флаг Бразилии" }
+  },
+  {
+    "id": "roflandiya-2023-flag",
+    "category": "flags",
+    "src": "media/flags/2023_Roflandiya's_flag.png",
+    "title": { "en": "2023 Roflandiya flag", "ru": "Флаг Рофландии, 2023" },
+    "alt": { "en": "2023 flag of Roflandiya", "ru": "Флаг Рофландии 2023 года" }
   }
 ]

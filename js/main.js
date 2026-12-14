@@ -141,6 +141,8 @@ const translations = {
         pinkScarfSprite: "Pink scarf",
         blackScarfSprite: "Black scarf",
         whiteScarfSprite: "White scarf",
+        janeDefaultSprite: "Jane",
+        janeAltSprite: "Alt",
         aboutPageEyebrow: "ABOUT THE UNIVERSE",
         backHome: "Back to home"
     },
@@ -284,6 +286,8 @@ const translations = {
         pinkScarfSprite: "Розовый шарф",
         blackScarfSprite: "Чёрный шарф",
         whiteScarfSprite: "Белый шарф",
+        janeDefaultSprite: "Джейн",
+        janeAltSprite: "Альт",
         aboutPageEyebrow: "О ВСЕЛЕННОЙ",
         backHome: "На главную"
     },
@@ -427,6 +431,8 @@ const translations = {
         pinkScarfSprite: "Bufanda rosa",
         blackScarfSprite: "Bufanda negra",
         whiteScarfSprite: "Bufanda blanca",
+        janeDefaultSprite: "Jane",
+        janeAltSprite: "Alt",
         aboutPageEyebrow: "SOBRE EL UNIVERSO",
         backHome: "Volver al inicio"
     },
@@ -570,6 +576,8 @@ const translations = {
         pinkScarfSprite: "Рожевий шарф",
         blackScarfSprite: "Чорний шарф",
         whiteScarfSprite: "Білий шарф",
+        janeDefaultSprite: "Джейн",
+        janeAltSprite: "Альт",
         aboutPageEyebrow: "ПРО ВСЕСВІТ",
         backHome: "На головну"
     },
@@ -713,6 +721,8 @@ const translations = {
         pinkScarfSprite: "צעיף ורוד",
         blackScarfSprite: "צעיף שחור",
         whiteScarfSprite: "צעיף לבן",
+        janeDefaultSprite: "ג'יין",
+        janeAltSprite: "חלופי",
         aboutPageEyebrow: "על היקום",
         backHome: "חזרה לדף הבית"
     }
@@ -897,6 +907,13 @@ const countries = {
         image: "media/flags/Flag_of_France.svg",
         flag: "🇫🇷",
         alt: { en: "Flag of France", ru: "Флаг Франции" }
+    },
+    brazil: {
+        en: "Brazil",
+        ru: "Бразилия",
+        image: "media/flags/Flag_of_Brazil.svg",
+        flag: "🇧🇷",
+        alt: { en: "Flag of Brazil", ru: "Флаг Бразилии" }
     },
     unknown: { en: "Unknown", ru: "Неизвестно", mark: "?" }
 };
@@ -1916,6 +1933,67 @@ const chronicleEntries = [
         }
     },
     {
+        date: {
+            en: "2025–2026",
+            ru: "2025–2026",
+            es: "2025–2026",
+            uk: "2025–2026",
+            he: "2025–2026"
+        },
+        title: {
+            en: "Jane appears",
+            ru: "Появляется Джейн",
+            es: "Aparece Jane",
+            uk: "З'являється Джейн",
+            he: "ג'יין מופיעה"
+        },
+        description: {
+            en: "Jane's photo in her modern look appeared around January 13, 2025, and she entered the story on September 28, 2026. Even earlier, Jerald had a face like hers (Pataka's face), meaning Jane has Pataka's face.",
+            ru: "Её фото в современном виде появилось примерно 13 января 2025 года, а в сюжет она вошла 28 сентября 2026 года. Ещё раньше у Джеральда было лицо как у неё (Pataka's face), то есть у Джейн лицо как у Патаки.",
+            es: "Su foto con su aspecto moderno apareció alrededor del 13 de enero de 2025, y entró en la historia el 28 de septiembre de 2026. Incluso antes, Jerald tenía un rostro como el suyo (Pataka's face), es decir, Jane tiene el rostro de Pataka.",
+            uk: "Її фото в сучасному вигляді з'явилося приблизно 13 січня 2025 року, а в сюжет вона увійшла 28 вересня 2026 року. Ще раніше у Джеральда було обличчя як у неї (Pataka's face), тобто у Джейн обличчя як у Патаки.",
+            he: "תמונתה במראה המודרני הופיעה בערך ב־13 בינואר 2025, והיא נכנסה לעלילה ב־28 בספטמבר 2026. עוד קודם לכן היה לג'ראלד פנים כמו שלה (Pataka's face), כלומר לג'יין יש פנים כמו של פטאקה."
+        },
+        images: [
+            {
+                src: "media/characters/Jane.png",
+                label: {
+                    en: "Jane",
+                    ru: "Джейн",
+                    es: "Jane",
+                    uk: "Джейн",
+                    he: "ג'יין"
+                },
+                alt: {
+                    en: "Jane character sprite (Pataka's face)",
+                    ru: "Спрайт Джейн (лицо Патаки)",
+                    es: "Sprite de Jane (rostro de Pataka)",
+                    uk: "Спрайт Джейн (обличчя Патаки)",
+                    he: "הספרייט של ג'יין (פני פטאקה)"
+                },
+                fit: "sprite"
+            },
+            {
+                src: "media/characters/AltJane.png",
+                label: {
+                    en: "Alt Jane (different face)",
+                    ru: "Alt Джейн (другое лицо)",
+                    es: "Alt Jane (otro rostro)",
+                    uk: "Alt Джейн (інше обличчя)",
+                    he: "Alt ג'יין (פנים אחרות)"
+                },
+                alt: {
+                    en: "Alternate Jane character sprite with a different face, no longer Pataka's face",
+                    ru: "Альтернативный спрайт Джейн с другим лицом, уже не Pataka's face",
+                    es: "Sprite alternativo de Jane con otro rostro, ya no el de Pataka",
+                    uk: "Альтернативний спрайт Джейн з іншим обличчям, уже не Pataka's face",
+                    he: "ספרייט חלופי של ג'יין עם פנים אחרות, כבר לא פני פטאקה"
+                },
+                fit: "sprite"
+            }
+        ]
+    },
+    {
         date: { en: "November 21, 2026", ru: "21 ноября 2026" },
         title: { en: "JEPEG appears", ru: "Появляется JEPEG" },
         description: {
@@ -2006,8 +2084,11 @@ const characters = [
         accentStrong: "#f1eee5",
         glow: "rgba(227, 224, 212, 0.14)",
         bio: {
-            en: "Leader of Venezuela. A man with a good sense of humour and a slightly crazy streak. The first Roblox rabbit avatars included an early Jerald prototype; his embryo form appeared in spring 2022, followed by a recognizable rabbit on June 5. Came to power on October 31, 2023. Born November 29, 2005, in Ottawa, Canada.",
-            ru: "Лидер Венесуэлы. Мужчина, довольно юморной и слегка сумасшедший. Среди первых кроликов-аватаров Roblox был ранний прототип Джеральда; его зародышевая форма появилась весной 2022 года, а узнаваемый кролик — 5 июня. Пришёл к власти 31 октября 2023 года. Родился 29 ноября 2005 года в Оттаве, Канада."
+            en: "Leader of Venezuela. A man with a good sense of humour and a slightly crazy streak. His older sister is Jane, and his cousin is Edward. The first Roblox rabbit avatars included an early Jerald prototype; his embryo form appeared in spring 2022, followed by a recognizable rabbit on June 5. Came to power on October 31, 2023. Born November 29, 2005, in Ottawa, Canada.",
+            ru: "Лидер Венесуэлы. Мужчина, довольно юморной и слегка сумасшедший. Его старшая сестра — Джейн, а двоюродный брат — Эдвард. Среди первых кроликов-аватаров Roblox был ранний прототип Джеральда; его зародышевая форма появилась весной 2022 года, а узнаваемый кролик — 5 июня. Пришёл к власти 31 октября 2023 года. Родился 29 ноября 2005 года в Оттаве, Канада.",
+            es: "Líder de Venezuela. Un hombre con buen sentido del humor y un toque algo loco. Su hermana mayor es Jane y su primo es Edward. Los primeros avatares de conejos en Roblox incluían un prototipo temprano de Jerald; su forma embrionaria apareció en la primavera de 2022, seguida de un conejo reconocible el 5 de junio. Llegó al poder el 31 de octubre de 2023. Nació el 29 de noviembre de 2005 en Ottawa, Canadá.",
+            uk: "Лідер Венесуели. Чоловік із гарним почуттям гумору та трохи божевільною жилкою. Його старша сестра — Джейн, а двоюрідний брат — Едвард. Серед перших кроликів-аватарів Roblox був ранній прототип Джеральда; його зародкова форма з'явилася навесні 2022 року, а впізнаваний кролик — 5 червня. Прийшов до влади 31 жовтня 2023 року. Народився 29 листопада 2005 року в Оттаві, Канада.",
+            he: "מנהיג ונצואלה. אדם עם חוש הומור טוב וקצת טירוף. אחותו הגדולה היא ג'יין, ובן דודו הוא אדוארד. בין אווטארי הארנבים הראשונים ב־Roblox היה אב־טיפוס מוקדם של ג'ראלד; צורתו העוברית הופיעה באביב 2022, ואחריה ארנב מזוהה ב־5 ביוני. עלה לשלטון ב־31 באוקטובר 2023. נולד ב־29 בנובמבר 2005 באוטווה, קנדה."
         }
     },
     {
@@ -2065,8 +2146,11 @@ const characters = [
             he: "אדוארד הופיע ביקום בדצמבר 2024."
         },
         bio: {
-            en: "Leader of Uruguay. A man who took office after winning the election on May 1, 2025. Born June 14, 2003, in Amsterdam, the Netherlands.",
-            ru: "Лидер Уругвая. Мужчина. Пришёл к власти 1 мая 2025 года после победы на выборах. Родился 14 июня 2003 года в Амстердаме, Нидерланды."
+            en: "Leader of Uruguay. A man who took office after winning the election on May 1, 2025. His cousin is Jerald. Born June 14, 2003, in Amsterdam, the Netherlands.",
+            ru: "Лидер Уругвая. Мужчина. Пришёл к власти 1 мая 2025 года после победы на выборах. Его двоюродный брат — Джеральд. Родился 14 июня 2003 года в Амстердаме, Нидерланды.",
+            es: "Líder de Uruguay. Un hombre que asumió el cargo tras ganar las elecciones el 1 de mayo de 2025. Su primo es Jerald. Nació el 14 de junio de 2003 en Ámsterdam, Países Bajos.",
+            uk: "Лідер Уругваю. Чоловік. Прийшов до влади 1 травня 2025 року після перемоги на виборах. Його двоюрідний брат — Джеральд. Народився 14 червня 2003 року в Амстердамі, Нідерланди.",
+            he: "מנהיג אורוגוואי. אדם שנכנס לתפקידו לאחר שזכה בבחירות ב־1 במאי 2025. בן דודו הוא ג'ראלד. נולד ב־14 ביוני 2003 באמסטרדם, הולנד."
         }
     },
     {
@@ -2244,9 +2328,50 @@ const characters = [
         }
     },
     {
+        id: "jane",
+        name: { en: "Jane", ru: "Джейн", es: "Jane", uk: "Джейн", he: "ג'יין" },
+        country: "venezuela",
+        role: {
+            en: "Jerald's advisor",
+            ru: "Советник Джеральда",
+            es: "Consejera de Jerald",
+            uk: "Радниця Джеральда",
+            he: "יועצת של ג'ראלד"
+        },
+        birthDate: {
+            en: "March 9, 2002",
+            ru: "9 марта 2002 года",
+            es: "9 de marzo de 2002",
+            uk: "9 березня 2002 року",
+            he: "9 במרץ 2002"
+        },
+        birthPlace: {
+            en: "Venezuela",
+            ru: "Венесуэла",
+            es: "Venezuela",
+            uk: "Венесуела",
+            he: "ונצואלה"
+        },
+        image: "media/characters/Jane.png",
+        spriteOptions: [
+            { id: "jane-default", image: "media/characters/Jane.png", label: "janeDefaultSprite" },
+            { id: "jane-alt", image: "media/characters/AltJane.png", label: "janeAltSprite" }
+        ],
+        accent: "#b56982",
+        accentStrong: "#d68da5",
+        glow: "rgba(181, 105, 130, 0.18)",
+        bio: {
+            en: "Jerald's older sister and advisor, living in Venezuela. Jane resembles an early prototype of Jerald and wears a bow instead of Jerald's scarf. Born March 9, 2002.",
+            ru: "Старшая сестра и советник Джеральда, живёт в Венесуэле. Джейн похожа на ранний прототип Джеральда и носит бант вместо шарфа Джеральда. Родилась 9 марта 2002 года.",
+            es: "Hermana mayor y consejera de Jerald, vive en Venezuela. Jane se parece a un prototipo temprano de Jerald y lleva un lazo en lugar de la bufanda de Jerald. Nació el 9 de marzo de 2002.",
+            uk: "Старша сестра та радниця Джеральда, живе у Венесуелі. Джейн схожа на ранній прототип Джеральда і носить бант замість шарфа Джеральда. Народилася 9 березня 2002 року.",
+            he: "אחותו הגדולה ויועצתו של ג'ראלד, מתגוררת בוונצואלה. ג'יין דומה לאב־טיפוס מוקדם של ג'ראלד ועונדת פפיון במקום הצעיף של ג'ראלד. נולדה ב־9 במרץ 2002."
+        }
+    },
+    {
         id: "jepeg",
         name: { en: "JEPEG", ru: "JEPEG" },
-        country: "mexico",
+        country: "brazil",
         role: { en: "Rabbit cartel boss", ru: "Кролик-главарь картеля" },
         birthDate: { en: "June 13, 2003", ru: "13 июня 2003 года" },
         birthPlace: { en: "Carcer City", ru: "Карсер-Сити" },
@@ -2255,11 +2380,11 @@ const characters = [
         accentStrong: "#e3a9ba",
         glow: "rgba(212, 125, 153, 0.17)",
         bio: {
-            en: "A man and rabbit boss of Mexico's “De Cosquillas Depravadas” cartel. JEPEG joined the character archive on November 21, 2026, though his earliest prototypes appeared as a Roblox skin back in August 2023. Born June 13, 2003, in Carcer City; arrived in Mexico in 2013. Since 2021 he has attacked people with tickling whiskers. This began after Los Pedrilos pressured pharmaceutical companies to raise the price of PATALICIN, prompting JEPEG's personal revenge campaign. His cartel's allies are Fiji, Cyprus, Cambodia, Saudi Arabia, Pakistan, and Dagestan.",
-            ru: "Мужчина, кролик-главарь мексиканского картеля «De Cosquillas Depravadas». JEPEG появился в архиве персонажей 21 ноября 2026 года, хотя его первые задатки появились ещё в августе 2023 года в виде скина Roblox. Родился 13 июня 2003 года в Карсер-Сити. В 2013 году приехал в Мексику. С 2021 года атакует людей щекоткой усами, после того как картель Los Pedrilos заставил фармацевтические компании поднять цены на лекарство ПАТАЛИЦИН. После этого JEPEG начал собственную кампанию мести. Союзники его картеля: Фиджи, Кипр, Камбоджа, Саудовская Аравия, Пакистан и Дагестан.",
-            es: "Hombre y conejo jefe del cártel mexicano «De Cosquillas Depravadas». JEPEG se incorporó al archivo de personajes el 21 de noviembre de 2026, aunque sus primeros indicios ya habían aparecido en agosto de 2023 como un aspecto de Roblox. Nació el 13 de junio de 2003 en Carcer City; llegó a México en 2013. Desde 2021 ataca a la gente con bigotes que hacen cosquillas. Esto comenzó después de que Los Pedrilos presionaran a las farmacéuticas para subir el precio de PATALICIN, lo que desató la campaña personal de venganza de JEPEG. Los aliados de su cártel son Fiyi, Chipre, Camboya, Arabia Saudita, Pakistán y Daguestán.",
-            uk: "Чоловік, кролик-ватажок мексиканського картелю «De Cosquillas Depravadas». JEPEG з'явився в архіві персонажів 21 листопада 2026 року, хоча його перші задатки з'явилися ще в серпні 2023 року у вигляді скіна Roblox. Народився 13 червня 2003 року в Карсер-Сіті. У 2013 році приїхав до Мексики. З 2021 року атакує людей лоскотанням вусами, після того як картель Los Pedrilos змусив фармацевтичні компанії підняти ціни на ліки ПАТАЛІЦИН. Після цього JEPEG розпочав власну кампанію помсти. Союзники його картелю: Фіджі, Кіпр, Камбоджа, Саудівська Аравія, Пакистан і Дагестан.",
-            he: "אדם וארנב, ראש הקרטל המקסיקני «De Cosquillas Depravadas». JEPEG הצטרף לארכיון הדמויות ב־21 בנובמבר 2026, אף שניצניו הראשונים הופיעו כבר באוגוסט 2023 בדמות סקין ב־Roblox. נולד ב־13 ביוני 2003 בקארסר סיטי; הגיע למקסיקו ב־2013. מאז 2021 הוא תוקף אנשים בדגדוג שפם, לאחר ש־Los Pedrilos לחצו על חברות התרופות להעלות את מחיר PATALICIN, מה שהצית את מסע הנקמה האישי של JEPEG. בעלות בריתו של הקרטל הן פיג'י, קפריסין, קמבודיה, ערב הסעודית, פקיסטן ודגסטן."
+            en: "A man and rabbit boss of Mexico's “De Cosquillas Depravadas” cartel. Although he often operates as a guerrilla in Mexico, his main hideout is in Brazil. JEPEG joined the character archive on November 21, 2026, though his earliest prototypes appeared as a Roblox skin back in August 2023. Born June 13, 2003, in Carcer City; arrived in Mexico in 2013. Since 2021 he has attacked people with tickling whiskers. This began after Los Pedrilos pressured pharmaceutical companies to raise the price of PATALICIN, prompting JEPEG's personal revenge campaign. His cartel's allies are Fiji, Cyprus, Cambodia, Saudi Arabia, Pakistan, and Dagestan.",
+            ru: "Мужчина, кролик-главарь мексиканского картеля «De Cosquillas Depravadas». Хотя он часто партизанит в Мексике, его главное убежище находится в Бразилии. JEPEG появился в архиве персонажей 21 ноября 2026 года, хотя его первые задатки появились ещё в августе 2023 года в виде скина Roblox. Родился 13 июня 2003 года в Карсер-Сити. В 2013 году приехал в Мексику. С 2021 года атакует людей щекоткой усами, после того как картель Los Pedrilos заставил фармацевтические компании поднять цены на лекарство ПАТАЛИЦИН. После этого JEPEG начал собственную кампанию мести. Союзники его картеля: Фиджи, Кипр, Камбоджа, Саудовская Аравия, Пакистан и Дагестан.",
+            es: "Hombre y conejo jefe del cártel mexicano «De Cosquillas Depravadas». Aunque a menudo actúa como guerrillero en México, su principal escondite está en Brasil. JEPEG se incorporó al archivo de personajes el 21 de noviembre de 2026, aunque sus primeros indicios ya habían aparecido en agosto de 2023 como un aspecto de Roblox. Nació el 13 de junio de 2003 en Carcer City; llegó a México en 2013. Desde 2021 ataca a la gente con bigotes que hacen cosquillas. Esto comenzó después de que Los Pedrilos presionaran a las farmacéuticas para subir el precio de PATALICIN, lo que desató la campaña personal de venganza de JEPEG. Los aliados de su cártel son Fiyi, Chipre, Camboya, Arabia Saudita, Pakistán y Daguestán.",
+            uk: "Чоловік, кролик-ватажок мексиканського картелю «De Cosquillas Depravadas». Хоча він часто партизанить у Мексиці, його головний сховок розташований у Бразилії. JEPEG з'явився в архіві персонажів 21 листопада 2026 року, хоча його перші задатки з'явилися ще в серпні 2023 року у вигляді скіна Roblox. Народився 13 червня 2003 року в Карсер-Сіті. У 2013 році приїхав до Мексики. З 2021 року атакує людей лоскотанням вусами, після того як картель Los Pedrilos змусив фармацевтичні компанії підняти ціни на ліки ПАТАЛІЦИН. Після цього JEPEG розпочав власну кампанію помсти. Союзники його картелю: Фіджі, Кіпр, Камбоджа, Саудівська Аравія, Пакистан і Дагестан.",
+            he: "אדם וארנב, ראש הקרטל המקסיקני «De Cosquillas Depravadas». אף שהוא פועל לעיתים קרובות כלוחם גרילה במקסיקו, המסתור העיקרי שלו נמצא בברזיל. JEPEG הצטרף לארכיון הדמויות ב־21 בנובמבר 2026, אף שניצניו הראשונים הופיעו כבר באוגוסט 2023 בדמות סקין ב־Roblox. נולד ב־13 ביוני 2003 בקארסר סיטי; הגיע למקסיקו ב־2013. מאז 2021 הוא תוקף אנשים בדגדוג שפם, לאחר ש־Los Pedrilos לחצו על חברות התרופות להעלות את מחיר PATALICIN, מה שהצית את מסע הנקמה האישי של JEPEG. בעלות בריתו של הקרטל הן פיג'י, קפריסין, קמבודיה, ערב הסעודית, פקיסטן ודגסטן."
         }
     }
 ];
@@ -2315,6 +2440,7 @@ const flagMediaOrder = new Map([
     "afghanistan-presidential-standard",
     "afghanistan-flag",
     "afghanistan-emblem",
+    "brazil-flag",
     "iran-presidential-standard",
     "iran-flag",
     "iranian-persian-emblem",
@@ -2331,6 +2457,7 @@ const flagMediaOrder = new Map([
     "patakyno-flag",
     "patakyno-coat-of-arms",
     "patakyno-symbol",
+    "roflandiya-2023-flag",
     "united-patakia-white-scarf-flag",
     "united-patakia-black-scarf-flag",
     "united-patakia-cheese-flag",
@@ -2356,6 +2483,7 @@ const mediaMeaningGroups = [
     ["tony-louie", ["tony", "louie"]],
     ["ratman", ["ratman", "boshmak"]],
     ["cellophane", ["cellophane"]],
+    ["jane", ["jane", "jennie"]],
     ["jepeg", ["jepeg"]],
     ["other", []]
 ];
