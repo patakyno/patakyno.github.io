@@ -862,5 +862,89 @@
     "src": "media/flags/2023_Roflandiya's_flag.png",
     "title": { "en": "2023 Roflandiya flag", "ru": "Флаг Рофландии, 2023" },
     "alt": { "en": "2023 flag of Roflandiya", "ru": "Флаг Рофландии 2023 года" }
+  },
+  {
+    "id": "shubas-face",
+    "category": "characters",
+    "src": "media/characters/ShubasFace.png",
+    "title": { "en": "Shuba's Face", "ru": "Лицо Шубы" },
+    "alt": { "en": "Shuba's Face", "ru": "Лицо Шубы" }
+  },
+  {
+    "id": "patakafaces-face",
+    "category": "characters",
+    "src": "media/characters/PatakaFacesFace.png",
+    "title": { "en": "PATAKAFACE's Face", "ru": "Лицо PATAKAFACE" },
+    "alt": { "en": "PATAKAFACE's Face", "ru": "Лицо PATAKAFACE" }
+  },
+  {
+    "id": "petuss-face",
+    "category": "characters",
+    "src": "media/characters/PetussFace.png",
+    "title": { "en": "Petus's Face", "ru": "Лицо Петуса" },
+    "alt": { "en": "Petus's Face", "ru": "Лицо Петуса" }
+  },
+  {
+    "id": "keshas-face",
+    "category": "characters",
+    "src": "media/characters/KeshasFace.png",
+    "title": { "en": "Kesha's Face", "ru": "Лицо Кеши" },
+    "alt": { "en": "Kesha's Face", "ru": "Лицо Кеши" }
+  },
+  {
+    "id": "jeralds-face",
+    "category": "characters",
+    "src": "media/characters/JeraldsFace.png",
+    "title": { "en": "Jerald's Face", "ru": "Лицо Джеральда" },
+    "alt": { "en": "Jerald's Face", "ru": "Лицо Джеральда" }
+  },
+  {
+    "id": "edwards-face",
+    "category": "characters",
+    "src": "media/characters/EdwardsFace.png",
+    "title": { "en": "Edward's Face", "ru": "Лицо Эдварда" },
+    "alt": { "en": "Edward's Face", "ru": "Лицо Эдварда" }
+  },
+  {
+    "id": "hexs-face",
+    "category": "characters",
+    "src": "media/characters/HexsFace.png",
+    "title": { "en": "Hex's Face", "ru": "Лицо Хекса" },
+    "alt": { "en": "Hex's Face", "ru": "Лицо Хекса" }
+  },
+  {
+    "id": "latakas-face",
+    "category": "characters",
+    "src": "media/characters/LatakasFace.png",
+    "title": { "en": "Lataka's Face", "ru": "Лицо Латаки" },
+    "alt": { "en": "Lataka's Face", "ru": "Лицо Латаки" }
+  },
+  {
+    "id": "memes-meme",
+    "category": "memes",
+    "src": "media/memes/meme.jpg",
+    "title": { "en": "Meme", "ru": "Мем" },
+    "alt": { "en": "Meme", "ru": "Мем" }
+  },
+  {
+    "id": "memes-mmmair-2019",
+    "category": "memes",
+    "src": "media/memes/mmmair2019.jpg",
+    "title": { "en": "mmmair 2019", "ru": "mmmair 2019" },
+    "alt": { "en": "mmmair 2019", "ru": "mmmair 2019" }
+  },
+  {
+    "id": "screenshots-protest",
+    "category": "screenshots",
+    "src": "media/screenshots/protest.jpg",
+    "title": { "en": "Protest", "ru": "Протест" },
+    "alt": { "en": "Protest", "ru": "Протест" }
+  },
+  {
+    "id": "screenshots-shkatyna",
+    "category": "screenshots",
+    "src": "media/screenshots/shkatyna.jpg",
+    "title": { "en": "Shkatyna", "ru": "Shkatyna" },
+    "alt": { "en": "Shkatyna", "ru": "Shkatyna" }
   }
 ]

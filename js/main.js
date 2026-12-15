@@ -2076,6 +2076,7 @@ const characters = [
         birthDate: { en: "November 29, 2005", ru: "29 ноября 2005 года" },
         birthPlace: { en: "Ottawa, Canada", ru: "Оттава, Канада" },
         image: "media/characters/Jerald.png",
+        faceImage: "media/characters/JeraldsFace.png",
         spriteOptions: [
             { id: "pink-scarf", image: "media/characters/Jerald.png", label: "pinkScarfSprite" },
             { id: "black-scarf", image: "media/characters/Jerald2.png", label: "blackScarfSprite" }
@@ -2099,6 +2100,7 @@ const characters = [
         birthDate: { en: "January 12, 2006", ru: "12 января 2006 года" },
         birthPlace: { en: "New Jersey, USA", ru: "Нью-Джерси, США" },
         image: "media/characters/Petus.png",
+        faceImage: "media/characters/PetussFace.png",
         spriteOptions: [
             { id: "black-scarf", image: "media/characters/Petus.png", label: "blackScarfSprite" },
             { id: "white-scarf", image: "media/characters/Petus2.png", label: "whiteScarfSprite" }
@@ -2119,6 +2121,7 @@ const characters = [
         birthDate: { en: "May 22, 2000", ru: "22 мая 2000 года" },
         birthPlace: { en: "Jerusalem, Israel", ru: "Иерусалим, Израиль" },
         image: "media/characters/Kesha.png",
+        faceImage: "media/characters/KeshasFace.png",
         accent: "#507fca",
         accentStrong: "#82a8ec",
         glow: "rgba(68, 122, 214, 0.19)",
@@ -2135,6 +2138,7 @@ const characters = [
         birthDate: { en: "June 14, 2003", ru: "14 июня 2003 года" },
         birthPlace: { en: "Amsterdam, the Netherlands", ru: "Амстердам, Нидерланды" },
         image: "media/characters/Edward.png",
+        faceImage: "media/characters/EdwardsFace.png",
         accent: "#c8799a",
         accentStrong: "#e5a1bc",
         glow: "rgba(208, 103, 148, 0.18)",
@@ -2161,6 +2165,7 @@ const characters = [
         birthDate: { en: "September 28, 2002", ru: "28 сентября 2002 года" },
         birthPlace: { en: "Latakia, Syria", ru: "Латакия, Сирия" },
         image: "media/characters/Lataka.png",
+        faceImage: "media/characters/LatakasFace.png",
         accent: "#747986",
         accentStrong: "#a2a6b0",
         glow: "rgba(119, 126, 145, 0.18)",
@@ -2177,12 +2182,54 @@ const characters = [
         birthDate: { en: "October 27, 2005", ru: "27 октября 2005 года" },
         birthPlace: { en: "Tehran, Iran", ru: "Тегеран, Иран" },
         image: "media/characters/Hex.png",
+        faceImage: "media/characters/HexsFace.png",
         accent: "#4b8f69",
         accentStrong: "#80c699",
         glow: "rgba(64, 148, 94, 0.18)",
         bio: {
             en: "Leader of Iran. Hex joined the universe on August 12, 2026. A woman who came to power after the Iranian Revolution on March 31, 2026. Iran then became a secular state and joined United Patakia. Born October 27, 2005, in Tehran, Iran.",
             ru: "Лидер Ирана. Хекс появилась во вселенной 12 августа 2026 года. Женщина, пришла к власти после Иранской революции 31 марта 2026 года. После этого Иран стал светским государством и вошёл в Объединение Патакия. Родилась 27 октября 2005 года в Тегеране, Иран."
+        }
+    },
+    {
+        id: "jennie",
+        name: { en: "Jennie", ru: "Джейн", es: "Jennie", uk: "Джейн", he: "ג'יין" },
+        country: "venezuela",
+        role: {
+            en: "Jerald's advisor",
+            ru: "Советник Джеральда",
+            es: "Consejera de Jerald",
+            uk: "Радниця Джеральда",
+            he: "יועצת של ג'ראלד"
+        },
+        birthDate: {
+            en: "March 9, 2002",
+            ru: "9 марта 2002 года",
+            es: "9 de marzo de 2002",
+            uk: "9 березня 2002 року",
+            he: "9 במרץ 2002"
+        },
+        birthPlace: {
+            en: "Ottawa, Canada",
+            ru: "Оттава, Канада",
+            es: "Ottawa, Canadá",
+            uk: "Оттава, Канада",
+            he: "אוטווה, קנדה"
+        },
+        image: "media/characters/Jennie.png",
+        spriteOptions: [
+            { id: "jennie-default", image: "media/characters/Jennie.png", label: "jennieDefaultSprite" },
+            { id: "jennie-alt", image: "media/characters/AltJennie.png", label: "jennieAltSprite" }
+        ],
+        accent: "#b56982",
+        accentStrong: "#d68da5",
+        glow: "rgba(181, 105, 130, 0.18)",
+        bio: {
+            en: "Jerald's older sister and advisor, living in Venezuela. Jennie resembles an early prototype of Jerald and wears a bow instead of Jerald's scarf. Born March 9, 2002.",
+            ru: "Старшая сестра и советник Джеральда, живёт в Венесуэле. Джейн похожа на ранний прототип Джеральда и носит бант вместо шарфа Джеральда. Родилась 9 марта 2002 года.",
+            es: "Hermana mayor y consejera de Jerald, vive en Venezuela. Jennie se parece a un prototipo temprano de Jerald y lleva un lazo en lugar de la bufanda de Jerald. Nació el 9 de marzo de 2002.",
+            uk: "Старша сестра та радниця Джеральда, живе у Венесуелі. Джейн схожа на ранній прототип Джеральда і носить бант замість шарфа Джеральда. Народилася 9 березня 2002 року.",
+            he: "אחותו הגדולה ויועצתו של ג'ראלד, מתגוררת בוונצואלה. ג'יין דומה לאב־טיפוס מוקדם של ג'ראלד ועונדת פפיון במקום הצעיף של ג'ראלד. נולדה ב־9 במרץ 2002."
         }
     },
     {
@@ -2212,7 +2259,7 @@ const characters = [
         image: "media/characters/FatMom5.png",
         spriteOptions: [
             { id: "pedro-fat-mom-5", image: "media/characters/FatMom5.png", label: "pedroFatMomSprite" },
-            { id: "patakaface", image: "media/characters/PatakaFace.png", label: "patakafaceSprite" }
+            { id: "patakaface", image: "media/characters/PatakaFace.png", faceImage: "media/characters/PatakaFacesFace.png", label: "patakafaceSprite" }
         ],
         accent: "#70272d",
         accentStrong: "#a4454d",
@@ -2279,6 +2326,7 @@ const characters = [
         birthDate: { en: "September 1, 2000", ru: "1 сентября 2000 года" },
         birthPlace: { en: "Near Rzhev, Russia", ru: "Под Ржевом, Россия" },
         image: "media/characters/PatakusinShuba.png",
+        faceImage: "media/characters/ShubasFace.png",
         accent: "#d8d8dc",
         accentStrong: "#f0f0f2",
         glow: "rgba(225, 225, 232, 0.14)",
@@ -2328,53 +2376,12 @@ const characters = [
         }
     },
     {
-        id: "jennie",
-        name: { en: "Jennie", ru: "Джейн", es: "Jennie", uk: "Джейн", he: "ג'יין" },
-        country: "venezuela",
-        role: {
-            en: "Jerald's advisor",
-            ru: "Советник Джеральда",
-            es: "Consejera de Jerald",
-            uk: "Радниця Джеральда",
-            he: "יועצת של ג'ראלד"
-        },
-        birthDate: {
-            en: "March 9, 2002",
-            ru: "9 марта 2002 года",
-            es: "9 de marzo de 2002",
-            uk: "9 березня 2002 року",
-            he: "9 במרץ 2002"
-        },
-        birthPlace: {
-            en: "Venezuela",
-            ru: "Венесуэла",
-            es: "Venezuela",
-            uk: "Венесуела",
-            he: "ונצואלה"
-        },
-        image: "media/characters/Jennie.png",
-        spriteOptions: [
-            { id: "jennie-default", image: "media/characters/Jennie.png", label: "jennieDefaultSprite" },
-            { id: "jennie-alt", image: "media/characters/AltJennie.png", label: "jennieAltSprite" }
-        ],
-        accent: "#b56982",
-        accentStrong: "#d68da5",
-        glow: "rgba(181, 105, 130, 0.18)",
-        bio: {
-            en: "Jerald's older sister and advisor, living in Venezuela. Jennie resembles an early prototype of Jerald and wears a bow instead of Jerald's scarf. Born March 9, 2002.",
-            ru: "Старшая сестра и советник Джеральда, живёт в Венесуэле. Джейн похожа на ранний прототип Джеральда и носит бант вместо шарфа Джеральда. Родилась 9 марта 2002 года.",
-            es: "Hermana mayor y consejera de Jerald, vive en Venezuela. Jennie se parece a un prototipo temprano de Jerald y lleva un lazo en lugar de la bufanda de Jerald. Nació el 9 de marzo de 2002.",
-            uk: "Старша сестра та радниця Джеральда, живе у Венесуелі. Джейн схожа на ранній прототип Джеральда і носить бант замість шарфа Джеральда. Народилася 9 березня 2002 року.",
-            he: "אחותו הגדולה ויועצתו של ג'ראלד, מתגוררת בוונצואלה. ג'יין דומה לאב־טיפוס מוקדם של ג'ראלד ועונדת פפיון במקום הצעיף של ג'ראלד. נולדה ב־9 במרץ 2002."
-        }
-    },
-    {
         id: "jepeg",
         name: { en: "JEPEG", ru: "JEPEG" },
         country: "brazil",
         role: { en: "Rabbit cartel boss", ru: "Кролик-главарь картеля" },
         birthDate: { en: "June 13, 2003", ru: "13 июня 2003 года" },
-        birthPlace: { en: "Carcer City", ru: "Карсер-Сити" },
+        birthPlace: { en: "Carcer City, Mexico", ru: "Карсер-Сити, Мексика", es: "Carcer City, México", uk: "Карсер-Сіті, Мексика", he: "קרסר סיטי, מקסיקו" },
         image: "media/characters/JEPEG.png",
         accent: "#c9869b",
         accentStrong: "#e3a9ba",
@@ -2475,15 +2482,15 @@ const mediaMeaningGroups = [
     ["pataka", ["pataka", "patakas-face", "pataking"]],
     ["jerald", ["jerald"]],
     ["petus", ["petus"]],
-    ["patakusin", ["patakusin"]],
+    ["patakusin", ["patakusin", "shuba"]],
     ["kesha", ["kesha"]],
     ["edward", ["edward"]],
     ["lataka", ["lataka"]],
     ["hex", ["hex"]],
+    ["jennie", ["jennie"]],
     ["tony-louie", ["tony", "louie"]],
     ["ratman", ["ratman", "boshmak"]],
     ["cellophane", ["cellophane"]],
-    ["jennie", ["jennie", "jennie"]],
     ["jepeg", ["jepeg"]],
     ["other", []]
 ];
@@ -2983,6 +2990,19 @@ function renderDossier() {
     );
     setCharacterTheme(character);
 
+    const updateDossierFace = (source) => {
+        faceSlot.replaceChildren();
+        faceSlot.hidden = !source;
+        if (!source) return;
+        const face = document.createElement("img");
+        face.className = "dossier-face";
+        face.src = source;
+        face.alt = "";
+        face.setAttribute("aria-hidden", "true");
+        face.loading = "lazy";
+        face.addEventListener("error", () => face.remove(), { once: true });
+        faceSlot.append(face);
+    };
     portrait.replaceChildren();
     portrait.classList.toggle("is-placeholder", !character.image);
     const spriteOptions = character.spriteOptions || [];
@@ -3013,6 +3033,7 @@ function renderDossier() {
                     selectedCharacterSprites.set(character.id, sprite.id);
                     image.src = sprite.image;
                     image.alt = `${getCharacterName(character, currentLanguage)} — ${words[sprite.label]}`;
+                    updateDossierFace(sprite.faceImage || character.faceImage);
                     picker.querySelectorAll(".sprite-option").forEach((option) => {
                         option.setAttribute("aria-pressed", String(option === button));
                     });
@@ -3025,18 +3046,7 @@ function renderDossier() {
         renderPortraitPlaceholder(portrait);
     }
 
-    faceSlot.replaceChildren();
-    faceSlot.hidden = !character.faceImage;
-    if (character.faceImage) {
-        const face = document.createElement("img");
-        face.className = "dossier-face";
-        face.src = character.faceImage;
-        face.alt = "";
-        face.setAttribute("aria-hidden", "true");
-        face.loading = "lazy";
-        face.addEventListener("error", () => face.remove(), { once: true });
-        faceSlot.append(face);
-    }
+    updateDossierFace(activeSprite?.faceImage || character.faceImage);
 
     renderCharacterGrid();
 }

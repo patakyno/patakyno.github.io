@@ -386,6 +386,19 @@
     }
   },
   {
+    "id": "edwards-face",
+    "category": "characters",
+    "src": "media/characters/EdwardsFace.png",
+    "title": {
+      "en": "Edward's Face",
+      "ru": "Лицо Эдварда"
+    },
+    "alt": {
+      "en": "Edward's Face",
+      "ru": "Лицо Эдварда"
+    }
+  },
+  {
     "id": "characters-fat-mom1",
     "category": "characters",
     "src": "media/characters/FatMom1.png",
@@ -555,6 +568,19 @@
     }
   },
   {
+    "id": "hexs-face",
+    "category": "characters",
+    "src": "media/characters/HexsFace.png",
+    "title": {
+      "en": "Hex's Face",
+      "ru": "Лицо Хекса"
+    },
+    "alt": {
+      "en": "Hex's Face",
+      "ru": "Лицо Хекса"
+    }
+  },
+  {
     "id": "jepeg",
     "category": "characters",
     "src": "media/characters/JEPEG.png",
@@ -659,6 +685,19 @@
     }
   },
   {
+    "id": "jeralds-face",
+    "category": "characters",
+    "src": "media/characters/JeraldsFace.png",
+    "title": {
+      "en": "Jerald's Face",
+      "ru": "Лицо Джеральда"
+    },
+    "alt": {
+      "en": "Jerald's Face",
+      "ru": "Лицо Джеральда"
+    }
+  },
+  {
     "id": "kesha",
     "category": "characters",
     "src": "media/characters/Kesha.png",
@@ -695,6 +734,19 @@
     "alt": {
       "en": "Kesha character sprite from 2026",
       "ru": "Спрайт Кеши 2026 года"
+    }
+  },
+  {
+    "id": "keshas-face",
+    "category": "characters",
+    "src": "media/characters/KeshasFace.png",
+    "title": {
+      "en": "Kesha's Face",
+      "ru": "Лицо Кеши"
+    },
+    "alt": {
+      "en": "Kesha's Face",
+      "ru": "Лицо Кеши"
     }
   },
   {
@@ -735,6 +787,19 @@
     "alt": {
       "en": "Lataka In 2026",
       "ru": "Lataka In 2026"
+    }
+  },
+  {
+    "id": "latakas-face",
+    "category": "characters",
+    "src": "media/characters/LatakasFace.png",
+    "title": {
+      "en": "Lataka's Face",
+      "ru": "Лицо Латаки"
+    },
+    "alt": {
+      "en": "Lataka's Face",
+      "ru": "Лицо Латаки"
     }
   },
   {
@@ -813,6 +878,19 @@
     "alt": {
       "en": "PATAKAFACE character sprite",
       "ru": "Спрайт персонажа PATAKAFACE"
+    }
+  },
+  {
+    "id": "patakafaces-face",
+    "category": "characters",
+    "src": "media/characters/PatakaFacesFace.png",
+    "title": {
+      "en": "PATAKAFACE's Face",
+      "ru": "Лицо PATAKAFACE"
+    },
+    "alt": {
+      "en": "PATAKAFACE's Face",
+      "ru": "Лицо PATAKAFACE"
     }
   },
   {
@@ -1148,6 +1226,19 @@
     }
   },
   {
+    "id": "petuss-face",
+    "category": "characters",
+    "src": "media/characters/PetussFace.png",
+    "title": {
+      "en": "Petus's Face",
+      "ru": "Лицо Петуса"
+    },
+    "alt": {
+      "en": "Petus's Face",
+      "ru": "Лицо Петуса"
+    }
+  },
+  {
     "id": "characters-ratman1",
     "category": "characters",
     "src": "media/characters/Ratman1.png",
@@ -1197,6 +1288,19 @@
     "alt": {
       "en": "Rose Pedro",
       "ru": "Rose Pedro"
+    }
+  },
+  {
+    "id": "shubas-face",
+    "category": "characters",
+    "src": "media/characters/ShubasFace.png",
+    "title": {
+      "en": "Shuba's Face",
+      "ru": "Лицо Шубы"
+    },
+    "alt": {
+      "en": "Shuba's Face",
+      "ru": "Лицо Шубы"
     }
   },
   {
@@ -2344,6 +2448,19 @@
     }
   },
   {
+    "id": "memes-meme",
+    "category": "memes",
+    "src": "media/memes/meme.jpg",
+    "title": {
+      "en": "Meme",
+      "ru": "Мем"
+    },
+    "alt": {
+      "en": "Meme",
+      "ru": "Мем"
+    }
+  },
+  {
     "id": "memes-mi-stake29052026",
     "category": "memes",
     "src": "media/memes/miSTAKE29052026.png",
@@ -2354,6 +2471,19 @@
     "alt": {
       "en": "mi STAKE 29052026",
       "ru": "mi STAKE 29052026"
+    }
+  },
+  {
+    "id": "memes-mmmair-2019",
+    "category": "memes",
+    "src": "media/memes/mmmair2019.jpg",
+    "title": {
+      "en": "mmmair 2019",
+      "ru": "mmmair 2019"
+    },
+    "alt": {
+      "en": "mmmair 2019",
+      "ru": "mmmair 2019"
     }
   },
   {
@@ -4333,6 +4463,19 @@
     }
   },
   {
+    "id": "screenshots-protest",
+    "category": "screenshots",
+    "src": "media/screenshots/protest.jpg",
+    "title": {
+      "en": "Protest",
+      "ru": "Протест"
+    },
+    "alt": {
+      "en": "Protest",
+      "ru": "Протест"
+    }
+  },
+  {
     "id": "screenshots-qwd",
     "category": "screenshots",
     "src": "media/screenshots/qwd.png",
@@ -4343,6 +4486,19 @@
     "alt": {
       "en": "qwd",
       "ru": "qwd"
+    }
+  },
+  {
+    "id": "screenshots-shkatyna",
+    "category": "screenshots",
+    "src": "media/screenshots/shkatyna.jpg",
+    "title": {
+      "en": "Shkatyna",
+      "ru": "Shkatyna"
+    },
+    "alt": {
+      "en": "Shkatyna",
+      "ru": "Shkatyna"
     }
   },
   {
