@@ -1348,11 +1348,11 @@
     "src": "media/flags/2023_Roflandiya's_flag.png",
     "title": {
       "en": "2023 Roflandiya flag",
-      "ru": "Флаг Рофландии, 2023"
+      "ru": "Флаг Рофляндии, 2023"
     },
     "alt": {
       "en": "2023 flag of Roflandiya",
-      "ru": "Флаг Рофландии 2023 года"
+      "ru": "Флаг Рофляндии 2023 года"
     }
   },
   {
@@ -2185,19 +2185,6 @@
     "alt": {
       "en": "Pedro Attacked Carter",
       "ru": "Pedro Attacked Carter"
-    }
-  },
-  {
-    "id": "memes-pedro-drawing",
-    "category": "memes",
-    "src": "media/memes/PedroDrawing.webp",
-    "title": {
-      "en": "Pedro Drawing",
-      "ru": "Pedro Drawing"
-    },
-    "alt": {
-      "en": "Pedro Drawing",
-      "ru": "Pedro Drawing"
     }
   },
   {
@@ -4603,6 +4590,45 @@
     "alt": {
       "en": "atypotak",
       "ru": "atypotak"
+    }
+  },
+  {
+    "id": "other-pedro-notebook-drawing",
+    "category": "other",
+    "src": "media/other/pedronotebookdrawing.png",
+    "title": {
+      "en": "Pedro notebook drawing",
+      "ru": "Рисунок Педро в тетради"
+    },
+    "alt": {
+      "en": "Drawing of Pedro in a notebook",
+      "ru": "Рисунок Педро в тетради"
+    }
+  },
+  {
+    "id": "memes-kanye-west-jerald",
+    "category": "memes",
+    "src": "media/memes/kanyewestjerald.jpeg",
+    "title": {
+      "en": "Kanye West and Jerald",
+      "ru": "Kanye West and Jerald"
+    },
+    "alt": {
+      "en": "Kanye West and Jerald",
+      "ru": "Kanye West and Jerald"
+    }
+  },
+  {
+    "id": "memes-pedrostu",
+    "category": "memes",
+    "src": "media/memes/pedrostu.jpg",
+    "title": {
+      "en": "Pedro STFU",
+      "ru": "Pedro STFU"
+    },
+    "alt": {
+      "en": "Pedro STFU",
+      "ru": "Pedro STFU"
     }
   }
 ]
