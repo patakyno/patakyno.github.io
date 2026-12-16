@@ -4595,7 +4595,7 @@
   {
     "id": "other-pedro-notebook-drawing",
     "category": "other",
-    "src": "media/other/pedronotebookdrawing.png",
+    "src": "media/other/pedronotebookdrawing.jpg",
     "title": {
       "en": "Pedro notebook drawing",
       "ru": "Рисунок Педро в тетради"
@@ -4603,6 +4603,19 @@
     "alt": {
       "en": "Drawing of Pedro in a notebook",
       "ru": "Рисунок Педро в тетради"
+    }
+  },
+  {
+    "id": "other-pedro-notebook-drawing2",
+    "category": "other",
+    "src": "media/other/pedronotebookdrawing2.jpg",
+    "title": {
+      "en": "Pedro notebook drawing 2",
+      "ru": "Рисунок Педро в тетради 2"
+    },
+    "alt": {
+      "en": "Drawing of Pedro in a notebook 2",
+      "ru": "Рисунок Педро в тетради 2"
     }
   },
   {
