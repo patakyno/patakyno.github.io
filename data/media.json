@@ -4632,19 +4632,6 @@
     }
   },
   {
-    "id": "memes-pedrostu",
-    "category": "memes",
-    "src": "media/memes/pedrostu.jpg",
-    "title": {
-      "en": "Pedro STFU",
-      "ru": "Pedro STFU"
-    },
-    "alt": {
-      "en": "Pedro STFU",
-      "ru": "Pedro STFU"
-    }
-  },
-  {
     "id": "memes-pedroinalrbutwhat",
     "category": "memes",
     "src": "media/memes/PedroInALRbutwhat.mp4",
