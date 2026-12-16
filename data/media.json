@@ -4643,5 +4643,31 @@
       "en": "Pedro STFU",
       "ru": "Pedro STFU"
     }
+  },
+  {
+    "id": "memes-pedroinalrbutwhat",
+    "category": "memes",
+    "src": "media/memes/PedroInALRbutwhat.mp4",
+    "title": {
+      "en": "Pedro In ALR but... what",
+      "ru": "Pedro In ALR но... что"
+    },
+    "alt": {
+      "en": "Pedro In ALR but... what",
+      "ru": "Pedro In ALR но... что"
+    }
+  },
+  {
+    "id": "other-kuni",
+    "category": "other",
+    "src": "media/other/kuni.jpg",
+    "title": {
+      "en": "Kuni drawing",
+      "ru": "Рисунок Kuni"
+    },
+    "alt": {
+      "en": "Kuni drawing",
+      "ru": "Рисунок Kuni"
+    }
   }
 ]
