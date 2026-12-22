@@ -1908,19 +1908,6 @@
     }
   },
   {
-    "id": "memes-early-pedro-fat-mom",
-    "category": "memes",
-    "src": "media/memes/EarlyPedroFatMom.png",
-    "title": {
-      "en": "Early Pedro Fat Mom",
-      "ru": "Early Pedro Fat Mom"
-    },
-    "alt": {
-      "en": "Early Pedro Fat Mom",
-      "ru": "Early Pedro Fat Mom"
-    }
-  },
-  {
     "id": "memes-fat-pedro",
     "category": "memes",
     "src": "media/memes/FatPedro.webp",
@@ -2422,6 +2409,25 @@
     }
   },
   {
+    "id": "memes-fatmom-originalphoto",
+    "category": "memes",
+    "src": "media/memes/fatmom_originalphoto.png",
+    "title": {
+      "en": "Pedro's Fat Mom — original photo",
+      "ru": "Жирная мамаша Педро — оригинальное фото",
+      "es": "Fat Mom de Pedro — foto original",
+      "uk": "Fat Mom Педро — оригінальне фото",
+      "he": "Fat Mom של Pedro — התמונה המקורית"
+    },
+    "alt": {
+      "en": "Pedro's Fat Mom — original photo",
+      "ru": "Жирная мамаша Педро — оригинальное фото",
+      "es": "Fat Mom de Pedro — foto original",
+      "uk": "Fat Mom Педро — оригінальне фото",
+      "he": "Fat Mom של Pedro — התמונה המקורית"
+    }
+  },
+  {
     "id": "memes-jepeggeminimeme",
     "category": "memes",
     "src": "media/memes/jepeggeminimeme.jpeg",
@@ -2579,6 +2585,25 @@
       "es": "Hazme una foto",
       "uk": "Сфотографуйте мене",
       "he": "צלמו אותי"
+    }
+  },
+  {
+    "id": "memes-take-a-picture-of-me-full",
+    "category": "memes",
+    "src": "media/memes/сфотайтемя_фулл.jpg",
+    "title": {
+      "en": "Take a picture of me (full version)",
+      "ru": "Сфотайте меня (полная версия)",
+      "es": "Hazme una foto (versión completa)",
+      "uk": "Сфотографуйте мене (повна версія)",
+      "he": "צלמו אותי (הגרסה המלאה)"
+    },
+    "alt": {
+      "en": "Take a picture of me (full version)",
+      "ru": "Сфотайте меня (полная версия)",
+      "es": "Hazme una foto (versión completa)",
+      "uk": "Сфотографуйте мене (повна версія)",
+      "he": "צלמו אותי (הגרסה המלאה)"
     }
   },
   {

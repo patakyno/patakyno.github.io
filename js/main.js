@@ -1511,9 +1511,21 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "media/memes/EarlyPedroFatMom.png",
-                label: { en: "Original screenshot", ru: "Оригинальный скриншот" },
-                alt: { en: "Original screenshot of the Pedro's Fat Mom meme", ru: "Оригинальный скриншот мема о Жирной мамаше Педро" }
+                src: "media/memes/fatmom_originalphoto.png",
+                label:   {
+                  "en": "Pedro's Fat Mom — original photo",
+                  "ru": "Жирная мамаша Педро — оригинальное фото",
+                  "es": "Fat Mom de Pedro — foto original",
+                  "uk": "Fat Mom Педро — оригінальне фото",
+                  "he": "Fat Mom של Pedro — התמונה המקורית"
+                },
+                alt:   {
+                  "en": "Pedro's Fat Mom — original photo",
+                  "ru": "Жирная мамаша Педро — оригинальное фото",
+                  "es": "Fat Mom de Pedro — foto original",
+                  "uk": "Fat Mom Педро — оригінальне фото",
+                  "he": "Fat Mom של Pedro — התמונה המקורית"
+                }
             },
             {
                 src: "media/characters/FatMom1.png",
