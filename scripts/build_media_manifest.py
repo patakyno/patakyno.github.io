@@ -59,11 +59,11 @@ def main():
 
     generated_entries = []
     seen_ids = {entry.get("id") for entry in external_entries}
-    for category_path in sorted(MEDIA_ROOT.iterdir()):
+    for category_path in sorted(MEDIA_ROOT.iterdir(), key=lambda path: path.name):
         if not category_path.is_dir():
             continue
 
-        for image_path in sorted(category_path.iterdir()):
+        for image_path in sorted(category_path.iterdir(), key=lambda path: path.name):
             if not image_path.is_file() or not image_path.name.lower().endswith(tuple(MEDIA_EXTENSIONS)):
                 continue
 

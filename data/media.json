@@ -117,6 +117,25 @@
     }
   },
   {
+    "id": "branding-patakyno-troll-tower-2026",
+    "category": "branding",
+    "src": "media/branding/PatakynoTrollTower2026.png",
+    "title": {
+      "en": "Patakyno Troll Tower · 2026 update",
+      "ru": "Patakyno Troll Tower · обновление 2026",
+      "es": "Patakyno Troll Tower · actualización de 2026",
+      "uk": "Patakyno Troll Tower · оновлення 2026",
+      "he": "Patakyno Troll Tower · עדכון 2026"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · 2026 update",
+      "ru": "Patakyno Troll Tower · обновление 2026",
+      "es": "Patakyno Troll Tower · actualización de 2026",
+      "uk": "Patakyno Troll Tower · оновлення 2026",
+      "he": "Patakyno Troll Tower · עדכון 2026"
+    }
+  },
+  {
     "id": "other-rabbit-grove-screenshot",
     "category": "branding",
     "src": "media/branding/RabbitGrove.png",
@@ -228,6 +247,25 @@
       "es": "Logotipo del proyecto Patakyno Troll Tower",
       "uk": "Логотип проєкту Patakyno Troll Tower",
       "he": "לוגו פרויקט Patakyno Troll Tower"
+    }
+  },
+  {
+    "id": "branding-patakyno-troll-tower-logo-2026",
+    "category": "branding",
+    "src": "media/branding/patakynotrolltowerlogo2026.png",
+    "title": {
+      "en": "Patakyno Troll Tower · 2026 logo",
+      "ru": "Patakyno Troll Tower · логотип 2026",
+      "es": "Patakyno Troll Tower · logotipo de 2026",
+      "uk": "Patakyno Troll Tower · логотип 2026",
+      "he": "Patakyno Troll Tower · לוגו 2026"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · 2026 logo",
+      "ru": "Patakyno Troll Tower · логотип 2026",
+      "es": "Patakyno Troll Tower · logotipo de 2026",
+      "uk": "Patakyno Troll Tower · логотип 2026",
+      "he": "Patakyno Troll Tower · לוגו 2026"
     }
   },
   {
@@ -2000,6 +2038,19 @@
     }
   },
   {
+    "id": "memes-patakafaceinptt",
+    "category": "memes",
+    "src": "media/memes/PatakaFaceInPTT.png",
+    "title": {
+      "en": "Pataka Face in PTT",
+      "ru": "Pataka Face в ПТБ"
+    },
+    "alt": {
+      "en": "Pataka Face in PTT",
+      "ru": "Pataka Face в ПТБ"
+    }
+  },
+  {
     "id": "memes-pataka-meme",
     "category": "memes",
     "src": "media/memes/PatakaMeme.PNG",
@@ -2188,6 +2239,19 @@
     }
   },
   {
+    "id": "memes-pedroinalrbutwhat",
+    "category": "memes",
+    "src": "media/memes/PedroInALRbutwhat.mp4",
+    "title": {
+      "en": "Pedro In ALR but... what",
+      "ru": "Pedro In ALR но... что"
+    },
+    "alt": {
+      "en": "Pedro In ALR but... what",
+      "ru": "Pedro In ALR но... что"
+    }
+  },
+  {
     "id": "memes-pedro-in-fence",
     "category": "memes",
     "src": "media/memes/PedroInFence.jpg",
@@ -2266,19 +2330,6 @@
     }
   },
   {
-    "id": "memes-patakafaceinptt",
-    "category": "memes",
-    "src": "media/memes/PatakaFaceInPTT.png",
-    "title": {
-      "en": "Pataka Face in PTT",
-      "ru": "Pataka Face в ПТБ"
-    },
-    "alt": {
-      "en": "Pataka Face in PTT",
-      "ru": "Pataka Face в ПТБ"
-    }
-  },
-  {
     "id": "memes-screenshot-1086",
     "category": "memes",
     "src": "media/memes/Screenshot_1086.png",
@@ -2289,19 +2340,6 @@
     "alt": {
       "en": "Screenshot 1086",
       "ru": "Screenshot 1086"
-    }
-  },
-  {
-    "id": "memes-ohnoes",
-    "category": "memes",
-    "src": "media/memes/ohnoes.png",
-    "title": {
-      "en": "Oh Noes",
-      "ru": "Oh Noes"
-    },
-    "alt": {
-      "en": "Oh Noes",
-      "ru": "Oh Noes"
     }
   },
   {
@@ -2422,6 +2460,19 @@
     }
   },
   {
+    "id": "memes-kanye-west-jerald",
+    "category": "memes",
+    "src": "media/memes/kanyewestjerald.jpeg",
+    "title": {
+      "en": "Kanye West and Jerald",
+      "ru": "Kanye West and Jerald"
+    },
+    "alt": {
+      "en": "Kanye West and Jerald",
+      "ru": "Kanye West and Jerald"
+    }
+  },
+  {
     "id": "memes-meme",
     "category": "memes",
     "src": "media/memes/meme.jpg",
@@ -2458,6 +2509,19 @@
     "alt": {
       "en": "mmmair 2019",
       "ru": "mmmair 2019"
+    }
+  },
+  {
+    "id": "memes-ohnoes",
+    "category": "memes",
+    "src": "media/memes/ohnoes.png",
+    "title": {
+      "en": "Oh Noes",
+      "ru": "Oh Noes"
+    },
+    "alt": {
+      "en": "Oh Noes",
+      "ru": "Oh Noes"
     }
   },
   {
@@ -2875,6 +2939,19 @@
     }
   },
   {
+    "id": "other-kuni",
+    "category": "other",
+    "src": "media/other/Kuni.jpg",
+    "title": {
+      "en": "Kuni drawing",
+      "ru": "Рисунок Kuni"
+    },
+    "alt": {
+      "en": "Kuni drawing",
+      "ru": "Рисунок Kuni"
+    }
+  },
+  {
     "id": "other-lataka-drawing",
     "category": "other",
     "src": "media/other/LatakaDrawing.png",
@@ -3146,6 +3223,32 @@
     "alt": {
       "en": "earlyjeraldcurseddrawing",
       "ru": "earlyjeraldcurseddrawing"
+    }
+  },
+  {
+    "id": "other-pedro-notebook-drawing",
+    "category": "other",
+    "src": "media/other/pedronotebookdrawing.jpg",
+    "title": {
+      "en": "Pedro notebook drawing",
+      "ru": "Рисунок Педро в тетради"
+    },
+    "alt": {
+      "en": "Drawing of Pedro in a notebook",
+      "ru": "Рисунок Педро в тетради"
+    }
+  },
+  {
+    "id": "other-pedro-notebook-drawing2",
+    "category": "other",
+    "src": "media/other/pedronotebookdrawing2.jpg",
+    "title": {
+      "en": "Pedro notebook drawing 2",
+      "ru": "Рисунок Педро в тетради 2"
+    },
+    "alt": {
+      "en": "Drawing of Pedro in a notebook 2",
+      "ru": "Рисунок Педро в тетради 2"
     }
   },
   {
@@ -3523,6 +3626,367 @@
     "alt": {
       "en": "MEXICANPEDROWITHBIGEYES",
       "ru": "MEXICANPEDROWITHBIGEYES"
+    }
+  },
+  {
+    "id": "screenshots-ptt-01",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_01_Lobby.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Lobby (1)",
+      "ru": "Patakyno Troll Tower · Лобби (1)",
+      "es": "Patakyno Troll Tower · Vestíbulo (1)",
+      "uk": "Patakyno Troll Tower · Лобі (1)",
+      "he": "Patakyno Troll Tower · לובי (1)"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Lobby (1)",
+      "ru": "Patakyno Troll Tower · Лобби (1)",
+      "es": "Patakyno Troll Tower · Vestíbulo (1)",
+      "uk": "Patakyno Troll Tower · Лобі (1)",
+      "he": "Patakyno Troll Tower · לובי (1)"
+    }
+  },
+  {
+    "id": "screenshots-ptt-02",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_02_Lobby.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Lobby (2)",
+      "ru": "Patakyno Troll Tower · Лобби (2)",
+      "es": "Patakyno Troll Tower · Vestíbulo (2)",
+      "uk": "Patakyno Troll Tower · Лобі (2)",
+      "he": "Patakyno Troll Tower · לובי (2)"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Lobby (2)",
+      "ru": "Patakyno Troll Tower · Лобби (2)",
+      "es": "Patakyno Troll Tower · Vestíbulo (2)",
+      "uk": "Patakyno Troll Tower · Лобі (2)",
+      "he": "Patakyno Troll Tower · לובי (2)"
+    }
+  },
+  {
+    "id": "screenshots-ptt-03",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_03_Tower_Overview.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Tower overview",
+      "ru": "Patakyno Troll Tower · Общий вид башни",
+      "es": "Patakyno Troll Tower · Vista general de la torre",
+      "uk": "Patakyno Troll Tower · Загальний вигляд вежі",
+      "he": "Patakyno Troll Tower · מבט כללי על המגדל"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Tower overview",
+      "ru": "Patakyno Troll Tower · Общий вид башни",
+      "es": "Patakyno Troll Tower · Vista general de la torre",
+      "uk": "Patakyno Troll Tower · Загальний вигляд вежі",
+      "he": "Patakyno Troll Tower · מבט כללי על המגדל"
+    }
+  },
+  {
+    "id": "screenshots-ptt-04",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_04_Tower.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Tower",
+      "ru": "Patakyno Troll Tower · Башня",
+      "es": "Patakyno Troll Tower · Torre",
+      "uk": "Patakyno Troll Tower · Вежа",
+      "he": "Patakyno Troll Tower · המגדל"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Tower",
+      "ru": "Patakyno Troll Tower · Башня",
+      "es": "Patakyno Troll Tower · Torre",
+      "uk": "Patakyno Troll Tower · Вежа",
+      "he": "Patakyno Troll Tower · המגדל"
+    }
+  },
+  {
+    "id": "screenshots-ptt-05",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_05_Tower_Interior.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Tower interior",
+      "ru": "Patakyno Troll Tower · Внутри башни",
+      "es": "Patakyno Troll Tower · Interior de la torre",
+      "uk": "Patakyno Troll Tower · Усередині вежі",
+      "he": "Patakyno Troll Tower · פנים המגדל"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Tower interior",
+      "ru": "Patakyno Troll Tower · Внутри башни",
+      "es": "Patakyno Troll Tower · Interior de la torre",
+      "uk": "Patakyno Troll Tower · Усередині вежі",
+      "he": "Patakyno Troll Tower · פנים המגדל"
+    }
+  },
+  {
+    "id": "screenshots-ptt-06",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_06_Jerald.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Jerald",
+      "ru": "Patakyno Troll Tower · Джеральд",
+      "es": "Patakyno Troll Tower · Jerald",
+      "uk": "Patakyno Troll Tower · Джеральд",
+      "he": "Patakyno Troll Tower · ג׳רלד"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Jerald",
+      "ru": "Patakyno Troll Tower · Джеральд",
+      "es": "Patakyno Troll Tower · Jerald",
+      "uk": "Patakyno Troll Tower · Джеральд",
+      "he": "Patakyno Troll Tower · ג׳רלד"
+    }
+  },
+  {
+    "id": "screenshots-ptt-07",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_07_Boss_Lava.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Boss in lava",
+      "ru": "Patakyno Troll Tower · Босс в лаве",
+      "es": "Patakyno Troll Tower · Jefe en lava",
+      "uk": "Patakyno Troll Tower · Бос у лаві",
+      "he": "Patakyno Troll Tower · בוס בלבה"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Boss in lava",
+      "ru": "Patakyno Troll Tower · Босс в лаве",
+      "es": "Patakyno Troll Tower · Jefe en lava",
+      "uk": "Patakyno Troll Tower · Бос у лаві",
+      "he": "Patakyno Troll Tower · בוס בלבה"
+    }
+  },
+  {
+    "id": "screenshots-ptt-08",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_08_Lataka.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Lataka",
+      "ru": "Patakyno Troll Tower · Латака",
+      "es": "Patakyno Troll Tower · Lataka",
+      "uk": "Patakyno Troll Tower · Латака",
+      "he": "Patakyno Troll Tower · לטאקה"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Lataka",
+      "ru": "Patakyno Troll Tower · Латака",
+      "es": "Patakyno Troll Tower · Lataka",
+      "uk": "Patakyno Troll Tower · Латака",
+      "he": "Patakyno Troll Tower · לטאקה"
+    }
+  },
+  {
+    "id": "screenshots-ptt-09",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_09_Hex.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Hex",
+      "ru": "Patakyno Troll Tower · Хекс",
+      "es": "Patakyno Troll Tower · Hex",
+      "uk": "Patakyno Troll Tower · Гекс",
+      "he": "Patakyno Troll Tower · הקס"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Hex",
+      "ru": "Patakyno Troll Tower · Хекс",
+      "es": "Patakyno Troll Tower · Hex",
+      "uk": "Patakyno Troll Tower · Гекс",
+      "he": "Patakyno Troll Tower · הקס"
+    }
+  },
+  {
+    "id": "screenshots-ptt-10",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_10_Parkour.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Parkour",
+      "ru": "Patakyno Troll Tower · Паркур",
+      "es": "Patakyno Troll Tower · Parkour",
+      "uk": "Patakyno Troll Tower · Паркур",
+      "he": "Patakyno Troll Tower · פארקור"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Parkour",
+      "ru": "Patakyno Troll Tower · Паркур",
+      "es": "Patakyno Troll Tower · Parkour",
+      "uk": "Patakyno Troll Tower · Паркур",
+      "he": "Patakyno Troll Tower · פארקור"
+    }
+  },
+  {
+    "id": "screenshots-ptt-11",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_11_Jennie.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Jennie",
+      "ru": "Patakyno Troll Tower · Дженни",
+      "es": "Patakyno Troll Tower · Jennie",
+      "uk": "Patakyno Troll Tower · Дженні",
+      "he": "Patakyno Troll Tower · ג׳ני"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Jennie",
+      "ru": "Patakyno Troll Tower · Дженни",
+      "es": "Patakyno Troll Tower · Jennie",
+      "uk": "Patakyno Troll Tower · Дженні",
+      "he": "Patakyno Troll Tower · ג׳ני"
+    }
+  },
+  {
+    "id": "screenshots-ptt-12",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_12_Pedro_Pataka.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Pedro and Pataka",
+      "ru": "Patakyno Troll Tower · Педро и Патака",
+      "es": "Patakyno Troll Tower · Pedro y Pataka",
+      "uk": "Patakyno Troll Tower · Педро та Патака",
+      "he": "Patakyno Troll Tower · Pedro ו־Pataka"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Pedro and Pataka",
+      "ru": "Patakyno Troll Tower · Педро и Патака",
+      "es": "Patakyno Troll Tower · Pedro y Pataka",
+      "uk": "Patakyno Troll Tower · Педро та Патака",
+      "he": "Patakyno Troll Tower · Pedro ו־Pataka"
+    }
+  },
+  {
+    "id": "screenshots-ptt-13",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_13_Pataka.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Pataka",
+      "ru": "Patakyno Troll Tower · Патака",
+      "es": "Patakyno Troll Tower · Pataka",
+      "uk": "Patakyno Troll Tower · Патака",
+      "he": "Patakyno Troll Tower · Pataka"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Pataka",
+      "ru": "Patakyno Troll Tower · Патака",
+      "es": "Patakyno Troll Tower · Pataka",
+      "uk": "Patakyno Troll Tower · Патака",
+      "he": "Patakyno Troll Tower · Pataka"
+    }
+  },
+  {
+    "id": "screenshots-ptt-14",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_14_Boss.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Boss",
+      "ru": "Patakyno Troll Tower · Босс",
+      "es": "Patakyno Troll Tower · Jefe",
+      "uk": "Patakyno Troll Tower · Бос",
+      "he": "Patakyno Troll Tower · בוס"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Boss",
+      "ru": "Patakyno Troll Tower · Босс",
+      "es": "Patakyno Troll Tower · Jefe",
+      "uk": "Patakyno Troll Tower · Бос",
+      "he": "Patakyno Troll Tower · בוס"
+    }
+  },
+  {
+    "id": "screenshots-ptt-15",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_15_Boss_Arena.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Boss arena",
+      "ru": "Patakyno Troll Tower · Арена босса",
+      "es": "Patakyno Troll Tower · Arena del jefe",
+      "uk": "Patakyno Troll Tower · Арена боса",
+      "he": "Patakyno Troll Tower · זירת הבוס"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Boss arena",
+      "ru": "Patakyno Troll Tower · Арена босса",
+      "es": "Patakyno Troll Tower · Arena del jefe",
+      "uk": "Patakyno Troll Tower · Арена боса",
+      "he": "Patakyno Troll Tower · זירת הבוס"
+    }
+  },
+  {
+    "id": "screenshots-ptt-16",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_16_Victory.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Victory room",
+      "ru": "Patakyno Troll Tower · Комната победы",
+      "es": "Patakyno Troll Tower · Sala de victoria",
+      "uk": "Patakyno Troll Tower · Кімната перемоги",
+      "he": "Patakyno Troll Tower · חדר הניצחון"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Victory room",
+      "ru": "Patakyno Troll Tower · Комната победы",
+      "es": "Patakyno Troll Tower · Sala de victoria",
+      "uk": "Patakyno Troll Tower · Кімната перемоги",
+      "he": "Patakyno Troll Tower · חדר הניצחון"
+    }
+  },
+  {
+    "id": "screenshots-ptt-17",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_17_Tower_From_Below.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Tower from below",
+      "ru": "Patakyno Troll Tower · Башня снизу",
+      "es": "Patakyno Troll Tower · Torre desde abajo",
+      "uk": "Patakyno Troll Tower · Вежа знизу",
+      "he": "Patakyno Troll Tower · המגדל מלמטה"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Tower from below",
+      "ru": "Patakyno Troll Tower · Башня снизу",
+      "es": "Patakyno Troll Tower · Torre desde abajo",
+      "uk": "Patakyno Troll Tower · Вежа знизу",
+      "he": "Patakyno Troll Tower · המגדל מלמטה"
+    }
+  },
+  {
+    "id": "screenshots-ptt-18",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_18_Other_Side.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Other side",
+      "ru": "Patakyno Troll Tower · Другая сторона",
+      "es": "Patakyno Troll Tower · Otro lado",
+      "uk": "Patakyno Troll Tower · Інший бік",
+      "he": "Patakyno Troll Tower · הצד השני"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Other side",
+      "ru": "Patakyno Troll Tower · Другая сторона",
+      "es": "Patakyno Troll Tower · Otro lado",
+      "uk": "Patakyno Troll Tower · Інший бік",
+      "he": "Patakyno Troll Tower · הצד השני"
+    }
+  },
+  {
+    "id": "screenshots-ptt-19",
+    "category": "screenshots",
+    "src": "media/screenshots/PTT_19_Studs.png",
+    "title": {
+      "en": "Patakyno Troll Tower · Studs and exterior",
+      "ru": "Patakyno Troll Tower · Studs и внешний декор",
+      "es": "Patakyno Troll Tower · Studs y decoración exterior",
+      "uk": "Patakyno Troll Tower · Studs та зовнішній декор",
+      "he": "Patakyno Troll Tower · Studs ועיטורים חיצוניים"
+    },
+    "alt": {
+      "en": "Patakyno Troll Tower · Studs and exterior",
+      "ru": "Patakyno Troll Tower · Studs и внешний декор",
+      "es": "Patakyno Troll Tower · Studs y decoración exterior",
+      "uk": "Patakyno Troll Tower · Studs та зовнішній декор",
+      "he": "Patakyno Troll Tower · Studs ועיטורים חיצוניים"
     }
   },
   {
@@ -4621,71 +5085,6 @@
     "alt": {
       "en": "atypotak",
       "ru": "atypotak"
-    }
-  },
-  {
-    "id": "other-pedro-notebook-drawing",
-    "category": "other",
-    "src": "media/other/pedronotebookdrawing.jpg",
-    "title": {
-      "en": "Pedro notebook drawing",
-      "ru": "Рисунок Педро в тетради"
-    },
-    "alt": {
-      "en": "Drawing of Pedro in a notebook",
-      "ru": "Рисунок Педро в тетради"
-    }
-  },
-  {
-    "id": "other-pedro-notebook-drawing2",
-    "category": "other",
-    "src": "media/other/pedronotebookdrawing2.jpg",
-    "title": {
-      "en": "Pedro notebook drawing 2",
-      "ru": "Рисунок Педро в тетради 2"
-    },
-    "alt": {
-      "en": "Drawing of Pedro in a notebook 2",
-      "ru": "Рисунок Педро в тетради 2"
-    }
-  },
-  {
-    "id": "memes-kanye-west-jerald",
-    "category": "memes",
-    "src": "media/memes/kanyewestjerald.jpeg",
-    "title": {
-      "en": "Kanye West and Jerald",
-      "ru": "Kanye West and Jerald"
-    },
-    "alt": {
-      "en": "Kanye West and Jerald",
-      "ru": "Kanye West and Jerald"
-    }
-  },
-  {
-    "id": "memes-pedroinalrbutwhat",
-    "category": "memes",
-    "src": "media/memes/PedroInALRbutwhat.mp4",
-    "title": {
-      "en": "Pedro In ALR but... what",
-      "ru": "Pedro In ALR но... что"
-    },
-    "alt": {
-      "en": "Pedro In ALR but... what",
-      "ru": "Pedro In ALR но... что"
-    }
-  },
-  {
-    "id": "other-kuni",
-    "category": "other",
-    "src": "media/other/kuni.jpg",
-    "title": {
-      "en": "Kuni drawing",
-      "ru": "Рисунок Kuni"
-    },
-    "alt": {
-      "en": "Kuni drawing",
-      "ru": "Рисунок Kuni"
     }
   }
 ]

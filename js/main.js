@@ -1797,13 +1797,21 @@ const chronicleEntries = [
         id: "patakyno-troll-tower",
         title: { en: "Patakyno Troll Tower launches", ru: "Выходит Patakyno Troll Tower" },
         description: {
-            en: "The Patakyno Troll Tower place is released on Roblox.",
-            ru: "В Roblox выходит плейс Patakyno Troll Tower."
+            en: "The Patakyno Troll Tower place is released on Roblox. On December 22, 2026, the game received a major update.",
+            ru: "В Roblox выходит плейс Patakyno Troll Tower. 22 декабря 2026 года игра получила крупное обновление.",
+            es: "El juego Patakyno Troll Tower se publica en Roblox. El 22 de diciembre de 2026, el juego recibió una gran actualización.",
+            uk: "У Roblox виходить плейс Patakyno Troll Tower. 22 грудня 2026 року гра отримала велике оновлення.",
+            he: "המשחק Patakyno Troll Tower יוצא לאור ב־Roblox. ב־22 בדצמבר 2026 המשחק קיבל עדכון גדול."
         },
         images: [{
             src: "media/branding/PatakynoTrollTower.png",
             label: { en: "Patakyno Troll Tower", ru: "Patakyno Troll Tower" },
             alt: { en: "Patakyno Troll Tower image", ru: "Изображение Patakyno Troll Tower" },
+            fit: "contain"
+        }, {
+            src: "media/branding/PatakynoTrollTower2026.png",
+            label: { en: "Patakyno Troll Tower · 2026 update", ru: "Patakyno Troll Tower · обновление 2026", es: "Patakyno Troll Tower · actualización de 2026", uk: "Patakyno Troll Tower · оновлення 2026", he: "Patakyno Troll Tower · עדכון 2026" },
+            alt: { en: "Patakyno Troll Tower after the December 2026 update", ru: "Patakyno Troll Tower после обновления декабря 2026", es: "Patakyno Troll Tower tras la actualización de diciembre de 2026", uk: "Patakyno Troll Tower після оновлення грудня 2026", he: "Patakyno Troll Tower לאחר העדכון בדצמבר 2026" },
             fit: "contain"
         }],
         links: [{
@@ -2016,6 +2024,27 @@ const chronicleEntries = [
         }
     },
     {
+        date: { en: "November 16, 2026", ru: "16 ноября 2026", es: "16 de noviembre de 2026", uk: "16 листопада 2026", he: "16 בנובמבר 2026" },
+        title: { en: "The Patakyno Game appears", ru: "Появляется The Patakyno Game", es: "Aparece The Patakyno Game", uk: "З'являється The Patakyno Game", he: "The Patakyno Game מופיע" },
+        description: {
+            en: "The Patakyno Game appears. Its first version dates back to June 11, 2025.",
+            ru: "Появляется The Patakyno Game. Первая версия игры появилась 11 июня 2025 года.",
+            es: "Aparece The Patakyno Game. Su primera versión apareció el 11 de junio de 2025.",
+            uk: "З'являється The Patakyno Game. Перша версія гри з'явилася 11 червня 2025 року.",
+            he: "The Patakyno Game מופיע. הגרסה הראשונה של המשחק הופיעה ב־11 ביוני 2025."
+        },
+        images: [{
+            src: "media/characters/PatakaArchive.png",
+            label: { en: "The Patakyno Game", ru: "The Patakyno Game", es: "The Patakyno Game", uk: "The Patakyno Game", he: "The Patakyno Game" },
+            alt: { en: "Pataka sprite used as the project logo", ru: "Спрайт Патаки из логотипа проекта", es: "Sprite de Pataka usado como logotipo del proyecto", uk: "Спрайт Патаки з логотипа проєкту", he: "ספרייט של Pataka המשמש כלוגו הפרויקט" },
+            fit: "sprite"
+        }],
+        links: [{
+            href: "https://github.com/jerseydrush/the_patakyno_game/",
+            label: { en: "Open repository", ru: "Открыть репозиторий", es: "Abrir repositorio", uk: "Відкрити репозиторій", he: "פתיחת המאגר" }
+        }]
+    },
+    {
         date: { en: "November 21, 2026", ru: "21 ноября 2026" },
         title: { en: "JEPEG appears", ru: "Появляется JEPEG" },
         description: {
@@ -2026,6 +2055,27 @@ const chronicleEntries = [
             src: "media/characters/JEPEG.png",
             label: { en: "JEPEG", ru: "JEPEG", es: "JEPEG", uk: "JEPEG", he: "JEPEG" },
             alt: { en: "JEPEG character sprite", ru: "Спрайт JEPEG", es: "Sprite del personaje JEPEG", uk: "Спрайт персонажа JEPEG", he: "ספרייט של JEPEG" }
+        }]
+    },
+    {
+        date: { en: "November 29, 2026", ru: "29 ноября 2026", es: "29 de noviembre de 2026", uk: "29 листопада 2026", he: "29 בנובמבר 2026" },
+        title: { en: "JeraldAC is created", ru: "Создаётся JeraldAC", es: "Se crea JeraldAC", uk: "Створюється JeraldAC", he: "JeraldAC נוצר" },
+        description: {
+            en: "JeraldAC is created as a birthday gift for Vercedius.",
+            ru: "JeraldAC создаётся в качестве подарка на день рождения Vercedius.",
+            es: "JeraldAC se crea como regalo de cumpleaños para Vercedius.",
+            uk: "JeraldAC створюється як подарунок на день народження Vercedius.",
+            he: "JeraldAC נוצר כמתנת יום הולדת ל־Vercedius."
+        },
+        images: [{
+            src: "media/characters/Jerald3.png",
+            label: { en: "JeraldAC", ru: "JeraldAC", es: "JeraldAC", uk: "JeraldAC", he: "JeraldAC" },
+            alt: { en: "Jerald sprite used as the project logo", ru: "Спрайт Джеральда из логотипа проекта", es: "Sprite de Jerald usado como logotipo del proyecto", uk: "Спрайт Джеральда з логотипа проєкту", he: "ספרייט של Jerald המשמש כלוגו הפרויקט" },
+            fit: "sprite"
+        }],
+        links: [{
+            href: "https://github.com/jerseydrush/JeraldAC",
+            label: { en: "Open repository", ru: "Открыть репозиторий", es: "Abrir repositorio", uk: "Відкрити репозиторій", he: "פתיחת המאגר" }
         }]
     },
     {
