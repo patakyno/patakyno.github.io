@@ -83,6 +83,8 @@ const translations = {
         mediaCategoryFlags: "Flags",
         mediaCategoryBranding: "Branding",
         mediaCategoryOther: "Other",
+        mediaSearch: "Search media",
+        mediaSearchEmpty: "No matches found",
         mediaSortLabel: "Media sorting",
         mediaSortAlphabetical: "Sort alphabetically",
         mediaSortFlagsGrouped: "Group flags by country",
@@ -228,6 +230,8 @@ const translations = {
         mediaCategoryFlags: "Флаги",
         mediaCategoryBranding: "Брендинг",
         mediaCategoryOther: "Другое",
+        mediaSearch: "Поиск медиа",
+        mediaSearchEmpty: "Ничего не найдено",
         mediaSortLabel: "Сортировка медиа",
         mediaSortAlphabetical: "Сортировать по алфавиту",
         mediaSortFlagsGrouped: "Группировать по странам",
@@ -373,6 +377,8 @@ const translations = {
         mediaCategoryFlags: "Banderas",
         mediaCategoryBranding: "Marca",
         mediaCategoryOther: "Otros",
+        mediaSearch: "Buscar medios",
+        mediaSearchEmpty: "Sin resultados",
         mediaSortLabel: "Orden del archivo",
         mediaSortAlphabetical: "Ordenar alfabéticamente",
         mediaSortFlagsGrouped: "Agrupar banderas por país",
@@ -518,6 +524,8 @@ const translations = {
         mediaCategoryFlags: "Прапори",
         mediaCategoryBranding: "Брендинг",
         mediaCategoryOther: "Інше",
+        mediaSearch: "Пошук медіа",
+        mediaSearchEmpty: "Нічого не знайдено",
         mediaSortLabel: "Сортування медіа",
         mediaSortAlphabetical: "Сортувати за абеткою",
         mediaSortFlagsGrouped: "Групувати прапори за країнами",
@@ -663,6 +671,8 @@ const translations = {
         mediaCategoryFlags: "דגלים",
         mediaCategoryBranding: "מיתוג",
         mediaCategoryOther: "אחר",
+        mediaSearch: "חיפוש מדיה",
+        mediaSearchEmpty: "לא נמצאו תוצאות",
         mediaSortLabel: "מיון מדיה",
         mediaSortAlphabetical: "מיון לפי האלפבית",
         mediaSortFlagsGrouped: "קיבוץ דגלים לפי מדינה",
@@ -2422,7 +2432,10 @@ const chronicleTimeline = document.querySelector("#chronicle-timeline");
 const dossier = document.querySelector("#character-dossier");
 const mediaGrid = document.querySelector("#media-grid");
 const mediaFilters = document.querySelector("#media-filters");
-const mediaSortButtons = document.querySelectorAll(".media-sort-button");
+const mediaSortButtons = document.querySelectorAll(".media-sort-button[data-sort]");
+const mediaSearch = document.querySelector("#media-search");
+const mediaSearchToggle = document.querySelector("#media-search-toggle");
+const mediaSearchIndex = new Map();
 const mediaStatus = document.querySelector("#media-status");
 const mediaLightbox = document.querySelector("#media-lightbox");
 const mediaLightboxImage = document.querySelector("#media-lightbox-image");
@@ -3136,12 +3149,27 @@ function renderMediaFilters() {
     });
 }
 
+function normalizeMediaSearch(text) {
+    return text.toLowerCase().replaceAll("ё", "е").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+function indexMediaEntry(entry) {
+    const fields = [entry.src.split("/").pop(), ...Object.values(entry.title), ...Object.values(entry.alt)];
+    for (const language of Object.keys(translations)) {
+        fields.push(localize(entry.title, language), localize(entry.alt, language));
+    }
+    return normalizeMediaSearch(fields.join(" "));
+}
+
 function renderMedia() {
     if (!mediaGrid || !mediaStatus) return;
     const words = translations[currentLanguage];
-    const filteredEntries = activeMediaCategory === "all"
-        ? mediaEntries
-        : mediaEntries.filter((entry) => entry.category === activeMediaCategory);
+    const query = normalizeMediaSearch(mediaSearch.value);
+    const terms = query ? query.split(" ") : [];
+    const filteredEntries = mediaEntries.filter((entry) =>
+        (activeMediaCategory === "all" || entry.category === activeMediaCategory) &&
+        terms.every((term) => mediaSearchIndex.get(entry.id).includes(term))
+    );
     const archiveOrder = new Map(mediaEntries.map((entry, index) => [entry.id, index]));
     const entries = [...filteredEntries].sort((a, b) => {
         const archiveOrderDifference =
@@ -3278,7 +3306,7 @@ function renderMedia() {
     });
 
     mediaStatus.hidden = entries.length > 0;
-    if (!entries.length) mediaStatus.textContent = words.mediaCategoryEmpty;
+    if (!entries.length) mediaStatus.textContent = query ? words.mediaSearchEmpty : words.mediaCategoryEmpty;
     const count = document.querySelector("#media-count");
     if (count) {
         const number = new Intl.NumberFormat(currentLanguage).format(entries.length);
@@ -3332,6 +3360,7 @@ async function loadMedia() {
             throw new Error("Media archive contains an invalid entry");
         }
 
+        for (const entry of entries) mediaSearchIndex.set(entry.id, indexMediaEntry(entry));
         mediaEntries = entries;
         renderMedia();
     } catch (error) {
@@ -3342,6 +3371,30 @@ async function loadMedia() {
         if (count) count.textContent = "—";
     }
 }
+
+mediaSearchToggle.addEventListener("click", () => {
+    mediaSearch.hidden = !mediaSearch.hidden;
+    mediaSearchToggle.setAttribute("aria-expanded", String(!mediaSearch.hidden));
+    mediaSearchToggle.classList.toggle("is-active", !mediaSearch.hidden);
+    if (!mediaSearch.hidden) {
+        mediaSearch.focus();
+    } else {
+        mediaSearch.value = "";
+        mediaSearchToggle.focus();
+        if (mediaEntries.length) renderMedia();
+    }
+});
+
+mediaSearch.addEventListener("input", () => {
+    if (mediaEntries.length) renderMedia();
+});
+mediaSearch.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+        event.preventDefault();
+        event.stopPropagation();
+        mediaSearchToggle.click();
+    }
+});
 
 mediaFilters?.addEventListener("click", (event) => {
     if (!(event.target instanceof HTMLButtonElement)) return;

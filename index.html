@@ -175,6 +175,9 @@
                     <div class="media-filters" id="media-filters" aria-label="Media categories" data-i18n-attr="aria-label:mediaCategoriesLabel"></div>
                     <div class="media-sort-wrap" role="group" aria-label="Media sorting" data-i18n-attr="aria-label:mediaSortLabel">
                         <div class="media-sort-buttons">
+                            <button class="media-sort-button glass" type="button" id="media-search-toggle" aria-controls="media-search" aria-expanded="false" aria-label="Search media" title="Search media" data-i18n-attr="aria-label:mediaSearch;title:mediaSearch">
+                                <svg class="sort-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+                            </button>
                             <button class="media-sort-button glass" type="button" data-sort="alphabetical" aria-label="Sort alphabetically" title="Sort alphabetically" data-i18n-attr="aria-label:mediaSortAlphabetical;title:mediaSortAlphabetical" aria-pressed="true">
                                 <span class="sort-icon sort-icon-alpha" aria-hidden="true">A–Z</span>
                             </button>
@@ -184,6 +187,7 @@
                         </div>
                     </div>
                 </div>
+                <input hidden type="search" id="media-search" dir="auto" placeholder="Search media" aria-label="Search media" data-i18n-attr="placeholder:mediaSearch;aria-label:mediaSearch">
                 <div class="media-grid" id="media-grid" aria-live="polite"></div>
                 <p class="media-status" id="media-status" role="status" data-i18n="mediaLoading">Loading the archive…</p>
             </div>
