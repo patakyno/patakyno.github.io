@@ -1521,7 +1521,7 @@ const chronicleEntries = [
         },
         images: [
             {
-                src: "media/memes/fatmom_originalphoto.png",
+                src: "media/screenshots/fatmom_originalphoto.png",
                 label:   {
                   "en": "Pedro's Fat Mom — original photo",
                   "ru": "Жирная мамаша Педро — оригинальное фото",

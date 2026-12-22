@@ -772,9 +772,9 @@
     }
   },
   {
-    "id": "memes-fatmom-originalphoto",
-    "category": "memes",
-    "src": "media/memes/fatmom_originalphoto.png",
+    "id": "screenshots-fatmom-originalphoto",
+    "category": "screenshots",
+    "src": "media/screenshots/fatmom_originalphoto.png",
     "title": {
       "en": "Pedro's Fat Mom — original photo",
       "ru": "Жирная мамаша Педро — оригинальное фото",

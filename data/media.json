@@ -2409,25 +2409,6 @@
     }
   },
   {
-    "id": "memes-fatmom-originalphoto",
-    "category": "memes",
-    "src": "media/memes/fatmom_originalphoto.png",
-    "title": {
-      "en": "Pedro's Fat Mom — original photo",
-      "ru": "Жирная мамаша Педро — оригинальное фото",
-      "es": "Fat Mom de Pedro — foto original",
-      "uk": "Fat Mom Педро — оригінальне фото",
-      "he": "Fat Mom של Pedro — התמונה המקורית"
-    },
-    "alt": {
-      "en": "Pedro's Fat Mom — original photo",
-      "ru": "Жирная мамаша Педро — оригинальное фото",
-      "es": "Fat Mom de Pedro — foto original",
-      "uk": "Fat Mom Педро — оригінальне фото",
-      "he": "Fat Mom של Pedro — התמונה המקורית"
-    }
-  },
-  {
     "id": "memes-jepeggeminimeme",
     "category": "memes",
     "src": "media/memes/jepeggeminimeme.jpeg",
@@ -4374,6 +4355,25 @@
     "alt": {
       "en": "fatjerald",
       "ru": "fatjerald"
+    }
+  },
+  {
+    "id": "screenshots-fatmom-originalphoto",
+    "category": "screenshots",
+    "src": "media/screenshots/fatmom_originalphoto.png",
+    "title": {
+      "en": "Pedro's Fat Mom — original photo",
+      "ru": "Жирная мамаша Педро — оригинальное фото",
+      "es": "Fat Mom de Pedro — foto original",
+      "uk": "Fat Mom Педро — оригінальне фото",
+      "he": "Fat Mom של Pedro — התמונה המקורית"
+    },
+    "alt": {
+      "en": "Pedro's Fat Mom — original photo",
+      "ru": "Жирная мамаша Педро — оригинальное фото",
+      "es": "Fat Mom de Pedro — foto original",
+      "uk": "Fat Mom Педро — оригінальне фото",
+      "he": "Fat Mom של Pedro — התמונה המקורית"
     }
   },
   {
