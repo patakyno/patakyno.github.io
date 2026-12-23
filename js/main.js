@@ -1218,7 +1218,8 @@ const chronicleEntries = [
                     es: "Una imagen temprana de Pedro (v1.0)",
                     uk: "Раннє зображення Педро (v1.0)",
                     he: "תמונה מוקדמת של פדרו (v1.0)"
-                }
+                },
+                fit: "contain"
             },
             {
                 src: "media/other/RedScarfPedro.jpg",
@@ -1929,11 +1930,6 @@ const chronicleEntries = [
                 uk: "Rabbit Grove у Roblox",
                 he: "Rabbit Grove ב־Roblox"
             },
-            fit: "contain"
-        }, {
-            src: "media/branding/rabbitgrovelogov2.png",
-            label: { en: "Rabbit Grove — updated logo", ru: "Rabbit Grove — обновлённый логотип", es: "Rabbit Grove — logotipo actualizado", uk: "Rabbit Grove — оновлений логотип", he: "Rabbit Grove — לוגו מעודכן" },
-            alt: { en: "Rabbit Grove logo after the December 2026 update", ru: "Логотип Rabbit Grove после обновления декабря 2026", es: "Logotipo de Rabbit Grove tras la actualización de diciembre de 2026", uk: "Логотип Rabbit Grove після оновлення грудня 2026", he: "הלוגו של Rabbit Grove לאחר העדכון בדצמבר 2026" },
             fit: "contain"
         }],
         links: [{
