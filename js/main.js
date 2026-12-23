@@ -1236,7 +1236,8 @@ const chronicleEntries = [
                     es: "Pedro v1.1 con bufanda roja en Zaibatsu RP",
                     uk: "Педро версії 1.1 з червоним шарфом у Zaibatsu RP",
                     he: "פדרו גרסה 1.1 עם צעיף אדום ב־Zaibatsu RP"
-                }
+                },
+                fit: "contain"
             },
             {
                 src: "media/other/OldKesha.jpg",
@@ -1253,7 +1254,8 @@ const chronicleEntries = [
                     es: "Etapa temprana de formación de Kesha",
                     uk: "Рання стадія формування Кеші",
                     he: "שלב ההתגבשות המוקדם של קשא"
-                }
+                },
+                fit: "contain"
             },
             {
                 src: "media/characters/Pedro_the_bunny.png",
@@ -1312,7 +1314,8 @@ const chronicleEntries = [
                 es: "Petus en una prueba de personajes de 2024",
                 uk: "Петус на тестовому зображенні персонажів 2024 року",
                 he: "פטוס בבדיקת דמויות משנת 2024"
-            }
+            },
+            fit: "contain"
         }]
     },
     {
