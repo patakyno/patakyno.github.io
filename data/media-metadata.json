@@ -1408,12 +1408,18 @@
     "category": "memes",
     "src": "media/memes/PatakaFaceInPTT.png",
     "title": {
-      "en": "Pataka Face in PTT",
-      "ru": "Pataka Face в ПТБ"
+      "en": "FatMom in PTT",
+      "ru": "FatMom в ПТТ",
+      "es": "FatMom en PTT",
+      "uk": "FatMom у ПТТ",
+      "he": "FatMom ב־PTT"
     },
     "alt": {
-      "en": "Pataka Face in PTT",
-      "ru": "Pataka Face в ПТБ"
+      "en": "FatMom in PTT",
+      "ru": "FatMom в ПТТ",
+      "es": "FatMom en PTT",
+      "uk": "FatMom у ПТТ",
+      "he": "FatMom ב־PTT"
     }
   },
   {
@@ -1492,6 +1498,177 @@
     "alt": {
       "en": "Kuni drawing",
       "ru": "Рисунок Kuni"
+    }
+  },
+  {
+    "id": "branding-rabbitgrovelogov2",
+    "category": "branding",
+    "src": "media/branding/rabbitgrovelogov2.png",
+    "title": {
+      "en": "Rabbit Grove — updated logo",
+      "ru": "Rabbit Grove — обновлённый логотип",
+      "es": "Rabbit Grove — logotipo actualizado",
+      "uk": "Rabbit Grove — оновлений логотип",
+      "he": "Rabbit Grove — לוגו מעודכן"
+    },
+    "alt": {
+      "en": "Rabbit Grove logo after the December 2026 update",
+      "ru": "Логотип Rabbit Grove после обновления декабря 2026",
+      "es": "Logotipo de Rabbit Grove tras la actualización de diciembre de 2026",
+      "uk": "Логотип Rabbit Grove після оновлення грудня 2026",
+      "he": "הלוגו של Rabbit Grove לאחר העדכון בדצמבר 2026"
+    }
+  },
+  {
+    "id": "screenshots-rgscr1",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr1.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 1",
+      "ru": "Rabbit Grove — скриншот 1",
+      "es": "Rabbit Grove — captura de pantalla 1",
+      "uk": "Rabbit Grove — знімок екрана 1",
+      "he": "Rabbit Grove — צילום מסך 1"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 1",
+      "ru": "Скриншот игры Rabbit Grove 1",
+      "es": "Captura del juego Rabbit Grove 1",
+      "uk": "Знімок гри Rabbit Grove 1",
+      "he": "צילום מסך מהמשחק Rabbit Grove 1"
+    }
+  },
+  {
+    "id": "screenshots-rgscr2",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr2.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 2",
+      "ru": "Rabbit Grove — скриншот 2",
+      "es": "Rabbit Grove — captura de pantalla 2",
+      "uk": "Rabbit Grove — знімок екрана 2",
+      "he": "Rabbit Grove — צילום מסך 2"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 2",
+      "ru": "Скриншот игры Rabbit Grove 2",
+      "es": "Captura del juego Rabbit Grove 2",
+      "uk": "Знімок гри Rabbit Grove 2",
+      "he": "צילום מסך מהמשחק Rabbit Grove 2"
+    }
+  },
+  {
+    "id": "screenshots-rgscr3",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr3.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 3",
+      "ru": "Rabbit Grove — скриншот 3",
+      "es": "Rabbit Grove — captura de pantalla 3",
+      "uk": "Rabbit Grove — знімок екрана 3",
+      "he": "Rabbit Grove — צילום מסך 3"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 3",
+      "ru": "Скриншот игры Rabbit Grove 3",
+      "es": "Captura del juego Rabbit Grove 3",
+      "uk": "Знімок гри Rabbit Grove 3",
+      "he": "צילום מסך מהמשחק Rabbit Grove 3"
+    }
+  },
+  {
+    "id": "screenshots-rgscr4",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr4.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 4",
+      "ru": "Rabbit Grove — скриншот 4",
+      "es": "Rabbit Grove — captura de pantalla 4",
+      "uk": "Rabbit Grove — знімок екрана 4",
+      "he": "Rabbit Grove — צילום מסך 4"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 4",
+      "ru": "Скриншот игры Rabbit Grove 4",
+      "es": "Captura del juego Rabbit Grove 4",
+      "uk": "Знімок гри Rabbit Grove 4",
+      "he": "צילום מסך מהמשחק Rabbit Grove 4"
+    }
+  },
+  {
+    "id": "screenshots-rgscr5",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr5.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 5",
+      "ru": "Rabbit Grove — скриншот 5",
+      "es": "Rabbit Grove — captura de pantalla 5",
+      "uk": "Rabbit Grove — знімок екрана 5",
+      "he": "Rabbit Grove — צילום מסך 5"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 5",
+      "ru": "Скриншот игры Rabbit Grove 5",
+      "es": "Captura del juego Rabbit Grove 5",
+      "uk": "Знімок гри Rabbit Grove 5",
+      "he": "צילום מסך מהמשחק Rabbit Grove 5"
+    }
+  },
+  {
+    "id": "screenshots-rgscr6",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr6.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 6",
+      "ru": "Rabbit Grove — скриншот 6",
+      "es": "Rabbit Grove — captura de pantalla 6",
+      "uk": "Rabbit Grove — знімок екрана 6",
+      "he": "Rabbit Grove — צילום מסך 6"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 6",
+      "ru": "Скриншот игры Rabbit Grove 6",
+      "es": "Captura del juego Rabbit Grove 6",
+      "uk": "Знімок гри Rabbit Grove 6",
+      "he": "צילום מסך מהמשחק Rabbit Grove 6"
+    }
+  },
+  {
+    "id": "screenshots-rgscr7",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr7.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 7",
+      "ru": "Rabbit Grove — скриншот 7",
+      "es": "Rabbit Grove — captura de pantalla 7",
+      "uk": "Rabbit Grove — знімок екрана 7",
+      "he": "Rabbit Grove — צילום מסך 7"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 7",
+      "ru": "Скриншот игры Rabbit Grove 7",
+      "es": "Captura del juego Rabbit Grove 7",
+      "uk": "Знімок гри Rabbit Grove 7",
+      "he": "צילום מסך מהמשחק Rabbit Grove 7"
+    }
+  },
+  {
+    "id": "screenshots-rgscr8",
+    "category": "screenshots",
+    "src": "media/screenshots/RGscr8.png",
+    "title": {
+      "en": "Rabbit Grove — screenshot 8",
+      "ru": "Rabbit Grove — скриншот 8",
+      "es": "Rabbit Grove — captura de pantalla 8",
+      "uk": "Rabbit Grove — знімок екрана 8",
+      "he": "Rabbit Grove — צילום מסך 8"
+    },
+    "alt": {
+      "en": "Rabbit Grove in-game screenshot 8",
+      "ru": "Скриншот игры Rabbit Grove 8",
+      "es": "Captura del juego Rabbit Grove 8",
+      "uk": "Знімок гри Rabbit Grove 8",
+      "he": "צילום מסך מהמשחק Rabbit Grove 8"
     }
   }
 ]

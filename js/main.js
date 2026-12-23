@@ -1907,11 +1907,11 @@ const chronicleEntries = [
             he: "Rabbit Grove יוצא לאור"
         },
         description: {
-            en: "Development began on December 7–8, 2025, and Rabbit Grove was released on Roblox on February 8, 2026.",
-            ru: "Разработка началась 7–8 декабря 2025 года, а 8 февраля 2026 года Rabbit Grove вышла в Roblox.",
-            es: "El desarrollo comenzó el 7 y 8 de diciembre de 2025, y Rabbit Grove se lanzó en Roblox el 8 de febrero de 2026.",
-            uk: "Розробка почалася 7–8 грудня 2025 року, а 8 лютого 2026 року Rabbit Grove вийшла в Roblox.",
-            he: "הפיתוח החל ב־7–8 בדצמבר 2025, ו־Rabbit Grove יצא לאור ב־Roblox ב־8 בפברואר 2026."
+            en: "Development began on December 7–8, 2025, and Rabbit Grove was released on Roblox on February 8, 2026. On December 23, 2026, Rabbit Grove received an update.",
+            ru: "Разработка началась 7–8 декабря 2025 года, а 8 февраля 2026 года Rabbit Grove вышла в Roblox. 23 декабря 2026 года вышло обновление Rabbit Grove.",
+            es: "El desarrollo comenzó el 7 y 8 de diciembre de 2025, y Rabbit Grove se lanzó en Roblox el 8 de febrero de 2026. El 23 de diciembre de 2026, Rabbit Grove recibió una actualización.",
+            uk: "Розробка почалася 7–8 грудня 2025 року, а 8 лютого 2026 року Rabbit Grove вийшла в Roblox. 23 грудня 2026 року вийшло оновлення Rabbit Grove.",
+            he: "הפיתוח החל ב־7–8 בדצמבר 2025, ו־Rabbit Grove יצא לאור ב־Roblox ב־8 בפברואר 2026. ב־23 בדצמבר 2026 יצא עדכון ל־Rabbit Grove."
         },
         images: [{
             src: "media/branding/RabbitGrove.png",
@@ -1929,6 +1929,11 @@ const chronicleEntries = [
                 uk: "Rabbit Grove у Roblox",
                 he: "Rabbit Grove ב־Roblox"
             },
+            fit: "contain"
+        }, {
+            src: "media/branding/rabbitgrovelogov2.png",
+            label: { en: "Rabbit Grove — updated logo", ru: "Rabbit Grove — обновлённый логотип", es: "Rabbit Grove — logotipo actualizado", uk: "Rabbit Grove — оновлений логотип", he: "Rabbit Grove — לוגו מעודכן" },
+            alt: { en: "Rabbit Grove logo after the December 2026 update", ru: "Логотип Rabbit Grove после обновления декабря 2026", es: "Logotipo de Rabbit Grove tras la actualización de diciembre de 2026", uk: "Логотип Rabbit Grove після оновлення грудня 2026", he: "הלוגו של Rabbit Grove לאחר העדכון בדצמבר 2026" },
             fit: "contain"
         }],
         links: [{
