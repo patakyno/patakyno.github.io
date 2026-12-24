@@ -696,6 +696,120 @@
     }
   },
   {
+    "id": "memes-bbs",
+    "category": "memes",
+    "src": "media/memes/bbs.jpg",
+    "title": {
+      "en": "BBS",
+      "ru": "BBS",
+      "es": "BBS",
+      "uk": "BBS",
+      "he": "BBS"
+    },
+    "alt": {
+      "en": "BBS",
+      "ru": "BBS",
+      "es": "BBS",
+      "uk": "BBS",
+      "he": "BBS"
+    }
+  },
+  {
+    "id": "memes-papasha",
+    "category": "memes",
+    "src": "media/memes/papasha.jpg",
+    "title": {
+      "en": "Dad",
+      "ru": "Папаша",
+      "es": "Papá",
+      "uk": "Татусь",
+      "he": "אבא"
+    },
+    "alt": {
+      "en": "Dad",
+      "ru": "Папаша",
+      "es": "Papá",
+      "uk": "Татусь",
+      "he": "אבא"
+    }
+  },
+  {
+    "id": "memes-patakatonylouie2",
+    "category": "memes",
+    "src": "media/memes/patakatonylouie2.jpg",
+    "title": {
+      "en": "Pataka and Tony Louie 2",
+      "ru": "Патака и Тони Луи 2",
+      "es": "Pataka y Tony Louie 2",
+      "uk": "Патака і Тоні Луї 2",
+      "he": "פטאקה וטוני לואי 2"
+    },
+    "alt": {
+      "en": "Pataka and Tony Louie 2",
+      "ru": "Патака и Тони Луи 2",
+      "es": "Pataka y Tony Louie 2",
+      "uk": "Патака і Тоні Луї 2",
+      "he": "פטאקה וטוני לואי 2"
+    }
+  },
+  {
+    "id": "memes-pedrakusin",
+    "category": "memes",
+    "src": "media/memes/pedrakusin.PNG",
+    "title": {
+      "en": "Pedrakusin",
+      "ru": "Педракусин",
+      "es": "Pedrakusin",
+      "uk": "Педракусин",
+      "he": "פדרקוסין"
+    },
+    "alt": {
+      "en": "Pedrakusin",
+      "ru": "Педракусин",
+      "es": "Pedrakusin",
+      "uk": "Педракусин",
+      "he": "פדרקוסין"
+    }
+  },
+  {
+    "id": "memes-snowmanpedro",
+    "category": "memes",
+    "src": "media/memes/snowmanpedro.PNG",
+    "title": {
+      "en": "Pedro the snowman",
+      "ru": "Педро-снеговик",
+      "es": "Pedro, el muñeco de nieve",
+      "uk": "Педро-сніговик",
+      "he": "פדרו איש השלג"
+    },
+    "alt": {
+      "en": "Pedro the snowman",
+      "ru": "Педро-снеговик",
+      "es": "Pedro, el muñeco de nieve",
+      "uk": "Педро-сніговик",
+      "he": "פדרו איש השלג"
+    }
+  },
+  {
+    "id": "memes-sukataka",
+    "category": "memes",
+    "src": "media/memes/sukataka.jpg",
+    "title": {
+      "en": "Sukataka",
+      "ru": "Сукатака",
+      "es": "Sukataka",
+      "uk": "Сукатака",
+      "he": "סוקטקה"
+    },
+    "alt": {
+      "en": "Sukataka",
+      "ru": "Сукатака",
+      "es": "Sukataka",
+      "uk": "Сукатака",
+      "he": "סוקטקה"
+    }
+  },
+  {
     "id": "memes-ratinism-needed",
     "category": "memes",
     "src": "media/memes/КрысинизмНужен.png",
@@ -769,6 +883,44 @@
       "es": "Muerte en el bosque de abedules",
       "uk": "Смерть у березовому гаю",
       "he": "מוות בחורשת הלבנה"
+    }
+  },
+  {
+    "id": "screenshots-bigpedro",
+    "category": "screenshots",
+    "src": "media/screenshots/bigpedro.jpg",
+    "title": {
+      "en": "Big Pedro",
+      "ru": "Большой Педро",
+      "es": "Pedro gigante",
+      "uk": "Великий Педро",
+      "he": "פדרו הגדול"
+    },
+    "alt": {
+      "en": "Big Pedro",
+      "ru": "Большой Педро",
+      "es": "Pedro gigante",
+      "uk": "Великий Педро",
+      "he": "פדרו הגדול"
+    }
+  },
+  {
+    "id": "screenshots-croco",
+    "category": "screenshots",
+    "src": "media/screenshots/croco .jpg",
+    "title": {
+      "en": "Croco",
+      "ru": "Кроко",
+      "es": "Croco",
+      "uk": "Кроко",
+      "he": "קרוקו"
+    },
+    "alt": {
+      "en": "Croco",
+      "ru": "Кроко",
+      "es": "Croco",
+      "uk": "Кроко",
+      "he": "קרוקו"
     }
   },
   {
@@ -989,6 +1141,158 @@
     "src": "media/memes/mmmair2019.jpg",
     "title": { "en": "mmmair 2019", "ru": "mmmair 2019" },
     "alt": { "en": "mmmair 2019", "ru": "mmmair 2019" }
+  },
+  {
+    "id": "screenshots-goldonmywrist",
+    "category": "screenshots",
+    "src": "media/screenshots/goldonmywrist.jpg",
+    "title": {
+      "en": "Gold on my wrist",
+      "ru": "Золото на запястье",
+      "es": "Oro en mi muñeca",
+      "uk": "Золото на зап’ясті",
+      "he": "זהב על פרק היד שלי"
+    },
+    "alt": {
+      "en": "Gold on my wrist",
+      "ru": "Золото на запястье",
+      "es": "Oro en mi muñeca",
+      "uk": "Золото на зап’ясті",
+      "he": "זהב על פרק היד שלי"
+    }
+  },
+  {
+    "id": "screenshots-goldonmywrist2",
+    "category": "screenshots",
+    "src": "media/screenshots/goldonmywrist2.jpg",
+    "title": {
+      "en": "Gold on my wrist 2",
+      "ru": "Золото на запястье 2",
+      "es": "Oro en mi muñeca 2",
+      "uk": "Золото на зап’ясті 2",
+      "he": "זהב על פרק היד שלי 2"
+    },
+    "alt": {
+      "en": "Gold on my wrist 2",
+      "ru": "Золото на запястье 2",
+      "es": "Oro en mi muñeca 2",
+      "uk": "Золото на зап’ясті 2",
+      "he": "זהב על פרק היד שלי 2"
+    }
+  },
+  {
+    "id": "screenshots-jeraldissniffingyou",
+    "category": "screenshots",
+    "src": "media/screenshots/jeraldissniffingyou.PNG",
+    "title": {
+      "en": "Jerald is sniffing you",
+      "ru": "Джеральд тебя обнюхивает",
+      "es": "Jerald te está olfateando",
+      "uk": "Джеральд тебе обнюхує",
+      "he": "ג׳רלד מרחרח אותך"
+    },
+    "alt": {
+      "en": "Jerald is sniffing you",
+      "ru": "Джеральд тебя обнюхивает",
+      "es": "Jerald te está olfateando",
+      "uk": "Джеральд тебе обнюхує",
+      "he": "ג׳רלד מרחרח אותך"
+    }
+  },
+  {
+    "id": "screenshots-kaaaaakzhetyzadolbaaaaaaaaaaal",
+    "category": "screenshots",
+    "src": "media/screenshots/kaaaaakzhetyzadolbaaaaaaaaaaal.jpg",
+    "title": {
+      "en": "I’m soooo sick of you",
+      "ru": "Кааааак же ты задолбааааааааааал",
+      "es": "¡Me tienes haaaarto!",
+      "uk": "Яяяяк же ти дістаааав",
+      "he": "כמה נמאאאאס לי ממך"
+    },
+    "alt": {
+      "en": "I’m soooo sick of you",
+      "ru": "Кааааак же ты задолбааааааааааал",
+      "es": "¡Me tienes haaaarto!",
+      "uk": "Яяяяк же ти дістаааав",
+      "he": "כמה נמאאאאס לי ממך"
+    }
+  },
+  {
+    "id": "screenshots-kakzhetyzadolbal",
+    "category": "screenshots",
+    "src": "media/screenshots/kakzhetyzadolbal.jpg",
+    "title": {
+      "en": "I’m so sick of you",
+      "ru": "Как же ты задолбал",
+      "es": "¡Me tienes harto!",
+      "uk": "Як же ти дістав",
+      "he": "כמה נמאס לי ממך"
+    },
+    "alt": {
+      "en": "I’m so sick of you",
+      "ru": "Как же ты задолбал",
+      "es": "¡Me tienes harto!",
+      "uk": "Як же ти дістав",
+      "he": "כמה נמאס לי ממך"
+    }
+  },
+  {
+    "id": "screenshots-ohmygod",
+    "category": "screenshots",
+    "src": "media/screenshots/ohmygod.jpg",
+    "title": {
+      "en": "Oh my God",
+      "ru": "О боже мой",
+      "es": "Dios mío",
+      "uk": "Боже мій",
+      "he": "אלוהים אדירים"
+    },
+    "alt": {
+      "en": "Oh my God",
+      "ru": "О боже мой",
+      "es": "Dios mío",
+      "uk": "Боже мій",
+      "he": "אלוהים אדירים"
+    }
+  },
+  {
+    "id": "screenshots-pedroandawoman",
+    "category": "screenshots",
+    "src": "media/screenshots/pedroandawoman.PNG",
+    "title": {
+      "en": "Pedro and a woman",
+      "ru": "Педро и женщина",
+      "es": "Pedro y una mujer",
+      "uk": "Педро і жінка",
+      "he": "פדרו ואישה"
+    },
+    "alt": {
+      "en": "Pedro and a woman",
+      "ru": "Педро и женщина",
+      "es": "Pedro y una mujer",
+      "uk": "Педро і жінка",
+      "he": "פדרו ואישה"
+    }
+  },
+  {
+    "id": "screenshots-pedroandawoman2",
+    "category": "screenshots",
+    "src": "media/screenshots/pedroandawoman2.PNG",
+    "title": {
+      "en": "Pedro and a woman 2",
+      "ru": "Педро и женщина 2",
+      "es": "Pedro y una mujer 2",
+      "uk": "Педро і жінка 2",
+      "he": "פדרו ואישה 2"
+    },
+    "alt": {
+      "en": "Pedro and a woman 2",
+      "ru": "Педро и женщина 2",
+      "es": "Pedro y una mujer 2",
+      "uk": "Педро і жінка 2",
+      "he": "פדרו ואישה 2"
+    }
   },
   {
     "id": "screenshots-protest",
@@ -1433,6 +1737,25 @@
     "alt": {
       "en": "Oh Noes",
       "ru": "Oh Noes"
+    }
+  },
+  {
+    "id": "other-patakafanart",
+    "category": "other",
+    "src": "media/other/patakafanart.jpg",
+    "title": {
+      "en": "Pataka fan art",
+      "ru": "Фан-арт Патаки",
+      "es": "Fanart de Pataka",
+      "uk": "Фанарт Патаки",
+      "he": "ציור מעריצים של פטאקה"
+    },
+    "alt": {
+      "en": "Pataka fan art",
+      "ru": "Фан-арт Патаки",
+      "es": "Fanart de Pataka",
+      "uk": "Фанарт Патаки",
+      "he": "ציור מעריצים של פטאקה"
     }
   },
   {
