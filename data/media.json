@@ -339,6 +339,25 @@
     }
   },
   {
+    "id": "characters-christmas-pataka-2026",
+    "category": "characters",
+    "src": "media/characters/2026 Christmas Pataka.png",
+    "title": {
+      "en": "Christmas Pataka 2026",
+      "ru": "Рождественская Патака 2026",
+      "es": "Pataka navideña 2026",
+      "uk": "Різдвяна Патака 2026",
+      "he": "פטאקה בחג המולד 2026"
+    },
+    "alt": {
+      "en": "Christmas Pataka 2026",
+      "ru": "Рождественская Патака 2026",
+      "es": "Pataka navideña 2026",
+      "uk": "Різдвяна Патака 2026",
+      "he": "פטאקה בחג המולד 2026"
+    }
+  },
+  {
     "id": "characters-christmas-pedro-2026",
     "category": "characters",
     "src": "media/characters/2026 Christmas Pedro.png",
