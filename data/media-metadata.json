@@ -2050,5 +2050,43 @@
       "uk": "Знімок гри Rabbit Grove 8",
       "he": "צילום מסך מהמשחק Rabbit Grove 8"
     }
+  },
+  {
+    "id": "branding-patakyno-community-emblem",
+    "category": "branding",
+    "src": "media/branding/Patakyno Community - Emblem.png",
+    "title": {
+      "en": "Patakyno Community — emblem",
+      "ru": "Patakyno Community — эмблема",
+      "es": "Patakyno Community — emblema",
+      "uk": "Patakyno Community — емблема",
+      "he": "Patakyno Community — סמל"
+    },
+    "alt": {
+      "en": "Patakyno Community group emblem",
+      "ru": "Эмблема группы Patakyno Community",
+      "es": "Emblema del grupo Patakyno Community",
+      "uk": "Емблема групи Patakyno Community",
+      "he": "סמל קבוצת Patakyno Community"
+    }
+  },
+  {
+    "id": "branding-patakyno-community-cover",
+    "category": "branding",
+    "src": "media/branding/Patakyno Community - Cover.png",
+    "title": {
+      "en": "Patakyno Community — cover",
+      "ru": "Patakyno Community — обложка",
+      "es": "Patakyno Community — portada",
+      "uk": "Patakyno Community — обкладинка",
+      "he": "Patakyno Community — תמונת שער"
+    },
+    "alt": {
+      "en": "Patakyno Community group cover",
+      "ru": "Обложка группы Patakyno Community",
+      "es": "Portada del grupo Patakyno Community",
+      "uk": "Обкладинка групи Patakyno Community",
+      "he": "תמונת השער של קבוצת Patakyno Community"
+    }
   }
 ]

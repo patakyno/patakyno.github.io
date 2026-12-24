@@ -2099,6 +2099,42 @@ const chronicleEntries = [
                 he: "פתיחת patakyno.github.io"
             }
         }]
+    },
+    {
+        "id": "patakyno-community",
+        "date": {
+            "en": "December 25, 2026",
+            "ru": "25 декабря 2026",
+            "es": "25 de diciembre de 2026",
+            "uk": "25 грудня 2026",
+            "he": "25 בדצמבר 2026"
+        },
+        "title": {
+            "en": "Patakyno Community takes its current form",
+            "ru": "Группа Патакино обретает нынешний вид",
+            "es": "Patakyno Community adopta su forma actual",
+            "uk": "Група Патакино набуває нинішнього вигляду",
+            "he": "קהילת Patakyno מקבלת את צורתה הנוכחית"
+        },
+        "description": {
+            "en": "The Roblox group was created in 2021, and its places began to be published in 2025. On December 25, 2026, it took its current form as Patakyno Community.",
+            "ru": "Группа Roblox была создана ещё в 2021 году, а публикация её плейсов началась в 2025 году. 25 декабря 2026 года группа Патакино обрела нынешний вид.",
+            "es": "El grupo de Roblox se creó en 2021 y sus juegos empezaron a publicarse en 2025. El 25 de diciembre de 2026, adoptó su forma actual como Patakyno Community.",
+            "uk": "Групу Roblox створили ще у 2021 році, а її плейси почали публікувати у 2025 році. 25 грудня 2026 року група Патакино набула нинішнього вигляду.",
+            "he": "קבוצת Roblox נוסדה עוד ב־2021, ופרסום המשחקים שלה החל ב־2025. ב־25 בדצמבר 2026 קיבלה הקבוצה את צורתה הנוכחית בשם Patakyno Community."
+        },
+        "links": [
+            {
+                "href": "https://www.roblox.com/communities/12618820",
+                "label": {
+                    "en": "Open Patakyno Community on Roblox",
+                    "ru": "Открыть группу Патакино в Roblox",
+                    "es": "Abrir Patakyno Community en Roblox",
+                    "uk": "Відкрити групу Патакино у Roblox",
+                    "he": "פתיחת Patakyno Community ב־Roblox"
+                }
+            }
+        ]
     }
 ];
 
