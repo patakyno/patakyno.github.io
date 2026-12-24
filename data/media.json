@@ -339,6 +339,25 @@
     }
   },
   {
+    "id": "characters-christmas-pedro-2026",
+    "category": "characters",
+    "src": "media/characters/2026 Christmas Pedro.png",
+    "title": {
+      "en": "Christmas Pedro 2026",
+      "ru": "Рождественский Педро 2026",
+      "es": "Pedro navideño 2026",
+      "uk": "Різдвяний Педро 2026",
+      "he": "פדרו בחג המולד 2026"
+    },
+    "alt": {
+      "en": "Christmas Pedro 2026",
+      "ru": "Рождественский Педро 2026",
+      "es": "Pedro navideño 2026",
+      "uk": "Різдвяний Педро 2026",
+      "he": "פדרו בחג המולד 2026"
+    }
+  },
+  {
     "id": "alt-jennie",
     "category": "characters",
     "src": "media/characters/AltJennie.png",
@@ -2604,6 +2623,25 @@
       "es": "CCTV de Patachno",
       "uk": "Патачно CCTV",
       "he": "מצלמת אבטחה של פטאצ'נו"
+    }
+  },
+  {
+    "id": "memes-patakalouie",
+    "category": "memes",
+    "src": "media/memes/patakalouie.jpg",
+    "title": {
+      "en": "Pataka and Tony Louie",
+      "ru": "Патака и Тони Луи",
+      "es": "Pataka y Tony Louie",
+      "uk": "Патака і Тоні Луї",
+      "he": "פטאקה וטוני לואי"
+    },
+    "alt": {
+      "en": "Pataka and Tony Louie",
+      "ru": "Патака и Тони Луи",
+      "es": "Pataka y Tony Louie",
+      "uk": "Патака і Тоні Луї",
+      "he": "פטאקה וטוני לואי"
     }
   },
   {
